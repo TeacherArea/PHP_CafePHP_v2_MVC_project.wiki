@@ -6,7 +6,7 @@ Cafe PHP v2 är ett pedagogiskt projekt utformat för att ge elever på gymnasie
 En kortfattad beskrivning av projektets syfte och mål.
 ### [Arbetsgång](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arbetsg%C3%A5ng)
 En översikt över de moment som ska avklaras.
-### [Installation och Uppsättning](https://)
+### [Installation och Uppsättning](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Installation-och-Upps%C3%A4ttning)
 Instruktioner för hur du konfigurerar din utvecklingsmiljö och kör projektet.
 ### [Tekniska Krav](https://)
 En lista över alla nödvändiga tekniska förutsättningar och programvara.
