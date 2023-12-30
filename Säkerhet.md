@@ -1,0 +1,1 @@
+Information om säkerhetsåtgärder som är implementerade i projektet och hur man kan förbättra dem.
