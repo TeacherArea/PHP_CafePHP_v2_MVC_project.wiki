@@ -14,7 +14,7 @@ En lista över alla nödvändiga tekniska förutsättningar och programvara.
 Användarautentisering, bloggfunktionalitet, bordsbeställning, webbshop, etc.
 ### [Säkerhet](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/S%C3%A4kerhet) *
 Information om säkerhetsåtgärder som är implementerade i projektet och hur man kan förbättra dem.
-### [Arkitekturer och strukturer]() *
+### [Arkitekturer och strukturer](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arkitektur-och-strukturer) *
 Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
 ### [Testning](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Testning) *
 Riktlinjer och metoder för att testa applikationen.
