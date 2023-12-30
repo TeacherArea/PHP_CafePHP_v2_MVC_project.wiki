@@ -10,17 +10,17 @@ En översikt över de moment som ska avklaras.
 Instruktioner för hur du konfigurerar din utvecklingsmiljö och kör projektet.
 ### [Tekniska Krav](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Tekniska-krav)
 En lista över alla nödvändiga tekniska förutsättningar och programvara.
-### [Moduler](https://) *
+### [Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) *
 Användarautentisering, bloggfunktionalitet, bordsbeställning, webbshop, etc.
-### [Säkerhet](https://) *
+### [Säkerhet](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/S%C3%A4kerhet) *
 Information om säkerhetsåtgärder som är implementerade i projektet och hur man kan förbättra dem.
-### [Databasstruktur och Hantering](https://) *
-Förklaring av databasdesign, modeller och relationer mellan databastabeller.
-### [Testning](https://) *
+### [Arkitekturer och strukturer]() *
+Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
+### [Testning](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Testning) *
 Riktlinjer och metoder för att testa applikationen.
-### [Versionskontroll](https://) *
+### [Versionskontroll](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Versionskontroll) *
 Hur man använder Git och GitHub för versionshantering inom projektet.
-### [CI/CD Pipelines](https://) *
+### [Integration och leverans (CI CD)](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Integration-och-leverans-(CI-CD)) *
 Beskrivning av hur kontinuerlig integration och leverans kan implementeras.
 
 ## Licens
