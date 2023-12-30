@@ -37,7 +37,7 @@ Cafe PHP v2 är ett praktiskt projekt som syftar till att ge elever erfarenhet a
 
 2. Projektet ska använda GitHub för versionshantering och dokumentation. Detta bör planeras och påbörjas från start. För utvecklingsserver används XAMPP.
 
-### själva kodarbetet kan se ut ungefär så här
+### kodarbetet (ungefär)
 3. Efter den grundläggande kodsepareringen (där du skilt på html, css och js till egna filer/mappar) bör en grundläggande MVC-struktur skapas.
     1. gör dina filer till PHP-filer. Glöm inte lägga till en tom index.html i varje publik mapp!
     2. skilj ut header, navigering och footer och gör dem till template-filer, och infoga dem med require eller include.
@@ -49,4 +49,5 @@ Cafe PHP v2 är ett praktiskt projekt som syftar till att ge elever erfarenhet a
 8. Du ska nu lägga till funktioner för blog (eller likannde), användarhantering, sessions.
 9. Nu är det dags att ägna sig åt webshopen. Den ska kunna visa varor (eller liknande) från ett webapi, sortera efter kategori, hantera en enkel kassafunktion där användaren kan lägga till och ta bort varor, etc.
 8. Implementera mail.php för kontaktformuläret, samt nödvändig säkerhet.
+### testning
 9. Testfasen
