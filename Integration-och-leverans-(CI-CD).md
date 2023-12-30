@@ -1,0 +1,1 @@
+Beskrivning av hur kontinuerlig integration och leverans kan implementeras.
