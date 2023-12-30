@@ -1,0 +1,1 @@
+Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
