@@ -2,7 +2,7 @@
 Cafe PHP v2 är ett pedagogiskt projekt utformat för att ge elever på gymnasienivå en praktisk introduktion till webbserverprogrammering. Genom att arbeta med en förkonfigurerad frontend-layout, kommer eleverna att fokusera på att utveckla server-sidans funktionalitet för en webbplats. Denna ska inkludera användarhantering, blogginteraktioner, och grundläggande e-handelsoperationer genom användning av ett befintligt webb-API. Projektets huvudsakliga mål är att eleverna ska tillämpa både praktiska och teoretiska kunskaper i säker webbutveckling, datalagring, och server-side logik, samtidigt som de följer industristandarder och _best practice_.
 
 ## Innehållsförteckning
-### [Projektöversikt](https://)
+### [Projektöversikt](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Projekt%C3%B6versikt)
 En kortfattad beskrivning av projektets syfte och mål.
 ### [Arbetsgång](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arbetsg%C3%A5ng)
 En översikt över de moment som ska avklaras.
