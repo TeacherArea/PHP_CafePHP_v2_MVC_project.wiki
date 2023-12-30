@@ -7,7 +7,7 @@ Projektet startar med en grundläggande frontend-layout, inspirerad av en mall f
 
 Varsam revidering, tillägg och funktioner – som användning av semantiska element, kodseparereing, menyhantering samt vissa användning av Bootstrap – har bearbetats om från den ursprungliga mallen.
 
-OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eget arbete du använder dig av.
+_OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eget arbete som används_.
 
 ## Steg 2: Versionshantering och Dokumentation
 
@@ -27,9 +27,11 @@ Efter den grundläggande kodsepareringen (där du skilt på html, css och js til
 Använda gränssnittet till att kommunicera med databasen (lämplig start kan vara på blog sidan, för att där lägga till användare, blogginlägg, kommentarer, etc). Se till att MVC-logiken fungerar. Det innebär att användargränssnittet enbart kommunicerar med _Views_, som i sin tur kommunicerar med _Controllers_. _Models_ (sköter databasen) ska enbart kommunicera med _Controllers_.
 
 ## Steg 6: Inkludera olika former av säkerhet.
-Dessa består av att kontrollera både användarbeteenden och användarinputs, samt styra databaskopplingar.
+Dessa består av att kontrollera både användarbeteenden och användarinputs, samt styra databaskopplingar och skydda mot injektioner.
 
-## Steg 7: Du ska nu lägga till funktioner för blog (eller likannde), användarhantering, sessions.
+## Steg 7: Blog-funktioner
+
+Du ska nu lägga till funktioner för blog (eller likannde), användarhantering, sessions.
 
 ## Steg 8: Bygg en mindre webshop.
 
@@ -39,3 +41,4 @@ Den ska kunna visa varor (eller liknande) från ett webapi, sortera efter katego
 Implementera mail.php för kontaktformuläret, samt nödvändig säkerhet.
 
 ## Steg 10: Testning
+Enhetstestning
