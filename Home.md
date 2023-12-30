@@ -1,5 +1,5 @@
 # Välkommen till Cafe PHP v2 Wiki
-Cafe PHP v2 är ett utbildningsprojekt för gymnasieelever som syftar till att ge praktisk erfarenhet av webbserverprogrammering. Denna Wiki tjänar som en central resurs för all information relaterad till projektet, från installation och konfiguration till djupgående förklaringar av kod och funktioner.
+Cafe PHP v2 är ett pedagogiskt projekt utformat för att ge elever på gymnasienivå en praktisk introduktion till webbserverprogrammering. Genom att arbeta med en förkonfigurerad frontend-layout, kommer eleverna att fokusera på att utveckla server-sidans funktionalitet för en webbplats. Denna ska inkludera användarhantering, blogginteraktioner, och grundläggande e-handelsoperationer genom användning av ett befintligt webb-API. Projektets huvudsakliga mål är att eleverna ska tillämpa både praktiska och teoretiska kunskaper i säker webbutveckling, datalagring, och server-side logik, samtidigt som de följer industristandarder och _best practice_.
 
 ## Innehållsförteckning
 ### [Projektöversikt](https://)
@@ -22,3 +22,6 @@ Riktlinjer och metoder för att testa applikationen.
 Hur man använder Git och GitHub för versionshantering inom projektet.
 ### [CI/CD Pipelines](https://)
 Beskrivning av hur kontinuerlig integration och leverans kan implementeras.
+
+## Licens
+Detta projekt är strikt avsett för utbildningsändamål och får inte användas för kommersiellt bruk, distribution, eller som en del av ett annat projekt. Koden tillhandahålls "som den är" utan garantier av något slag, och användningen sker på egen risk.
