@@ -1,0 +1,1 @@
+Riktlinjer och metoder för att testa applikationen.
