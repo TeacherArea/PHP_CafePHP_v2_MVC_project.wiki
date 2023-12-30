@@ -8,21 +8,19 @@ En kortfattad beskrivning av projektets syfte och mål.
 En översikt över de moment som ska avklaras.
 ### [Installation och Uppsättning](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Installation-och-Upps%C3%A4ttning)
 Instruktioner för hur du konfigurerar din utvecklingsmiljö och kör projektet.
-### [Tekniska Krav](https://)
+### [Tekniska Krav](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Tekniska-krav)
 En lista över alla nödvändiga tekniska förutsättningar och programvara.
-### [Användarguide](https://)
-Steg-för-steg instruktioner för vanliga uppgifter och hur man använder applikationen.
-### [Kodstandarder och Best Practices](https://)
-Riktlinjer för hur kod bör skrivas och organiseras.
-### [Säkerhet](https://)
+### [Moduler](https://) *
+Användarautentisering, bloggfunktionalitet, bordsbeställning, webbshop, etc.
+### [Säkerhet](https://) *
 Information om säkerhetsåtgärder som är implementerade i projektet och hur man kan förbättra dem.
-### [Databasstruktur och Hantering](https://)
+### [Databasstruktur och Hantering](https://) *
 Förklaring av databasdesign, modeller och relationer mellan databastabeller.
-### [Testning](https://)
+### [Testning](https://) *
 Riktlinjer och metoder för att testa applikationen.
-### [Versionskontroll](https://)
+### [Versionskontroll](https://) *
 Hur man använder Git och GitHub för versionshantering inom projektet.
-### [CI/CD Pipelines](https://)
+### [CI/CD Pipelines](https://) *
 Beskrivning av hur kontinuerlig integration och leverans kan implementeras.
 
 ## Licens
