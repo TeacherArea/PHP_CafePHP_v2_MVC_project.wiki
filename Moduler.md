@@ -1,0 +1,1 @@
+Användarautentisering, bloggfunktionalitet, bordsbeställning, webbshop, etc.
