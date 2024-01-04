@@ -59,7 +59,7 @@ I detta steg ska strukturen för databasen defineras, inklusive tabeller och der
    1. **Utvecklare**. Roll: Admin, ska ha tillgång till alla rättigheter
    2. **Chef/ägare**. Roll: Management, ska har tillgång till drift och personal
    3. **Personal**. Roll: Writer, ska kunna sköta blogg och bordsreservationer
-   4. *Medlem*. Roll: Member, ska kunna kommentera blogginlägg och beställa från webbshoppen
+   4. **Medlem**. Roll: Member, ska kunna kommentera blogginlägg och beställa från webbshoppen
 
 2. **Definiera Tabeller:** Identifiera de entiteter som din applikation behöver hantera, såsom användare, blogginlägg, kommentarer, produkter, etc. För varje entitet, skapa en tabell i databasen.
 
@@ -75,19 +75,105 @@ För en detaljerad guide om hur du utformar och implementerar en databas för di
 
 Använda gränssnittet till att kommunicera med databasen (lämplig start kan vara på blog sidan, för att där lägga till användare, blogginlägg, kommentarer, etc). Se till att MVC-logiken fungerar. Det innebär att användargränssnittet enbart kommunicerar med _Views_, som i sin tur kommunicerar med _Controllers_. _Models_ (sköter databasen) ska enbart kommunicera med _Controllers_.
 
+## Steg 5: Kommunikation med Databasen
+
+Att säkerställa att hemsidan kan kommunicera med databasen är kärnan i detta steg. Här följer en enkel arbetsgång för att upprätta denna kommunikation:
+
+1. **Databasanslutning:** Skapa en konfigurationsfil som innehåller databasanslutningsuppgifter. Använd PDO eller mysqli i PHP för att ansluta till din databas säkert.
+
+2. **Testa Anslutningen:** Skriv ett enkelt skript för att bekräfta att din hemsida kan ansluta till databasen utan fel.
+
+3. **Datainsättning:** Använd din front-end befintliga &lt;form&gt;, eller skapa en enkel extra, på din hemsida som tillåter användare att skicka data. Se till att skicka data till databasen och bekräfta att insättningen fungerar.
+
+4. **Datahämtning:** Implementera en grundläggande funktion för att hämta data från databasen. Du kan börja med att hämta alla poster från en specifik tabell. Välj var på din hemsida du visar upp vad som finns i tabellen.
+
 ## Steg 6: Inkludera olika former av säkerhet.
-Dessa består av att kontrollera både användarbeteenden och användarinputs, samt styra databaskopplingar och skydda mot injektioner.
+Dessa består av att införa olika funktioner för att kontrollera användarbeteenden och användarinputs, samt styra databaskopplingar och skydda mot injektioner.
 
-## Steg 7: Blog-funktioner
+## Steg 6: Inkludera olika former av säkerhet
 
-Du ska nu lägga till funktioner för blog (eller likannde), användarhantering, sessions.
+I detta steg ska vi fokusera på att implementera säkerhetsåtgärder för att skydda både applikationen och användarna. Här är några grundläggande säkerhetsaspekterna som bör adresseras:
 
-## Steg 8: Bygg en mindre webshop.
+1. Validera användarinput.
 
-Den ska kunna visa varor (eller liknande) från ett webapi, sortera efter kategori, hantera en enkel kassafunktion där användaren kan lägga till och ta bort varor, etc.
+2. Sanitera data med funktioner som htmlspecialchars() och strip_tags() i PHP.
+
+3. Skapa _prepared statements_ för att skydda mot SQL-injektioner.
+
+4. Ta hand om sessionshantering på ett säkert sätt.
+
+5. Lagra lösenord säkert, med till exempel password_hash()` i PHP
+
+6. Undvik att exponera detaljerade systemfelmeddelanden
+
+Se kurslitteratur för mer information och än högre säkerhet
+
+## Steg 7: Blog
+
+Utveckla kärnfunktioner som behövs för en bloggplattform (eller likande beroende på ditt projekt), samt integrera användarhantering och sessionshantering. Så här kan det se ut:
+
+1. **Blogginlägg:** Implementera funktioner för att skapa, visa, redigera och ta bort blogginlägg. Se till att endast inloggade användare kan skriva och redigera inlägg.
+
+2. **Kommentarer:** Lägg till möjligheten för användare att kommentera på inlägg. Kommentarer ska kunna granskas och godkännas av en administratör innan publicering.
+
+3. **Användarregistrering och Inloggning:** Skapa ett system för användarregistrering och inloggning. Använd säker lagring av lösenord och sessioner för att hantera användarautentisering.
+
+4. **Sessionshantering:** Använd sessions för att hålla användare inloggade när de navigerar mellan olika sidor. Implementera sessionskontroll för att skydda mot session kapning och fixering.
+
+5. **Användarprofiler:** Tillåt användare att skapa och redigera sina egna profiler. Profiler kan inkludera användarnamn, profilbild och en kort biografi.
+
+6. Glöm inte implementera säkerhetsåtgärder
+
+## Steg 8: Bygg en mindre webshop
+
+I det här steget ska du skapa en grundläggande webshop som integrerar med ett webbaserat API för att hämta och visa produkter. Webbshoppen ska erbjuda funktionalitet för att bläddra bland varor, lägga till dem i en kundvagn och genomföra ett enkelt köp.
+
+1. **API-Integration:** Implementera en funktion som hämtar produkter från ett valt webapi. Se till att du kan hantera och visa information som produktbild, beskrivning och pris, helst med hjälp av CSS-cards.
+
+2. **Produktvisning:** Skapa en sida där produkterna visas. Produkterna ska kunna sorteras och filtreras efter kategori.
+
+3. **Kundvagn:** Utveckla en kundvagnsfunktion där användare kan lägga till och ta bort varor. Kundvagnens innehåll ska behållas under användarens session.
+
+4. **Kassa:** Skapa en enkel kassaprocess där kunden kan granska sin kundvagn och genomföra ett köp. Hantera nödvändiga transaktioner och uppdatera lagerstatus. Det räcker att "köpet" består i ett enkelt budskap, som "Tack för ditt köp av [produkterna] för [xxx] kr" eller något liknande.
+
+5. Glöm inte säkerheten.
 
 ## Steg 9: Kontaktformuläret
-Implementera mail.php för kontaktformuläret, samt nödvändig säkerhet.
+Implementera mail.php för kontaktformuläret, samt nödvändig säkerhet. Se till att kontaktformuläret fungerar som tänkt.
+Du kan använda en egen smtp-klient, eller Google-mail (för mer instruktioner/information: se kursens Google Classroom).
+
+## Steg 9: Kontaktformuläret
+
+Följ dessa steg för att implementera ett säkert och fungerande kontaktformulär:
+1. Använd det formulär för "kontakta oss" som finns i din frontend. Se till att varje inmatningsfält (som 'name', 'email', 'message' etc.) och 'submit'-knappen har unika och beskrivande `name`-attribut.
+
+2. När formuläret skickas, använd `$_POST['submitknappensnamn']` för att fånga och hantera inkommande data. Skapa relevanta variabler för varje inmatningsfält och tilldela värden från `$_POST`-arrayen, som `$_POST['name']`, `$_POST['email']`, etc.
+
+3. Glöm inte att använda säkerhetsfunktioner i PHP för att sanera och validera inmatningen.
+
+4. Använd PHP:s mail()-funktion för att skapa och skicka e-postmeddelandet. För att använda Gmail eller liknande tjänster, ställ in korrekta konfigurationer i både mail.php och e-posttjänstens inställningar för att säkerställa att de fungerar korrekt tillsammans.
+
+5. Efter att e-postmeddelandet har skickats, visa en bekräftelse till användaren att deras meddelande har mottagits. Detta kan vara en enkel meddelandetext på skärmen eller, ännu bättre, en omdirigering till en tack-sida.
+
 
 ## Steg 10: Testning
-Enhetstestning
+Testning är ett ganska omfattande steg, och kan vid ett professionellt projekt inkludera enhetstestning, integrationstestning, olika funktionella testers, säkerhetstestning, prestandatestning, etc., med verkyg som PHPUnit, Selenium, Apache JMeter, etc.
+
+För denna kurs räcker det med mer grundläggande tester:
+
+1. Testa din applikation manuellt genom att utföra vanliga användaruppgifter, såsom att navigera på webbplatsen, fylla i formulär och interagera med olika funktioner. Kontrollera att sidor laddar korrekt och att inga uppenbara fel uppstår.
+
+2. Gå igenom de säkerhetsåtgärder du har implementerat. Testa till exempel att din applikation hanterar felaktiga inmatningar korrekt och att skydd mot enkla attacker som XSS eller SQL-injektioner är på plats.
+
+3. Kontrollera att din webbapplikation ser bra ut och fungerar på olika enheter och webbläsare. Justera layout och funktionalitet där det behövs.
+
+4. Genomför enkel prestandatestning genom att observera laddningstider för sidor och funktioner, särskilt när sidor innehåller mycket innehåll eller många bilder.
+
+Här är ett exempel på hur du kan genomföra ett manuellt funktionstest:
+
+- Navigera genom applikationen som en slutanvändare.
+- Registrera en ny användare och logga in.
+- Skapa, redigera och radera ett blogginlägg.
+- Lägg till och ta bort varor från kundvagnen i webbshoppen.
+
+Kom ihåg att dokumentera dina tester och eventuella problem du stöter på.
