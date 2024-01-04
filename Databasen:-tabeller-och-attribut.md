@@ -10,6 +10,9 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 4. **Normalisering:** Normalisera dina databastabeller för att minimera redundans och beroenden. Detta förbättrar databasens effektivitet och förenklar framtida underhåll. Detta steg nämns för sakens skull här, men för WSP1 som i praktiken handlar om mycket små tabeller och inte speciellt komplexa databaser så är detta steg inte nödvändigt. Se bara till att du har ett unikt ID för varje tabell, bra namn och endast ett värde i varje cell så räcker det.
 
+## Diagram över Café PHP:s databas
+
+[text och diagram här]
 
 ## Kommunikation med Databasen
 
