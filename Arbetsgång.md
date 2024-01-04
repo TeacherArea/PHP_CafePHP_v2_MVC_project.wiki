@@ -45,15 +45,7 @@ Du kan göra samma sak, eller välja att för utvecklingen enbart ha projektet l
 
 Oavsett vad du väljer: momentet bör planeras och påbörjas redan från start. Som du noterar i denna wiki är det ganska många sidor att göra, och kikar du i mallen för kursens Google Classrom, är det även där ganska omfattande moment det handlar om. Gör inte misstaget att lägga för lite tid på denna del.
 
-## Steg 3: Grundläggande struktur på väg mot en MVC-struktur
-
-Efter den grundläggande kodsepareringen (där du skilt på html, css och js till egna filer/mappar) bör en grundläggande MVC-struktur skapas. Här några steg det innebär:
-
-1. gör dina filer till PHP-filer. Glöm inte lägga till en tom index.html i varje publik mapp!
-2. skilj ut header, navigering och footer och gör dem till template-filer, och infoga dem med require eller include.
-3. dela upp din struktur i några huvusakliga mappar. I din root ska till exempel finnas olika mappar för olika funktioner, databasdetaljer,  gränssnitt, etc. Och i dessa mappar skall det naturligtvis finnas adekvata filer med kod i
-
-Se vidare här i wikin under "Arkitektur och struktur" (du kan även använda vad kurslitteraturen kallar för "Enkel struktur", även om det inte är optimalt).
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 3: Grundläggande struktur på väg mot en MVC-struktur
 
@@ -65,7 +57,9 @@ Efter att ha separerat HTML, CSS och JavaScript i egna filer och mappar, är det
 
 3. **Organisera Mappstruktur:** Skapa en logisk mappstruktur i projektets root-mapp för att hålla isär olika typer av filer. Du kan ha mappar för modeller (som hanterar data), vyer (som presenterar innehåll till användaren) och kontrollers (som hanterar användarens interaktioner med applikationen). Inom varje mapp, lägg till filer som är relevanta för dess syfte.
 
-För en mer djupgående förståelse av MVC-strukturen och hur man bäst implementerar den, se avsnittet "Arkitektur och struktur" i wikin. Om du väljer att använda den "Enkla strukturen" som nämns i kurslitteraturen, var medveten om att detta kan vara tillräckligt för mindre projekt, men det är inte optimalt för större, mer komplexa system.
+För en mer detaljer om MVC-strukturen, se avsnittet "Arkitektur och struktur" i wikin. Om du väljer att använda den "Enkla strukturen" som nämns i kurslitteraturen, var medveten om att detta kan vara tillräckligt för mindre projekt, men det är inte optimalt för större, mer komplexa system.
+
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 4: Databas och Tabeller
 
@@ -87,9 +81,7 @@ I detta steg ska strukturen för databasen defineras, inklusive tabeller och der
 
 För en detaljerad guide om hur du utformar och implementerar en databas för ditt projekt, besök wikisidan "Databasen: tabeller och attribut".
 
-## Steg 5: Kommunikation med Databasen
-
-Använda gränssnittet till att kommunicera med databasen (lämplig start kan vara på blog sidan, för att där lägga till användare, blogginlägg, kommentarer, etc). Se till att MVC-logiken fungerar. Det innebär att användargränssnittet enbart kommunicerar med _Views_, som i sin tur kommunicerar med _Controllers_. _Models_ (sköter databasen) ska enbart kommunicera med _Controllers_.
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 5: Kommunikation med Databasen
 
@@ -105,6 +97,8 @@ Att säkerställa att hemsidan kan kommunicera med databasen är kärnan i detta
 
 ## Steg 6: Inkludera olika former av säkerhet.
 Dessa består av att införa olika funktioner för att kontrollera användarbeteenden och användarinputs, samt styra databaskopplingar och skydda mot injektioner.
+
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 6: Inkludera olika former av säkerhet
 
@@ -122,7 +116,9 @@ I detta steg ska vi fokusera på att implementera säkerhetsåtgärder för att 
 
 6. Undvik att exponera detaljerade systemfelmeddelanden
 
-Se kurslitteratur för mer information och än högre säkerhet
+Se kurslitteratur för mer information, och för implementering av än högre säkerhet
+
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 7: Blog
 
@@ -140,6 +136,8 @@ Utveckla kärnfunktioner som behövs för en bloggplattform (eller likande beroe
 
 6. Glöm inte implementera säkerhetsåtgärder
 
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+
 ## Steg 8: Bygg en mindre webshop
 
 I det här steget ska du skapa en grundläggande webshop som integrerar med ett webbaserat API för att hämta och visa produkter. Webbshoppen ska erbjuda funktionalitet för att bläddra bland varor, lägga till dem i en kundvagn och genomföra ett enkelt köp.
@@ -153,6 +151,8 @@ I det här steget ska du skapa en grundläggande webshop som integrerar med ett 
 4. **Kassa:** Skapa en enkel kassaprocess där kunden kan granska sin kundvagn och genomföra ett köp. Hantera nödvändiga transaktioner och uppdatera lagerstatus. Det räcker att "köpet" består i ett enkelt budskap, som "Tack för ditt köp av [produkterna] för [xxx] kr" eller något liknande.
 
 5. Glöm inte säkerheten.
+
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 9: Kontaktformuläret
 Implementera mail.php för kontaktformuläret, samt nödvändig säkerhet. Se till att kontaktformuläret fungerar som tänkt.
@@ -171,6 +171,7 @@ Följ dessa steg för att implementera ett säkert och fungerande kontaktformul�
 
 5. Efter att e-postmeddelandet har skickats, visa en bekräftelse till användaren att deras meddelande har mottagits. Detta kan vara en enkel meddelandetext på skärmen eller, ännu bättre, en omdirigering till en tack-sida.
 
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 10: Testning
 Testning är ett ganska omfattande steg, och kan vid ett professionellt projekt inkludera enhetstestning, integrationstestning, olika funktionella testers, säkerhetstestning, prestandatestning, etc., med verkyg som PHPUnit, Selenium, Apache JMeter, etc.
@@ -194,6 +195,8 @@ Här är ett exempel på hur du kan genomföra ett manuellt funktionstest:
 
 Kom ihåg att dokumentera dina tester och eventuella problem du stöter på.
 
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+
 ## Steg 11: Utvärdering
 Skolverket vill ju även att en viss utvärdering ska sker. Den kan du göra antingen i ditt dokumentaionsdokument, om du valt att arbeta där, eller på ett GitHub Wiki. Beroende på vilken nivå du siktar på (E till A), varierar djup och detaljrikedom.
 
@@ -215,6 +218,8 @@ Oavsett betygsnivå, inkludera följande i din dokumentation och utvärdering:
 
 Denna utvärderingsprocess ger dig möjlighet att reflektera över dina färdigheter och förståelse inom webbutveckling, samt att identifiera områden för framtida lärande och utveckling.
 
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+
 ## Steg 12: Lansering (ingår inte i kursen)
 Nu när din webbapplikation är klar och testad är det dags att lansera den. Detta innebär:
 
@@ -223,3 +228,5 @@ Nu när din webbapplikation är klar och testad är det dags att lansera den. De
 2. Konfiguration av din valda server. Detta inkluderar att ställa in databasen (då din lokala applikation och valt webbhotells är två olika saker. Vanligen går det att ganska enkelt exportera sin databas och ladda upp den), konfigurera servermiljön, och säkerställa att allt är installerat.
 
 3. Publicering. Ladda upp din applikation till servern och genomför slutliga tester för att säkerställa att allt fungerar som det ska på den miljön.
+
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
