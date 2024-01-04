@@ -1,6 +1,6 @@
 Denna sida beskriver den övergripande arbetsflödet som eleverna _kan_ följa under projektet. Varje steg är kritiskt för att bygga en fungerande och säker webbapplikation som möter de uppsatta målen.
 
-## Meny för arbetsgång {#content}
+## Meny för arbetsgång
 1. [Starta med Frontend-Layout](#steg-1-starta-med-frontend-layout)
 2. [Versionshantering och Dokumentation](#steg-2-versionshantering-och-dokumentation)
 3. [Grundläggande struktur på väg mot en MVC-struktur](#steg-3-grundläggande-struktur-på-väg-mot-en-mvc-struktur)
@@ -35,7 +35,7 @@ Här är en lista på vad som gjorts med mallen när detta arbete kan anses (åt
 
 _OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eget arbete som används_.
 
-[Tillbaka till menyn för arbetsgång](#content)
+[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 2: Versionshantering och Dokumentation
 
