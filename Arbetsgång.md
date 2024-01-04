@@ -55,13 +55,19 @@ För en mer djupgående förståelse av MVC-strukturen och hur man bäst impleme
 
 I detta steg ska strukturen för databasen defineras, inklusive tabeller och deras attribut, som ska användas av modellen (Model) i MVC-arkitekturen.
 
-1. **Definiera Tabeller:** Identifiera de entiteter som din applikation behöver hantera, såsom användare, blogginlägg, kommentarer, produkter, etc. För varje entitet, skapa en tabell i databasen.
+1. **Skapa användarkonton:** Fundera över vilka kategorier/roller som ska använda databasen, och lägg sen till en användare som ges olika roller med rättigheter. För Café PHP är det
+  1. **Utvecklare**. Roll: Admin, ska ha tillgång till alla rättigheter
+  2. **Chef/ägare**. Roll: Management, ska har tillgång till drift och personal
+  3. **Personal**. Roll: Writer, ska kunna sköta blogg och bordsreservationer
+  4. *Medlem*. Roll: Member, ska kunna kommentera blogginlägg och beställa från webbshoppen
 
-2. **Bestäm Attribut:** För varje tabell, definiera de attribut (eller fält) som behövs. Tänk på datatyper (som int, varchar, datetime, etc.), och om fältet kan vara NULL eller kräver ett unikt värde.
+2. **Definiera Tabeller:** Identifiera de entiteter som din applikation behöver hantera, såsom användare, blogginlägg, kommentarer, produkter, etc. För varje entitet, skapa en tabell i databasen.
 
-3. **Skapa Relationer:** Bestäm relationerna mellan dina tabeller. Är de one-to-one, one-to-many, eller many-to-many? Skapa nödvändiga främmande nycklar (foreign keys) och index för att effektivisera sökningar och upprätthålla integritet.
+3. **Bestäm Attribut:** För varje tabell, definiera de attribut (eller fält) som behövs. Tänk på datatyper (som int, varchar, datetime, etc.), och om fältet kan vara NULL eller kräver ett unikt värde.
 
-4. **Normalisering:** Steget nämns här, men är inget kurskrav. Se vidare under "Databasen: tabeller och attribut".
+4. **Skapa Relationer:** Steget nämns här, men är inget kurskrav. Se vidare under "Databasen: tabeller och attribut".
+
+5. **Normalisering:** Steget nämns här, men är inget kurskrav. Se vidare under "Databasen: tabeller och attribut".
 
 För en detaljerad guide om hur du utformar och implementerar en databas för ditt projekt, besök wikisidan "Databasen: tabeller och attribut".
 
