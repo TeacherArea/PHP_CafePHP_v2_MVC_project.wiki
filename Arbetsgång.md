@@ -179,7 +179,7 @@ Här är ett exempel på hur du kan genomföra ett manuellt funktionstest:
 Kom ihåg att dokumentera dina tester och eventuella problem du stöter på.
 
 ## Steg 11: Utvärdering
-Skolverket vill ju även att en viss utvärdering ska sker. Den kan du göra antingen i ditt dokumentaionsdokument, om du valt att arbeta där, eller på ett GitHub Wiki. Beroende på vilken nivå du siktar på (E till A), varierar djupet och detaljrikedomen i din dokumentation och utvärdering.
+Skolverket vill ju även att en viss utvärdering ska sker. Den kan du göra antingen i ditt dokumentaionsdokument, om du valt att arbeta där, eller på ett GitHub Wiki. Beroende på vilken nivå du siktar på (E till A), varierar djup och detaljrikedom.
 
 ### För Betyg E:
 1. Gör en grundläggande beskrivning av de steg du har genomfört.
