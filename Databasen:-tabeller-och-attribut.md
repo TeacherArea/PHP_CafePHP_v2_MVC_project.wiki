@@ -12,13 +12,51 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 ## Diagram över Café PHP:s databas
 
-Databasen består av sex tabeller
-- comments
-- articles
+Databasen består av sex tabeller, med följande attribut (typ inom parantes). Lägg märke till att tabellerna har pluralis i namnet, medan cellerna singularis (som med klasser vs objekt).
+
 - users
-- products
-- order
+  - user_id (int)
+  - user_username (varchar(20))
+  - user_firstname (varchar(50)) 
+  - user_lastname (varchar(50))
+  - user_password (varchar(50))
+  - user_email (varchar(50)) 
+  - user_webbsite (varchar(200)) 
+  - user_presentation (varchar(2000)) 
+  - roles (int(10))
+  - user_image (varchar(150))
+  - user_active_since (datetime)  
+
 - roles
+  - role_id
+  - guest (varchar(guest)) // role_id 1 (default)
+  - staff (varchar(staff))
+  - barista (varchar(barista))
+  - management (varchar(management))
+  - admin (varchar(admin))
+  
+
+- articles
+  - user_id
+  - article_id (int(10))
+  - article_title varchar(100)
+  - article_text varchar(3000)
+  - article_category int(10)
+
+- comments
+  - comment_id (int(10))
+  - article_id
+  - comment_text (varchar(3000))
+  - comment_date (datetime(10))
+
+- products (beror på valt webbapi)
+  - product_id (varchar(10))
+
+- orders
+  - order_id (inte(10))
+  - user_id
+  - products_id
+
 
 ## Kommunikation med Databasen
 
