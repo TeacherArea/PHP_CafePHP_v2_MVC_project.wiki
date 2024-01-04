@@ -7,7 +7,7 @@ Projektet kan (som detta exempelprojekt) starta med en grundläggande frontend-l
 
 Det betyder i detta läge att kontrollera så att koden för HTML, CSS och javascript verkligen är _tillräckligt_ korrekt. Med mallen från w3schools innebär det varsam revidering, där tillägg och funktioner har bearbetats om från den ursprungliga mallen.
 
-Här är en lista på vad som gjorts med mallen när detta arbete är (återigen) _tillräckligt_ klart:
+Här är en lista på vad som gjorts med mallen när detta arbete kan anses (återigen) _tillräckligt_ klart (tanken är ju inte att ändra vad designern gjort mer än nödvändigt):
 
 - införande av semantiska element för innehåll (har du glömt orsaken till semantiska element? Se kurslitteratur för WU1)
   - &lt;nav&gt;
@@ -23,7 +23,11 @@ _OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eg
 
 ## Steg 2: Versionshantering och Dokumentation
 
-Projektet ska använda GitHub för versionshantering och dokumentation. Detta bör planeras och påbörjas från start. För utvecklingsserver används XAMPP.
+Detta projektet använder GitHub för versionshantering och dokumentation (för andra tekniska krav, se under _Tekniska krav, installation och förutsättningar_).
+
+Du kan göra samma sak, eller välja att använda den lite mer enklare dokumentationsmallen du hittar i Google Classroom. Tänk på att ditt projekt måste vara *public* för att använda wiki (betalversioner av GitHub ska kunna använda wiki ändå).
+
+Oavsett vad du väljer: momentet bör planeras och påbörjas redan från start.
 
 ## Steg 3: Grundläggande MVC-struktur
 
