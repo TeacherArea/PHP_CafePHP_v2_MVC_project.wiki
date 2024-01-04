@@ -3,9 +3,11 @@ Denna sida beskriver den övergripande arbetsflödet som eleverna _kan_ följa u
 
 ## Steg 1: Starta med Frontend-Layout
 
-Projektet startar med en grundläggande frontend-layout, inspirerad av en mall från [www.w3schools.com](https://www.w3schools.com/css/css_rwd_templates.asp) för att simulera ett realistisk arbetsflöde där en (fikitiv) frontend-utvecklare överlämnat sitt arbete, och där det nu är dags att koncentrerar sig på backend-utveckling.
+Projektet kan (som detta exempelprojekt) starta med en grundläggande frontend-layout. Välj själv vilken du vill, detta projekts front-end är inspirerat av en mall från [www.w3schools.com](https://www.w3schools.com/css/css_rwd_templates.asp). Orsaken till att göra så är för att simulera ett realistisk arbetsflöde där en (fikitiv) frontend-utvecklare nu överlämnat sitt arbete, och där det nu är dags att koncentrera sig på backend-utveckling.
 
-Varsam revidering, tillägg och funktioner – som användning av semantiska element, kodseparereing, menyhantering samt vissa användning av Bootstrap – har bearbetats om från den ursprungliga mallen.
+Det betyder i detta läge att kontrollera så att koden för HTML, CSS och javascript verkligen är -tillräckligt- korrekt. Med mallen från w3schools innebär det varsam revidering, där tillägg och funktioner har bearbetats om från den ursprungliga mallen.
+
+Här är en lista på vad som gjorts med mallen när detta arbete är (återigen) _tillräckligt_ klart:
 
 _OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eget arbete som används_.
 
