@@ -61,10 +61,11 @@ I detta steg ska strukturen för databasen defineras, inklusive tabeller och der
 
 3. **Skapa Relationer:** Bestäm relationerna mellan dina tabeller. Är de one-to-one, one-to-many, eller many-to-many? Skapa nödvändiga främmande nycklar (foreign keys) och index för att effektivisera sökningar och upprätthålla integritet.
 
-4. **Normalisering:** Normalisera dina databastabeller för att minimera redundans och beroenden. Detta förbättrar databasens effektivitet och förenklar framtida underhåll. Steget nämns här för sakens skull här, men för WSP1 som i praktiken handlar om mycket små tabeller och inte speciellt komplexa databaser så är detta steg inte nödvändigt. Se bara till att du har ett unikt ID för varje tabell, bra namn och endast ett värde i varje cell så räcker det. Se kurslitteratur om du vill testa att analysera och normalisera din databas.
+4. **Normalisering:** Steget nämns här, men är inget kurskrav. Se vidare under "Databasen: tabeller och attribut".
 
 5. **Säkerhet och Integritet:** Definiera säkerhetsåtgärder för att skydda din data, såsom kryptering av känslig information och upprättande av rättighetsnivåer för åtkomst av data.
 
+För en detaljerad guide om hur du utformar och implementerar en databas för ditt projekt, besök wikisidan "Databasen: tabeller och attribut".
 
 ## Steg 5: Kommunikation med Databasen
 
