@@ -1,4 +1,4 @@
-## Steg 4: Databasen - Tabeller och Attribut
+## Steg för att upprätta en databas
 
 En väldesignad databas är grundläggande för att stödja applikationens datahantering. I detta steg ska strukturen för databasen defineras, inklusive tabeller och deras attribut, som ska användas av modellen (Model) i MVC-arkitekturen.
 
