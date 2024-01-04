@@ -25,16 +25,16 @@ _OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eg
 
 Detta projektet använder GitHub för versionshantering och dokumentation (för andra tekniska krav, se under _Tekniska krav, installation och förutsättningar_).
 
-Du kan göra samma sak, eller välja att använda den lite mer enklare dokumentationsmallen du hittar i Google Classroom. Tänk på att ditt projekt måste vara *public* för att använda wiki (betalversioner av GitHub ska kunna använda wiki ändå).
+Du kan göra samma sak, eller välja att använda den lite mer enklare dokumentationsmallen du hittar i Google Classroom. Tänk på att ditt projekt måste vara **public** för att använda wiki (betalversioner av GitHub ska kunna använda wiki ändå).
 
-Oavsett vad du väljer: momentet bör planeras och påbörjas redan från start.
+Oavsett vad du väljer: momentet bör planeras och påbörjas redan från start. Som du noterar i denna wiki är det ganska många sidor att göra, och kikar du i mallen för kursens Google Classrom, är det även där ganska omfattande moment det handlar om. Gör inte misstaget att lägga för lite tid på denna del.
 
 ## Steg 3: Grundläggande MVC-struktur
 
 Efter den grundläggande kodsepareringen (där du skilt på html, css och js till egna filer/mappar) bör en grundläggande MVC-struktur skapas.
     1. gör dina filer till PHP-filer. Glöm inte lägga till en tom index.html i varje publik mapp!
     2. skilj ut header, navigering och footer och gör dem till template-filer, och infoga dem med require eller include.
-    3. dela upp din struktur i några huvusakliga mappar. I din root ska till exempel finnas olika mappar för olika funktioner, databasdetaljer,  gränssnitt, etc (se vidare i wiki).
+    3. dela upp din struktur i några huvusakliga mappar. I din root ska till exempel finnas olika mappar för olika funktioner, databasdetaljer,  gränssnitt, etc (se vidare här i wikin under MVC-struktur).
 
 ## Steg 4: Databas och Tabeller
 
