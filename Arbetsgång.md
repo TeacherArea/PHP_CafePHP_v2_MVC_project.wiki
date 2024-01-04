@@ -9,7 +9,7 @@ Det betyder i detta läge att kontrollera så att koden för HTML, CSS och javas
 
 Här är en lista på vad som gjorts med mallen när detta arbete är (återigen) _tillräckligt_ klart:
 
-- införande av semantiska element för innehåll
+- införande av semantiska element för innehåll (har du glömt orsaken till semantiska element? Se kurslitteratur för WU1)
   - &lt;nav&gt;
   - &lt;section&gt;
   - &lt;label&gt; i formulär, eller alternativt som i detta fall lägga till aria-label="" då designern vill använda placeholder istället för label 
