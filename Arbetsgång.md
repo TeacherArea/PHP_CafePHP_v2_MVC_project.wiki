@@ -32,6 +32,7 @@ Oavsett vad du väljer: momentet bör planeras och påbörjas redan från start.
 ## Steg 3: Grundläggande MVC-struktur
 
 Efter den grundläggande kodsepareringen (där du skilt på html, css och js till egna filer/mappar) bör en grundläggande MVC-struktur skapas.
+
     1. gör dina filer till PHP-filer. Glöm inte lägga till en tom index.html i varje publik mapp!
     2. skilj ut header, navigering och footer och gör dem till template-filer, och infoga dem med require eller include.
     3. dela upp din struktur i några huvusakliga mappar. I din root ska till exempel finnas olika mappar för olika funktioner, databasdetaljer,  gränssnitt, etc (se vidare här i wikin under MVC-struktur).
