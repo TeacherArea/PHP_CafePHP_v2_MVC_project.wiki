@@ -56,10 +56,10 @@ För en mer djupgående förståelse av MVC-strukturen och hur man bäst impleme
 I detta steg ska strukturen för databasen defineras, inklusive tabeller och deras attribut, som ska användas av modellen (Model) i MVC-arkitekturen.
 
 1. **Skapa användarkonton:** Fundera över vilka kategorier/roller som ska använda databasen, och lägg sen till en användare som ges olika roller med rättigheter. För Café PHP är det
-  1. **Utvecklare**. Roll: Admin, ska ha tillgång till alla rättigheter
-  2. **Chef/ägare**. Roll: Management, ska har tillgång till drift och personal
-  3. **Personal**. Roll: Writer, ska kunna sköta blogg och bordsreservationer
-  4. *Medlem*. Roll: Member, ska kunna kommentera blogginlägg och beställa från webbshoppen
+   1. **Utvecklare**. Roll: Admin, ska ha tillgång till alla rättigheter
+   2. **Chef/ägare**. Roll: Management, ska har tillgång till drift och personal
+   3. **Personal**. Roll: Writer, ska kunna sköta blogg och bordsreservationer
+   4. *Medlem*. Roll: Member, ska kunna kommentera blogginlägg och beställa från webbshoppen
 
 2. **Definiera Tabeller:** Identifiera de entiteter som din applikation behöver hantera, såsom användare, blogginlägg, kommentarer, produkter, etc. För varje entitet, skapa en tabell i databasen.
 
