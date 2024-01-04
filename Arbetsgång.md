@@ -63,8 +63,6 @@ I detta steg ska strukturen för databasen defineras, inklusive tabeller och der
 
 4. **Normalisering:** Steget nämns här, men är inget kurskrav. Se vidare under "Databasen: tabeller och attribut".
 
-5. **Säkerhet och Integritet:** Definiera säkerhetsåtgärder för att skydda din data, såsom kryptering av känslig information och upprättande av rättighetsnivåer för åtkomst av data.
-
 För en detaljerad guide om hur du utformar och implementerar en databas för ditt projekt, besök wikisidan "Databasen: tabeller och attribut".
 
 ## Steg 5: Kommunikation med Databasen
