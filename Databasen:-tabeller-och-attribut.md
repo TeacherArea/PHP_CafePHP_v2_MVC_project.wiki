@@ -12,51 +12,53 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 ## Diagram över Café PHP:s databas
 
-Databasen består av sex tabeller, med följande attribut (typ inom parantes). Lägg märke till att tabellerna har pluralis i namnet, medan cellerna singularis (som med klasser vs objekt).
+Databasen består av sju tabeller, med följande attribut (typ inom parantes). Lägg märke till att tabellerna har pluralis i namnet, medan cellerna singularis (som med klasser vs objekt).
 
 - users
-  - user_id (int)
-  - user_username (varchar(20))
-  - user_firstname (varchar(50)) 
-  - user_lastname (varchar(50))
-  - user_password (varchar(50))
-  - user_email (varchar(50)) 
-  - user_webbsite (varchar(200)) 
-  - user_presentation (varchar(2000)) 
-  - roles (int(10))
-  - user_image (varchar(150))
-  - user_active_since (datetime)  
+  - user_id (INT AUTO_INCREMENT PRIMARY KEY)
+  - user_username (VARCHAR(20))
+  - user_firstname (VARCHAR(50))
+  - user_lastname (VARCHAR(50))
+  - user_password (VARCHAR(255)) // För hashade lösenord
+  - user_email (VARCHAR(50))
+  - user_website (VARCHAR(200))
+  - user_presentation (VARCHAR(2000))
+  - role_id (INT) // Främmande nyckel till roles-tabellen
+  - user_image (VARCHAR(150))
+  - user_active_since (DATETIME)
 
 - roles
-  - role_id
-  - guest (varchar(guest)) // role_id 1 (default)
-  - staff (varchar(staff))
-  - barista (varchar(barista))
-  - management (varchar(management))
-  - admin (varchar(admin))
-  
+  - role_id (INT AUTO_INCREMENT PRIMARY KEY)
+  - role_name (VARCHAR(50)) // 'guest', 'staff', 'barista', 'management', 'admin'
 
 - articles
-  - user_id
-  - article_id (int(10))
-  - article_title varchar(100)
-  - article_text varchar(3000)
-  - article_category int(10)
+  - article_id (INT AUTO_INCREMENT PRIMARY KEY)
+  - user_id (INT) // Främmande nyckel till users-tabellen
+  - article_title (VARCHAR(100))
+  - article_text (VARCHAR(3000))
+  - category_id (INT) // Främmande nyckel till categories-tabellen
 
 - comments
-  - comment_id (int(10))
-  - article_id
-  - comment_text (varchar(3000))
-  - comment_date (datetime(10))
+  - comment_id (INT AUTO_INCREMENT PRIMARY KEY)
+  - article_id (INT) // Främmande nyckel till articles-tabellen
+  - user_id (INT) // Främmande nyckel till users-tabellen
+  - comment_text (VARCHAR(3000))
+  - comment_date (DATETIME)
 
-- products (beror på valt webbapi)
-  - product_id (varchar(10))
+- products
+  - product_id (INT AUTO_INCREMENT PRIMARY KEY)
+  - product_name (VARCHAR(100))
+  - // Andra produktattribut beroende på API
 
 - orders
-  - order_id (inte(10))
-  - user_id
-  - products_id
+  - order_id (INT AUTO_INCREMENT PRIMARY KEY)
+  - user_id (INT) // Främmande nyckel till users-tabellen
+  - order_date (DATETIME)
 
+- order_details // Mellantabell för att hantera flera produkter i en order
+  - order_id (INT) // Främmande nyckel till orders-tabellen
+  - product_id (INT) // Främmande nyckel till products-tabellen
+  - quantity (INT)
 
 ## Kommunikation med Databasen
 
