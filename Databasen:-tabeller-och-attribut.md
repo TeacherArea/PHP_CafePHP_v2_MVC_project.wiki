@@ -12,7 +12,13 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 ## Diagram över Café PHP:s databas
 
-[text och diagram här]
+Databasen består av sex tabeller
+- comments
+- articles
+- users
+- products
+- order
+- roles
 
 ## Kommunikation med Databasen
 
