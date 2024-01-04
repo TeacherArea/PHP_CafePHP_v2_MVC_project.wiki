@@ -39,6 +39,19 @@ Efter den grundläggande kodsepareringen (där du skilt på html, css och js til
 
 Se vidare här i wikin under "Arkitektur och struktur" (du kan även använda vad kurslitteraturen kallar för "Enkel struktur", även om det inte är optimalt).
 
+## Steg 3: Grundläggande struktur på väg mot en MVC-struktur
+
+Efter att ha separerat HTML, CSS och JavaScript i egna filer och mappar, är det dags att skapa en grundstruktur som leder mot en MVC-arkitektur (Model-View-Controller). MVC är en designmetodik som hjälper till att organisera din kod i modeller, vyer och kontrollers, vilket förenklar utveckling och underhåll av större applikationer.
+
+1. **Konvertera Filer till PHP:** Gör om dina HTML-filer till PHP-filer för att kunna använda PHP:s server-side funktioner. Lägg till en tom `index.html` i varje publik mapp för att förhindra att filernas innehåll listas öppet.
+
+2. **Skapa Templates:** Separera återanvändbara delar som header, navigering och footer från huvudsidorna. Omvandla dessa delar till PHP-templates och infoga dem i dina sidor med `require` eller `include`. Detta gör att du kan ändra dessa element centralt utan att behöva redigera varje sida individuellt.
+
+3. **Organisera Mappstruktur:** Skapa en logisk mappstruktur i projektets root-mapp för att hålla isär olika typer av filer. Du kan ha mappar för modeller (som hanterar data), vyer (som presenterar innehåll till användaren) och kontrollers (som hanterar användarens interaktioner med applikationen). Inom varje mapp, lägg till filer som är relevanta för dess syfte.
+
+För en mer djupgående förståelse av MVC-strukturen och hur man bäst implementerar den, se avsnittet "Arkitektur och struktur" i wikin. Om du väljer att använda den "Enkla strukturen" som nämns i kurslitteraturen, var medveten om att detta kan vara tillräckligt för mindre projekt, men det är inte optimalt för större, mer komplexa system.
+
+
 ## Steg 4: Databas och Tabeller
 
 ## Steg 5: Kommunikation med Databasen
