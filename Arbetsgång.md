@@ -1,5 +1,19 @@
-# Möjlig arbetsgång
 Denna sida beskriver den övergripande arbetsflödet som eleverna _kan_ följa under projektet. Varje steg är kritiskt för att bygga en fungerande och säker webbapplikation som möter de uppsatta målen.
+
+## Meny för arbetsgång {#content}
+1. [Starta med Frontend-Layout](#steg-1-starta-med-frontend-layout)
+2. [Versionshantering och Dokumentation](#steg-2-versionshantering-och-dokumentation)
+3. [Grundläggande struktur på väg mot en MVC-struktur](#steg-3-grundläggande-struktur-på-väg-mot-en-mvc-struktur)
+4. [Databas och Tabeller](#steg-4-databas-och-tabeller)
+5. [Kommunikation med Databasen](#steg-5-kommunikation-med-databasen)
+6. [Inkludera olika former av säkerhet](#steg-6-inkludera-olika-former-av-säkerhet)
+7. [Blog](#steg-7-blog)
+8. [Bygg en mindre webshop](#steg-8-bygg-en-mindre-webshop)
+9. [Kontaktformuläret](#steg-9-kontaktformuläret)
+10. [Testning](#steg-10-testning)
+11. [Utvärdering](#steg-11-utvärdering)
+12. [Lansering](#steg-12-lansering)
+
 
 ## Steg 1: Starta med Frontend-Layout
 
@@ -21,11 +35,13 @@ Här är en lista på vad som gjorts med mallen när detta arbete kan anses (åt
 
 _OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eget arbete som används_.
 
+[Tillbaka till menyn för arbetsgång](#content)
+
 ## Steg 2: Versionshantering och Dokumentation
 
 Detta projektet använder GitHub för versionshantering och dokumentation (för andra tekniska krav, se under _Tekniska krav, installation och förutsättningar_).
 
-Du kan göra samma sak, eller välja att använda den lite mer enklare dokumentationsmallen du hittar i Google Classroom. Tänk på att ditt projekt måste vara **public** för att använda wiki (betalversioner av GitHub ska kunna använda wiki ändå).
+Du kan göra samma sak, eller välja att för utvecklingen enbart ha projektet lokalt (inte lika effektivt) och för dokumentationen använda den lite mer enklare dokumentationsmallen du hittar i Google Classroom. Tänk på att ditt projekt måste vara **public** för att använda wiki (betalversioner av GitHub ska kunna använda wiki ändå).
 
 Oavsett vad du väljer: momentet bör planeras och påbörjas redan från start. Som du noterar i denna wiki är det ganska många sidor att göra, och kikar du i mallen för kursens Google Classrom, är det även där ganska omfattande moment det handlar om. Gör inte misstaget att lägga för lite tid på denna del.
 
