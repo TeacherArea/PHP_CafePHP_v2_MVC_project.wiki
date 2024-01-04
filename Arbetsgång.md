@@ -9,7 +9,8 @@ Det betyder i detta läge att kontrollera så att koden för HTML, CSS och javas
 
 Här är en lista på vad som gjorts med mallen när detta arbete är (återigen) _tillräckligt_ klart:
 
-- införande av semantiska element för innehåll (nav, section, label i formulär, etc)
+- införande av semantiska element för innehåll
+  - nav, section, label i formulär, etc)
 - korrekt införande av rubriker
 - kodseparereing (separerade filer för css, script)
 - nerladdade bilder som gör dem lokala
