@@ -177,3 +177,33 @@ Här är ett exempel på hur du kan genomföra ett manuellt funktionstest:
 - Lägg till och ta bort varor från kundvagnen i webbshoppen.
 
 Kom ihåg att dokumentera dina tester och eventuella problem du stöter på.
+
+## Steg 11: Utvärdering
+Skolverket vill ju även att en viss utvärdering ska sker. Den kan du göra antingen i ditt dokumentaionsdokument, om du valt att arbeta där, eller på ett GitHub Wiki. Beroende på vilken nivå du siktar på (E till A), varierar djupet och detaljrikedomen i din dokumentation och utvärdering.
+
+### För Betyg E:
+1. Gör en grundläggande beskrivning av de steg du har genomfört.
+2. Ge enkel feedback på hur projektet gick, inklusive grundläggande problem du stött på och hur du löste dem.
+3. Välj några grundläggande säkerhetsrisker i din applikation och beskriv hur du har hanterat dem.
+
+### För Betyg A:
+1. Skapa en detaljerad och omfattande dokumentation av ditt arbete, inklusive alla tekniska och designrelaterade aspekter av projektet.
+2. Ge en djupgående analys av projektets framgångar och utmaningar, inklusive detaljerad beskrivning av hur du löste specifika problem.
+3. Identifiera och diskutera flera potentiella säkerhetsrisker och sårbarheter. Beskriv avancerade åtgärder du har vidtagit för att säkra din applikation.
+
+### Gemensamma Punkter:
+Oavsett betygsnivå, inkludera följande i din dokumentation och utvärdering:
+- En beskrivning av applikationens funktioner och användargränssnitt.
+- En översikt av den använda kodstrukturen och teknikerna.
+- En diskussion om hur projektet kunde förbättras i framtiden.
+
+Denna utvärderingsprocess ger dig möjlighet att reflektera över dina färdigheter och förståelse inom webbutveckling, samt att identifiera områden för framtida lärande och utveckling.
+
+## Steg 12: Lansering (ingår inte i kursen)
+Nu när din webbapplikation är klar och testad är det dags att lansera den. Detta innebär:
+
+1. Val av webbhotellstjänst. Det finns många alternativ som Amazon Web Services, Google Cloud, eller en mer traditionell webbhotellstjänst.
+
+2. Konfiguration av din valda server. Detta inkluderar att ställa in databasen (då din lokala applikation och valt webbhotells är två olika saker. Vanligen går det att ganska enkelt exportera sin databas och ladda upp den), konfigurera servermiljön, och säkerställa att allt är installerat.
+
+3. Publicering. Ladda upp din applikation till servern och genomför slutliga tester för att säkerställa att allt fungerar som det ska på den miljön.
