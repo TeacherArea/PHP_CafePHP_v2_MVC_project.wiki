@@ -29,13 +29,15 @@ Du kan göra samma sak, eller välja att använda den lite mer enklare dokumenta
 
 Oavsett vad du väljer: momentet bör planeras och påbörjas redan från start. Som du noterar i denna wiki är det ganska många sidor att göra, och kikar du i mallen för kursens Google Classrom, är det även där ganska omfattande moment det handlar om. Gör inte misstaget att lägga för lite tid på denna del.
 
-## Steg 3: Grundläggande MVC-struktur
+## Steg 3: Grundläggande struktur på väg mot en MVC-struktur
 
-Efter den grundläggande kodsepareringen (där du skilt på html, css och js till egna filer/mappar) bör en grundläggande MVC-struktur skapas.
+Efter den grundläggande kodsepareringen (där du skilt på html, css och js till egna filer/mappar) bör en grundläggande MVC-struktur skapas. Här några steg det innebär:
 
 1. gör dina filer till PHP-filer. Glöm inte lägga till en tom index.html i varje publik mapp!
 2. skilj ut header, navigering och footer och gör dem till template-filer, och infoga dem med require eller include.
-3. dela upp din struktur i några huvusakliga mappar. I din root ska till exempel finnas olika mappar för olika funktioner, databasdetaljer,  gränssnitt, etc (se vidare här i wikin under MVC-struktur).
+3. dela upp din struktur i några huvusakliga mappar. I din root ska till exempel finnas olika mappar för olika funktioner, databasdetaljer,  gränssnitt, etc. Och i dessa mappar skall det naturligtvis finnas adekvata filer med kod i
+
+Se vidare här i wikin under "Arkitektur och struktur" (du kan även använda vad kurslitteraturen kallar för "Enkel struktur", även om det inte är optimalt).
 
 ## Steg 4: Databas och Tabeller
 
