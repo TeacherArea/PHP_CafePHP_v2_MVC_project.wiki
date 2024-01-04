@@ -13,7 +13,7 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 ## Kommunikation med Databasen
 
-Efter att ha upprättat en solid databasstruktur är nästa steg att etablera kommunikation mellan din applikation och databasen. Detta innebär att implementera MVC-mönstret för att skapa en tydlig separation av ansvar mellan användargränssnittet, affärslogiken och datalagret.
+Efter att ha upprättat en solid databasstruktur är nästa steg att etablera kommunikation mellan din applikation och databasen. Eftersom detta projekt implementerar MVC-mönstret måste det vara skapat först. Här en repetition:
 
 1. **Models:** Skapa modeller som representerar och hanterar data från dina databastabeller. Modellerna ska inkludera funktioner för att hämta, infoga, uppdatera och ta bort data.
 
@@ -26,6 +26,8 @@ Efter att ha upprättat en solid databasstruktur är nästa steg att etablera ko
 5. **CRUD-Operationer:** Implementera CRUD (Create, Read, Update, Delete) operationer inom dina modeller. Starta med enkel funktionalitet, som att lägga till en användare eller ett blogginlägg, och bygg vidare därifrån.
 
 6. **Säkerhet:** Säkerställ att alla databasförfrågningar är skyddade mot SQL-injektioner genom att använda förberedda uttalanden och parameteriserade frågor.
+
+### Kodexempel på kommunikation med databasen
 
 Exempel på en enkel kontroller för att lägga till ett blogginlägg kan se ut så här i pseudokod:
 
