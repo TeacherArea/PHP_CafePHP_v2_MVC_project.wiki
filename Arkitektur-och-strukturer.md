@@ -1,4 +1,4 @@
-## Meny för Arkitektur och strukturer
+## Meny för arkitektur och strukturer
 
 1. [Varför planera arkitektur, ramverk och strukturer?](#varför-planera-arkitektur-ramverk-och-strukturer)
 2. ["Enkel struktur"](#enkel-struktur)
@@ -37,6 +37,8 @@ Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte
 Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kommit att se ut (om en sådan använts för Café PHP):
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
+
+[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
 ## MVC (Model View Controller)
 Café PHP använder ramverket MVC (Model View Controller). En grundläggande arbetsgång kan då vara att implementera följande:
