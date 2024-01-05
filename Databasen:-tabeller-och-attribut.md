@@ -1,3 +1,11 @@
+## Meny för databasen: tabeller och attribut
+[Steg för att upprätta en databas](#steg-för-att-upprätta-en-databas)
+[Måste man skapa en så komplicerad databas?](#måste-man-skapa-en-så-komplicerad-databas)
+[Diagram över Café PHP:s databas](#diagram-över-cafe-php-s-databas)
+[Bild på hur tabellen users ser ut i phpMyAdmin](#bild-på-hur-tabellen-users-ser-ut-i-phpMyAdmin)
+[Kommunikation med Databasen](#kommunikation-med-databasen)
+[Kodexempel: kommunikation med databasen](kodexempel-kommunikation-med-databasen)
+
 ## Steg för att upprätta en databas
 
 En väldesignad databas är grundläggande för att stödja applikationens datahantering. I detta steg ska strukturen för databasen defineras, inklusive tabeller och deras attribut, som ska användas av modellen (Model) i MVC-arkitekturen.
@@ -10,7 +18,7 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 4. **Normalisering:** <sup>[1]</sup> Normalisera dina databastabeller för att minimera redundans och beroenden. Detta förbättrar databasens effektivitet och förenklar framtida underhåll. Detta steg nämns för sakens skull här, men för WSP1 som i praktiken handlar om mycket små tabeller och inte speciellt komplexa databaser så är detta steg inte nödvändigt. Se bara till att du har ett unikt ID för varje tabell, bra namn och endast ett värde i varje cell så räcker det.
 
-## Måste man skapa en så komplicerad databas, med till exempel relationer och olika nycklar?
+## Måste man skapa en så komplicerad databas?
 
 ### 1) Nja ... eller?
 
@@ -152,7 +160,7 @@ Efter att ha upprättat en solid databasstruktur är nästa steg att etablera ko
 
 Gå alltså till [Arkitektur och strukturer](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arkitektur-och-strukturer) för att göra detta steg först. Därefter blir nedstående kodexempel relevant.
 
-### Kodexempel på kommunikation med databasen
+### Kodexempel: kommunikation med databasen
 
 Exempel på en enkel kontroller för att lägga till ett blogginlägg kan se ut så här:
 
@@ -173,4 +181,6 @@ function addPost($postData) {
     }
 }
 
-[Aktuell database: frontend](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/database) |
+```
+
+[Aktuell database: frontend](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/database) | [Tillbaka till menyn]()
