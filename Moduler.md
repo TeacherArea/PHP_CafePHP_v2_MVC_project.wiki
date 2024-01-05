@@ -8,6 +8,8 @@
 
 ## Användarautentisering
 Text
+Text
+
 
 [Aktuell branch: users](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/users) | [Tillbaka till menyn]()
 
