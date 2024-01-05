@@ -47,5 +47,20 @@ Café PHP använder ramverket MVC (Model View Controller). En grundläggande arb
 Men, var bör till exempel hemsidans html, css, javascript placeras? Inte i mappen _Views_, även om det är lätt att tro det. Den publika delen av en hemsida ges, precis som med "Enkel struktur" ovan, en egen mapp i projektmappen; nedan kallad _public_. Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så kan en sådan struktur komma att se ut så här:
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
-## Ytterligare
+### Steg-för-steg
+Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Dags att sätt igång.
+1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_.
+2. Lägga nu hela din tidigare struktur med html-filer, templates, css, img-mappar, javascript-mappstruktur, etc i en egen mapp du kallar _public_.
+3. Börja med att skapa följande tomma filer i mapparna
+   1. models
+      1. User.php (en klass som representerar användare och dess olika interaktioner med databasen)
+      2. Article.php (en klass för att hantera artiklar)
+      3. Comment.php (en klass för att hantera kommentarer)
+   2. views
+      1. 
+      2. 
+      
+   3. controllers: 
+
+
 Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
