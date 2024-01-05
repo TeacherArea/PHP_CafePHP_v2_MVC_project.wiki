@@ -47,17 +47,19 @@ Oavsett vad du väljer: momentet bör planeras och påbörjas redan från start.
 
 [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
-## Steg 3: Grundläggande struktur på väg mot en MVC-struktur
+## Steg 3: Skapa arkitektur och struktur (helst MVC)
 
 Efter att ha separerat HTML, CSS och JavaScript i egna filer och mappar, är det dags att skapa en grundstruktur som leder mot en MVC-arkitektur (Model-View-Controller). MVC är en designmetodik som hjälper till att organisera din kod i modeller, vyer och kontrollers, vilket förenklar utveckling och underhåll av större applikationer.
 
 1. **Konvertera Filer till PHP:** Gör om dina HTML-filer till PHP-filer för att kunna använda PHP:s server-side funktioner. Lägg till en tom `index.html` i varje publik mapp för att förhindra att filernas innehåll listas öppet.
 
-2. **Skapa Templates:** Separera återanvändbara delar som header, navigering och footer från huvudsidorna. Omvandla dessa delar till PHP-templates och infoga dem i dina sidor med `require` eller `include`. Detta gör att du kan ändra dessa element centralt utan att behöva redigera varje sida individuellt.
+2. **Organisera Mappstruktur:** Skapa en logisk mappstruktur i projektets root-mapp för att hålla isär olika typer av filer. Du kan ha mappar för modeller (som hanterar data), vyer (som presenterar innehåll till användaren) och kontrollers (som hanterar användarens interaktioner med applikationen). Inom varje mapp, lägg till filer som är relevanta för dess syfte.
 
-3. **Organisera Mappstruktur:** Skapa en logisk mappstruktur i projektets root-mapp för att hålla isär olika typer av filer. Du kan ha mappar för modeller (som hanterar data), vyer (som presenterar innehåll till användaren) och kontrollers (som hanterar användarens interaktioner med applikationen). Inom varje mapp, lägg till filer som är relevanta för dess syfte.
+3. **Skapa Templates:** Separera återanvändbara delar som header, navigering och footer från huvudsidorna. Omvandla dessa delar till PHP-templates och infoga dem i dina sidor med `require` eller `include`. Detta gör att du kan ändra dessa element centralt utan att behöva redigera varje sida individuellt. Tanken är att din index.php (ingångspunkten för applikationen) enbart ska innehålla referenser till olika filer. Du kan behöva göra om routingen. Testa så allt ser ut som tidigar.
 
-För en mer detaljer om MVC-strukturen, se avsnittet "Arkitektur och struktur" i wikin. Om du väljer att använda den "Enkla strukturen" som nämns i kurslitteraturen, var medveten om att detta kan vara tillräckligt för mindre projekt, men det är inte optimalt för större, mer komplexa system.
+4. Finslipa med några väl valda arrayer (kanske för visning av personalkort och menyer), globala variabler (kanske för företagsnamn och sidnamn) och lägg till finesser som anropa serverns klocka för att i footern alltid visa rätt år efter en Copyright symbol, etc.
+
+För en mer detaljer om MVC-strukturen, se avsnittet "Arkitektur och struktur" i wikin. Om du väljer att använda den "Enkla strukturen", så var medveten om att detta kan vara tillräckligt för mindre projekt, men det är inte optimalt för större, mer komplexa system.
 
 [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
