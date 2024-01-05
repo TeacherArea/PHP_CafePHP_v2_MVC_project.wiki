@@ -129,9 +129,4 @@ Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen 
 
 7. Testa sidorna. Inget ska se ut att ha hänt. Än.
 
-[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
-
-## Glöm inte
-Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
-
-[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
+[Aktuell branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/frontend) | [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
