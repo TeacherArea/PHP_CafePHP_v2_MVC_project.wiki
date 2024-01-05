@@ -1,13 +1,11 @@
 ## Meny för Arkitektur och strukturer
 
-1. [Varför planera arkitektur, ramverk och strukturer?](#varför-planera-arkitektur-ramverk-och-strukturer?)
+1. [Varför planera arkitektur, ramverk och strukturer?](#varför-planera-arkitektur-ramverk-och-strukturer)
 2. ["Enkel struktur"](#enkel-struktur)
 3. [Grundläggande struktur på väg mot en MVC-struktur](#steg-3-grundläggande-struktur-på-väg-mot-en-mvc-struktur)
-4. [Databas och Tabeller](#steg-4-databas-och-tabeller)
-5. [Kommunikation med Databasen](#steg-5-kommunikation-med-databasen)
-6. [Inkludera olika former av säkerhet](#steg-6-inkludera-olika-former-av-säkerhet)
-7. [Blog](#steg-7-blog)
-8. [Bygg en mindre webshop](#steg-8-bygg-en-mindre-webshop)
+4. [MVC (Model View Controller)](#mvc-model-view-controller)
+5. [Steg-för-steg: Skapa struktur, mappa och filer](#steg-för-steg-skapa-struktur-mappar-och-filer)
+6. [Steg-för-steg: integrera ditt gränssnitt till den nya strukturen](#steg-för-steg-integrera-ditt-gränssnitt-till-den-nya-strukturen)
 
 ## Varför planera arkitektur, ramverk och strukturer?
 Eftersom vi människor vanligen inte i huvudet kan hålla reda på tusentals aspekter, och definitivt inte efter några år komma ihåg dem.
@@ -61,7 +59,7 @@ Men, var bör till exempel hemsidans html, css, javascript placeras? Inte rätt 
 ### Inledande steg-för-steg
 Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan se svårt och avskräckande ut i början, men det handlar om (_tro´t om du vill_) om att det faktiskt ska vara lättare att skapa och underhålla hemsidor för dig i framtiden. Har du dessutom gjort en bra dokumentation med lite diagram och annat, så kommer du har full kontroll.
 
-### Steg-för-steg: Skapa struktur, mappa och filer
+### Steg-för-steg: Skapa struktur, mappar och filer
 
 1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_.
 
