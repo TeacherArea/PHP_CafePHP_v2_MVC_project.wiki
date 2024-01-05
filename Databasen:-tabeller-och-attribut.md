@@ -12,7 +12,7 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 ## Måste man skapa en så komplicerad databas, med till exempel relationer och olika nycklar?
 
-### Nja ... eller?
+### 1) Nja ... eller?
 
 För kursmålen: nej. I skrivande stund (240105) finns det inget som för Webbserverprogrammering 1 säger att du behöver kunna allt om databaser. Det fungerar att använda PHP i kombination med SQL för att hämta ut all slags data ur en eller flera tabeller. Du bör dock ge varje tabell ett unikt id som räknas upp automatiskt.
 
@@ -48,7 +48,7 @@ $article = $stmt->fetch();
 > - _Varje rad ska vara unik, det vill säga det ska inte finnas några dubbletter av rader_.
 > - _Ordningen på de lagrade dataraderna ska inte påverka databasens integritet._
 
-### Ja! Och några bra skäl är:
+### 2) Ja! Och några bra skäl är:
 
 - Dataintegritet: Genom att definiera främmande nycklar i databasen, kan du garantera referentiell integritet. Detta innebär att databasen automatiskt ser till att det inte finns några hänvisningar till icke-existerande data. Till exempel, om du har en tabell för blogginlägg och en annan för kommentarer, säkerställer en främmande nyckel att varje kommentar är kopplad till ett existerande inlägg.
 - Underhåll och skalbarhet: När affärslogik och relationer hanteras av databasen blir det lättare att underhålla och skala systemet. Om du någonsin behöver ändra strukturen eller logiken, kan du göra detta centralt i databasen utan att behöva söka igenom och ändra i PHP-kod som är utspridd över flera filer.
