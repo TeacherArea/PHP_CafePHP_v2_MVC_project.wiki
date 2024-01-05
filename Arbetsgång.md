@@ -116,7 +116,7 @@ Dessa består av att införa olika funktioner för att kontrollera användarbete
 
 Se kurslitteratur för mer information, och för implementering av än högre säkerhet.
 
-[Aktuell bransh: security](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/security) |[Tillbaka till menyn](#meny-för-arbetsgång)
+[Aktuell branch: security](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/security) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 7: Blog
 
