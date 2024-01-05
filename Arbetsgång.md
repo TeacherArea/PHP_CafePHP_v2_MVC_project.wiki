@@ -35,7 +35,7 @@ Här är en lista på vad som gjorts med mallen när detta arbete kan anses (åt
 
 _OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eget arbete som används_.
 
-[Branch frontend](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/frontend) | [Tillbaka till menyn](#meny-för-arbetsgång)
+[Aktuell branch: frontend](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/frontend) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 2: Versionshantering och Dokumentation
 
@@ -116,7 +116,7 @@ Dessa består av att införa olika funktioner för att kontrollera användarbete
 
 Se kurslitteratur för mer information, och för implementering av än högre säkerhet.
 
-[Tillbaka till menyn](#meny-för-arbetsgång)
+[Aktuell bransh: security](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/security) |[Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 7: Blog
 
@@ -165,7 +165,7 @@ Följ dessa steg för att implementera ett säkert och fungerande kontaktformul�
 
 5. Efter att e-postmeddelandet har skickats, visa en bekräftelse till användaren att deras meddelande har mottagits. Detta kan vara en enkel meddelandetext på skärmen eller, ännu bättre, en omdirigering till en tack-sida.
 
-[Tillbaka till menyn](#meny-för-arbetsgång)
+[Aktuell branch: mail](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/mail) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 10: Testning
 Testning är ett ganska omfattande steg, och kan vid ett professionellt projekt inkludera enhetstestning, integrationstestning, olika funktionella testers, säkerhetstestning, prestandatestning, etc., med verkyg som PHPUnit, Selenium, Apache JMeter, etc.
