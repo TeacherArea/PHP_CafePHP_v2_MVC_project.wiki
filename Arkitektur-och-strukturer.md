@@ -14,7 +14,7 @@ Och några fel skäl kan vara
 
 Se relevant kursmaterial i kursens Google Classroom för mer information om och skillnaderna mellan vad som avses med arkitektur, ramverk och strukturer
 
-## "Enkel struktur" eller någon annan (som MVC)?
+## "Enkel struktur"
 Du har vid det här laget insett att ett serverprojekt innebär att det blir ganska mycket kod, och att man placerar och hänvisar till den på många olika ställen. En grundläggande orsak med att ha en genomtänkt struktur är behovet av att dels separera olika delar av koden (till exempel skilja mellan användargränssnitt och logik), och dels att samla kod som hör ihop på samma ställe.
 
 En struktur som här kallas "enkel" (det finns inget officiellt namn) är ofta byggd intuitivt och kanske efter viss erfarenhet. Det finns inga regler eller rekommendationer att följa, så resultatet kan skifta rätt rejält. Sådana lösningar har använts och används fortfarande, inte bara av amatörer och nybörjare. Av naturliga skäl medför den lätt stora problem. Den stora styrkan är att man snabbt kommer igång. Och det är ju något sådant vi använt just för att komma igång i kursen.
@@ -29,7 +29,7 @@ Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kommit att 
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
 
-## Arbetsgång för momentet:
+## MVC (Model View Controller)
 Café PHP använder ramverket MVC (Model View Controller). En grundläggande arbetsgång kan då vara att implementera följande:
 
 1. **Models:** (egen mapp) representerar och hanterar data från databastabeller, inkluderat funktioner för att hämta, infoga, uppdatera och ta bort data.
@@ -50,7 +50,7 @@ Men, var bör till exempel hemsidans html, css, javascript placeras? Inte rätt 
 ### Inledande steg-för-steg
 Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan se svårt och avskräckande ut i början, men det handlar om (_tro´t om du vill_) om att det faktiskt ska vara lättare att skapa och underhålla hemsidor för dig i framtiden. Har du dessutom gjort en bra dokumentation med lite diagram och annat, så kommer du har full kontroll.
 
-Dags att sätt igång!
+### Steg-för-steg: Skapa struktur, mappa och filer
 
 1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_.
 
@@ -86,18 +86,30 @@ Dags att sätt igång!
       1. config.php (för att hantera databas- och ev. andra inställningar)
       2. Database.php (hanterar databasanslutningar och används av _models_)
 
-   6. I själva **projektmappen** (som du namngett till något relevant)
+   6. **projektmappen** (som du namngett till något relevant)
       1. routes.php
 
 Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen mapp _Http_ inuti mappen _app_ eller i mappen _config_. För små projekt fungerar root-mappen (alltså projektmappen) fint. MVC i sig har ingen specifik pacering av routes.php, så det handlar om personliga preferenser, och de konventioner eller krav som projektet har. Det är dock viktigt att vara konsekvent och att dokumentationen tydligt förklarar projektets struktur (i MVC-ramverket Laravel ligger motsvarande i en egen mapp som heter routes och i Symfoni ligger routingen vanligen i config/routes.yaml).
 
-4. Gör så att ditt gränssnitt fungerar med den nya strukturen
-   1. I header.php och footer.php inkluderas den HTML-kod som vanligtvis finns mellan <head> och </head> taggarna, samt den övre delen av <body> inklusive navigeringsmenyn.
-   2. I footer.php, inkludera den HTML-kod som vanligtvis placeras i slutet av HTML-dokumentet, som stängande </body> och </html> taggar, och ofta även JavaScript-filer.
-Integrera med Views:
+### Steg-för-steg: integrera ditt gränssnitt till den nya strukturen
 
-I dina vy-filer (*.php i views-mappen), börja varje fil med att inkludera header.php och avsluta med att inkludera footer.php. Detta kan göras med PHP:s include eller require funktioner.
+4. För att "koppla" ditt gränssnitt med struktur:
+   1. I header.php och footer.php inkluderas den HTML-kod som vanligtvis finns mellan &lt;head&gt; och &lt;/head&gt; taggarna, samt den övre delen av &lt;body&gt; inklusive navigeringsmenyn.
+   2. I footer.php, inkludera den HTML-kod som vanligtvis placeras i slutet av HTML-dokumentet, som stängande referenser till javascript, &lt;/body&gt; och &lt;/html&gt; taggar.
+   3. I mappen **Views** börja varje fil (alla *.php-filer i views-mappen) med att inkludera header.php och avsluta med att inkludera footer.php. Detta kan göras med PHP:s include eller require funktioner. Exempel:
+```
+<?php require 'path/to/header.php'; ?>
 
+<!-- Här börjar sidans unika innehåll -->
+<div>
+    <h1>Välkommen till vår hemsida!</h1>
+    <p>Det här är startsidan.</p>
+</div>
+<!-- Här slutar sidans unika innehåll -->
+
+<?php require 'path/to/footer.php'; ?>
+
+```
 
 ## Glöm inte
 Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
