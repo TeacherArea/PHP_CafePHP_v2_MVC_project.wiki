@@ -1,1 +1,27 @@
-Användarautentisering, bloggfunktionalitet, bordsbeställning, webbshop, etc.
+[Aktuell branch: users](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/users) | [Aktuell branch: blog](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/blog) | [Aktuell branch: reservations](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/reservations) | [Aktuell branch: webshop](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/webshop)|
+
+## Meny för Moduler
+[Användarautentisering](#användarautentisering)
+[Blogg](#blogg)
+[Bordsbeställning](#bordsbeställning)
+[Webbshop](#webbshop)
+
+## Användarautentisering
+Text
+
+[Aktuell branch: users](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/users) | [Tillbaka till menyn]()
+
+## Blogg
+Text
+[Aktuell branch: blog](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/blog) | [Tillbaka till menyn]()
+
+## Bordsbeställning
+Text
+
+[Aktuell branch: reservations](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/reservations) | [Tillbaka till menyn]()
+
+## Webbshop
+Text
+
+[Aktuell branch: webshop](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/webshop) | [Tillbaka till menyn]()
+
