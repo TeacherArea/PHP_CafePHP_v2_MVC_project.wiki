@@ -192,6 +192,8 @@ När allt är klart, och man tittar i "Designer" (en vy som bara syns om man kli
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/designer.jpg)
 
+[Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
+
 ## Kommunikation med Databasen
 
 Efter att ha upprättat en solid databasstruktur är nästa steg att etablera kommunikation mellan din applikation och databasen. Eftersom detta projekt implementerar MVC-mönstret _måste det vara skapat först_. Annars finns ju ingen $blogPost = new BlogPostModel(); eller en funktion som  $blogPost->insertPost($postData); i kodexemplet längst ner.
