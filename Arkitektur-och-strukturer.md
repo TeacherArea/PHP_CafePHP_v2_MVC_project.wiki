@@ -25,7 +25,7 @@ Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte
 - lägg logik i separata filer, med ibland viss kontrollerad access för besökare
 - lägg all känslig data, som till exempel databasens inloggningsuppgifter, i en mapp/fil besökare inte ges tillgång till 
 
-Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kommit att se ut (om en sådan använts för Café PHP).
+Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kommit att se ut (om en sådan använts för Café PHP):
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
 
@@ -44,7 +44,7 @@ Café PHP använder ramverket MVC (Model View Controller). En grundläggande arb
 
 6. **Säkerhet:** Säkerställ att alla databasförfrågningar är skyddade mot SQL-injektioner genom att använda förberedda uttalanden och parameteriserade frågor.
 
-Men, var bör till exempel hemsidans html, css, javascript placeras? Inte i mappen _Views_, även om det är lätt att tro det. Den publika delen av en hemsida ges, precis i med "Enkel struktur" ovan, en egen mapp i projektmappen; nedan kallad _public_. Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så kan en sådan struktur komma att se ut så här:
+Men, var bör till exempel hemsidans html, css, javascript placeras? Inte i mappen _Views_, även om det är lätt att tro det. Den publika delen av en hemsida ges, precis som med "Enkel struktur" ovan, en egen mapp i projektmappen; nedan kallad _public_. Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så kan en sådan struktur komma att se ut så här:
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
 ## Ytterligare
