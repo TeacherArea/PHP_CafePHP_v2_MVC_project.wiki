@@ -7,7 +7,13 @@
 4. [Webbshop](#webbshop)
 
 ## Användarautentisering
-Text
+Innan vi börjar med den andra modulerna är det logiskt att se till så att användarhanteringen fungerar som den ska. Funktioner som behövs är
+
+- lägga till användare
+- ta bort användare
+- editera användare
+
+Det saknas sen att se till så att användare kan byta lösenord om de glömt det. Men det blir en annan gång.
 
 [Aktuell branch: users](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/users) | [Tillbaka till menyn](#meny-för-moduler)
 
