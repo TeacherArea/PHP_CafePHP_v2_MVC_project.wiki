@@ -1,3 +1,12 @@
+1. [Starta med Frontend-Layout](#steg-1-starta-med-frontend-layout)
+2. [Versionshantering och Dokumentation](#steg-2-versionshantering-och-dokumentation)
+3. [Grundläggande struktur på väg mot en MVC-struktur](#steg-3-grundläggande-struktur-på-väg-mot-en-mvc-struktur)
+4. [Databas och Tabeller](#steg-4-databas-och-tabeller)
+5. [Kommunikation med Databasen](#steg-5-kommunikation-med-databasen)
+6. [Inkludera olika former av säkerhet](#steg-6-inkludera-olika-former-av-säkerhet)
+7. [Blog](#steg-7-blog)
+8. [Bygg en mindre webshop](#steg-8-bygg-en-mindre-webshop)
+
 ## Varför planera arkitektur, ramverk och strukturer?
 Eftersom vi människor vanligen inte i huvudet kan hålla reda på tusentals aspekter, och definitivt inte efter några år komma ihåg dem.
 
