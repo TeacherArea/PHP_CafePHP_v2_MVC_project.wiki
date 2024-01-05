@@ -135,7 +135,7 @@ _[g] Främmande nyckel till users-tabellen_
 | category_id (INT) <sup>[h]</sup>|
 | etc. <sup>[i]</sup> |
 
-_[h] främande nyckel till categories-tabellen
+_[h] främande nyckel till categories-tabellen_
 
 _[i] resterande produktattribut beroende på valt webb-API_
 
@@ -163,7 +163,7 @@ _[m] Främmande nyckel till products-tabellen_
 | categories |
 | ----- |
 | category_id (INT AUTO_INCREMENT PRIMARY KEY) | 
-| category (VARCHAR(100)) |
+| category_name (VARCHAR(100)) |
 
 _[c] Tanken är att lista statiska roller som 'varieties', 'machines', 'set', 'fittings', 'cleaning', hellre än enbart nummer_
 
