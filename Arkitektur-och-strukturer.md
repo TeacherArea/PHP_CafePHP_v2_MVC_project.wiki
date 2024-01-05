@@ -25,7 +25,7 @@ Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte
 - lägg logik i separata filer, med ibland viss kontrollerad access för besökare
 - lägg all känslig data, som till exempel databasens inloggningsuppgifter, i en mapp/fil besökare inte ges tillgång till 
 
-Så här kan en sådan lite mer genomtänkt mapp- och filstruktur se ut.
+Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kommit att se ut (om en sådan använts för Café PHP).
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
 
