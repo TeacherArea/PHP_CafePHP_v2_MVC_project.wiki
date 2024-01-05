@@ -7,12 +7,14 @@ Denna sida beskriver den övergripande arbetsflödet som eleverna _kan_ följa u
 4. [Databas och Tabeller](#steg-4-databas-och-tabeller)
 5. [Kommunikation med Databasen](#steg-5-kommunikation-med-databasen)
 6. [Inkludera olika former av säkerhet](#steg-6-inkludera-olika-former-av-säkerhet)
-7. [Blog](#steg-7-blog)
-8. [Bygg en mindre webshop](#steg-8-bygg-en-mindre-webshop)
-9. [Kontaktformuläret](#steg-9-kontaktformuläret)
-10. [Testning](#steg-10-testning)
-11. [Utvärdering](#steg-11-utvärdering)
-12. [Lansering](#steg-12-lansering)
+7. [Moduler](#moduler)
+    1. [Blog](#steg-7-blog)
+    2. [Webshop](#steg-8-webshop)
+    3. [Bordsreservationer](#steg-9-bordsreservationer)
+    4. [Kontaktformulär](#steg-10-kontaktformulär)
+8. [Testning](#steg-11-testning)
+9. [Utvärdering](#steg-11-utvärdering)
+10. [Lansering](#steg-12-lansering)
 
 
 ## Steg 1: Starta med Frontend-Layout
@@ -118,7 +120,9 @@ Se kurslitteratur för mer information, och för implementering av än högre s�
 
 [Aktuell branch: security](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/security) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
-## Steg 7: Blog
+## Moduler
+
+### Steg 7: Blog
 
 Utveckla kärnfunktioner som behövs för en bloggplattform (eller likande beroende på ditt projekt), samt integrera användarhantering och sessionshantering. Så här kan det se ut:
 
@@ -136,7 +140,7 @@ Utveckla kärnfunktioner som behövs för en bloggplattform (eller likande beroe
 
 [Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
-## Steg 8: Bygg en mindre webshop
+### Steg 8: Webshop
 
 I det här steget ska du skapa en grundläggande webshop som integrerar med ett webbaserat API för att hämta och visa produkter. Webbshoppen ska erbjuda funktionalitet för att bläddra bland varor, lägga till dem i en kundvagn och genomföra ett enkelt köp.
 
@@ -152,7 +156,13 @@ I det här steget ska du skapa en grundläggande webshop som integrerar med ett 
 
 [Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
-## Steg 9: Kontaktformuläret
+### Steg 9: Bordsreservationer
+
+Text
+
+[Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn](#meny-för-arbetsgång)
+
+## Steg 10: Kontaktformuläret
 
 Följ dessa steg för att implementera ett säkert och fungerande kontaktformulär:
 1. Använd det formulär för "kontakta oss" som finns i din frontend. Se till att varje inmatningsfält (som 'name', 'email', 'message' etc.) och 'submit'-knappen har unika och beskrivande `name`-attribut.
