@@ -47,7 +47,7 @@ Café PHP använder ramverket MVC (Model View Controller). En grundläggande arb
 Men, var bör till exempel hemsidans html, css, javascript placeras? Inte rätt av i mappen _Views_, även om det är lätt att tro det. Där ska visserligen filer som header.php, footer.php, och home.php placeras. Dessa filer anses vara "vyer" eftersom de är ansvariga för att visa innehållet till användaren. Men resterande publika del av en hemsida ges, precis som med "Enkel struktur" ovan, en egen mapp i projektmappen; nedan kallad _public_. Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så kan en sådan struktur komma att se ut så här:
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
-### Steg-för-steg
+### Inledande steg-för-steg
 Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan se svårt och avskräckande ut i början, men det handlar om (_tro´t om du vill_) om att det faktiskt ska vara lättare att skapa och underhålla hemsidor för dig i framtiden. Har du dessutom gjort en bra dokumentation med lite diagram och annat, så kommer du har full kontroll.
 
 Dags att sätt igång!
@@ -89,7 +89,11 @@ Dags att sätt igång!
    6. I själva **projektmappen** (som du namngett till något relevant)
       1. routes.php
 
-Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen mapp _Http_ inuti mappen _app_ eller i mappen _config_. För små projekt fungerar root-mappen (alltså projektmappen) fint. Pacering av routes.php handlar om personliga preferenser, och de konventioner eller krav som projektet eller ramverket har.
+Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen mapp _Http_ inuti mappen _app_ eller i mappen _config_. För små projekt fungerar root-mappen (alltså projektmappen) fint. MVC i sig har ingen specifik pacering av routes.php, så det handlar om personliga preferenser, och de konventioner eller krav som projektet har. Det är dock viktigt att vara konsekvent och att dokumentationen tydligt förklarar projektets struktur (i MVC-ramverket Laravel ligger motsvarande i en egen mapp som heter routes och i Symfoni ligger routingen vanligen i config/routes.yaml).
+
+### Gör så att ditt gränssnitt fungerar med den nya strukturen
+
+
 
 ## Glöm inte
 Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
