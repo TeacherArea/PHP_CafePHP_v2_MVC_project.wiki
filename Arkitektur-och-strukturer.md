@@ -1,4 +1,4 @@
-# Varför planera arkitektur, ramverk och strukturer?
+## Varför planera arkitektur, ramverk och strukturer?
 Eftersom vi människor vanligen inte i huvudet kan hålla reda på tusentals aspekter, och definitivt inte efter några år komma ihåg dem.
 
 Och några fel skäl kan vara
@@ -92,7 +92,11 @@ Dags att sätt igång!
 Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen mapp _Http_ inuti mappen _app_ eller i mappen _config_. För små projekt fungerar root-mappen (alltså projektmappen) fint. MVC i sig har ingen specifik pacering av routes.php, så det handlar om personliga preferenser, och de konventioner eller krav som projektet har. Det är dock viktigt att vara konsekvent och att dokumentationen tydligt förklarar projektets struktur (i MVC-ramverket Laravel ligger motsvarande i en egen mapp som heter routes och i Symfoni ligger routingen vanligen i config/routes.yaml).
 
 4. Gör så att ditt gränssnitt fungerar med den nya strukturen
-   1. 
+   1. I header.php och footer.php inkluderas den HTML-kod som vanligtvis finns mellan <head> och </head> taggarna, samt den övre delen av <body> inklusive navigeringsmenyn.
+   2. I footer.php, inkludera den HTML-kod som vanligtvis placeras i slutet av HTML-dokumentet, som stängande </body> och </html> taggar, och ofta även JavaScript-filer.
+Integrera med Views:
+
+I dina vy-filer (*.php i views-mappen), börja varje fil med att inkludera header.php och avsluta med att inkludera footer.php. Detta kan göras med PHP:s include eller require funktioner.
 
 
 ## Glöm inte
