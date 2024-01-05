@@ -100,7 +100,7 @@ _[b] främmande nyckel till tabellen roles_
 | role_id (INT AUTO_INCREMENT PRIMARY KEY) |
 | role_name (VARCHAR(50)) <sup>[c]</sup> |
 
-_[c] Tanken är att lista statiska roller som 'guest', 'staff', 'barista', 'management', 'admin', hellre än enbart nummer_
+_[c] Tanken är att lista statiska roller som 'guest (default)', 'staff', 'barista', 'management', 'admin', hellre än enbart nummer_
 
 
 | articles |
@@ -165,7 +165,7 @@ _[m] Främmande nyckel till products-tabellen_
 | category_id (INT AUTO_INCREMENT PRIMARY KEY) | 
 | category_name (VARCHAR(100)) |
 
-_[c] Tanken är att lista statiska roller som 'varieties', 'machines', 'set', 'fittings', 'cleaning', hellre än enbart nummer_
+_[c] Tanken är att lista statiska roller som 'products (default)', 'varieties', 'machines', 'sets', 'fittings', 'cleaning', hellre än enbart nummer_
 
 [Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
 
@@ -187,6 +187,10 @@ Kikar du i tabellerna ovan ser du flera s.k. _främmande nycklar_. Med det avses
 3. Efter att indexet är skapat, ska de två tabellerna kopplas ihop. Gå till "Relationsvy" alternativt eller "Designer" (Designer syns som flik om du klickar på namnet på databasen, alltså cafe_php) för att skapa relationen mellan tabellerna. Nedan visas hur det kan se ut under "Relationsvy". Det kan vara bra att ge kopplingen ett talande namn, för att hålla reda på alla kopplingar: fk_role_id där fk står för främmande nyckel.
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/db_index_role_connect.jpg)
+
+När allt är klart, och man tittar i "Designer" (en vy som bara syns om man klickar på namnet på databasen) så ser det ut ungefär så här. Där syns hur de olika tabellerna är "kopplade" med främmande nycklar som hänvisar till andra tabeller. På så vis kopplas i detta fallet till exempel en user via det unika id som finns i tabellen **users** till tabellerna **articles**, **comments och **orders**. Det innebär att en artikel, en kommentar och en order kan spåras till en användare, vilket vi vill kunna göra redan på databasnivå. En user måste i sin tur ha någon av rollerna som finns i **roles**, osv.
+
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/designer.jpg)
 
 ## Kommunikation med Databasen
 
