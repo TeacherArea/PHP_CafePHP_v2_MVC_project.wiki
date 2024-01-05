@@ -93,10 +93,11 @@ Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen 
 
 ### Steg-för-steg: integrera ditt gränssnitt till den nya strukturen
 
-4. För att "koppla" ditt gränssnitt med struktur:
-   1. I header.php och footer.php inkluderas den HTML-kod som vanligtvis finns mellan &lt;head&gt; och &lt;/head&gt; taggarna, samt den övre delen av &lt;body&gt; inklusive navigeringsmenyn.
-   2. I footer.php, inkludera den HTML-kod som vanligtvis placeras i slutet av HTML-dokumentet, som stängande referenser till javascript, &lt;/body&gt; och &lt;/html&gt; taggar.
-   3. I mappen **Views** börja varje fil (alla *.php-filer i views-mappen) med att inkludera header.php och avsluta med att inkludera footer.php. Detta kan göras med PHP:s include eller require funktioner. Exempel:
+4. För att "koppla" ditt gränssnitt med struktur: Klipp ut den kod i din index.html som vanligtvis finns mellan &lt;head&gt; och &lt;/head&gt; taggarna, samt den övre delen av &lt;body&gt; inklusive navigeringsmenyn. Lägg den nu istället i den nya filen header.php.
+
+5. I footer.php, inkludera den HTML-kod som vanligtvis placeras i slutet av HTML-dokumentet, som stängande referenser till javascript, &lt;/body&gt; och &lt;/html&gt; taggar.
+
+6. I mappen **Views** ska varje fil (alla *.php-filer i views-mappen) börja med att inkludera header.php och avsluta med att inkludera footer.php. Detta kan göras med PHP:s include eller require funktioner. Exempel:
 ```
 <?php require 'path/to/header.php'; ?>
 
