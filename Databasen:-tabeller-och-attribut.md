@@ -172,3 +172,5 @@ function addPost($postData) {
         return $this->view->render('ErrorView', 'Ett fel inträffade vid inläggning av posten.');
     }
 }
+
+[Aktuell database: frontend](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/database) |
