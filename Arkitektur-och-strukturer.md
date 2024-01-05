@@ -30,21 +30,22 @@ Så här kan en sådan lite mer genomtänkt mapp- och filstruktur se ut.
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
 
 ## Arbetsgång för momentet:
-Café PHP använder ramverket MVC (Model View Controller). För ett sådant ramverk/struktur används främst tre huvudsakliga mappar (models, views och controllers), men växer snabbt i syfte att ta hand om projektets många olika behov. Så här kan en sådan struktur se ut:
+Café PHP använder ramverket MVC (Model View Controller). En grundläggande arbetsgång kan då vara att implementera följande:
 
-![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
+1. **Models:** (egen mapp) representerar och hanterar data från databastabeller, inkluderat funktioner för att hämta, infoga, uppdatera och ta bort data.
 
-1. **Models:** Skapa modeller som representerar och hanterar data från dina databastabeller. Modellerna ska inkludera funktioner för att hämta, infoga, uppdatera och ta bort data.
+2. **Views:** (egen mapp) visar data till användaren och bör endast hantera presentation.
 
-2. **Views:** Designa vyer som visar data till användaren. De bör endast hantera presentation och inte innehålla affärslogik eller direkt databasinteraktion.
+3. **Controllers:** (egen mapp) tar emot användarens input och begäran, använder _Models_ för att hämta eller ändra data och _Views_ för att visa den.
 
-3. **Controllers:** Utveckla kontroller som tar emot användarens input och begäran, använder modeller för att hämta eller ändra data, och sedan väljer en vy för att presentera den data.
+4. **Databasabstraktion:** Använd PDO (PHP Data Objects) eller ORM (Object-Relational Mapping) för att kommunicera med databasen.
 
-4. **Databasabstraktion:** Använd en databasabstraktionslager som PDO (PHP Data Objects) eller ORM (Object-Relational Mapping) för att kommunicera med databasen. Detta minimerar riskerna med SQL-injektioner och gör koden mer portabel.
-
-5. **CRUD-Operationer:** Implementera CRUD (Create, Read, Update, Delete) operationer inom dina modeller. Starta med enkel funktionalitet, som att lägga till en användare eller ett blogginlägg, och bygg vidare därifrån.
+5. **CRUD:** Implementera CRUD (Create, Read, Update, Delete) i Models. Starta enkelt, som att lägga till en användare eller ett blogginlägg, och bygg vidare därifrån.
 
 6. **Säkerhet:** Säkerställ att alla databasförfrågningar är skyddade mot SQL-injektioner genom att använda förberedda uttalanden och parameteriserade frågor.
 
+Men, var bör till exempel hemsidans html, css, javascript placeras? Inte i mappen _Views_, även om det är lätt att tro det. Den publika delen av en hemsida ges, precis i med "Enkel struktur" ovan, en egen mapp i projektmappen; nedan kallad _public_. Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så kan en sådan struktur komma att se ut så här:
+
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
 ## Ytterligare
 Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
