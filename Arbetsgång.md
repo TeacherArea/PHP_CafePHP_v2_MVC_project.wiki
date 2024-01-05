@@ -61,7 +61,7 @@ Efter att ha separerat HTML, CSS och JavaScript i egna filer och mappar, är det
 
 För en mer detaljer om MVC-strukturen, se avsnittet "Arkitektur och struktur" i wikin. Om du väljer att använda den "Enkla strukturen", så var medveten om att detta kan vara tillräckligt för mindre projekt, men det är inte optimalt för större, mer komplexa system.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Arkitektur och strukturer](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arkitektur-och-strukturer) [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 4: Databas och Tabeller
 
