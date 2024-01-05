@@ -132,30 +132,40 @@ _[g] Främmande nyckel till users-tabellen_
 | ----- |
 | product_id (INT AUTO_INCREMENT PRIMARY KEY) |
 | product_name (VARCHAR(100)) |
-| etc. <sup>[h]</sup> |
+| category_id (INT) <sup>[h]</sup>|
+| etc. <sup>[i]</sup> |
 
-_[h] resterande produktattribut beroende på valt webb-API_
+_[h] främande nyckel till categories-tabellen
+
+_[i] resterande produktattribut beroende på valt webb-API_
 
 
 | orders |
 | ----- |
 | order_id (INT AUTO_INCREMENT PRIMARY KEY) |
-| user_id (INT) <sup>[i]</sup> |
+| user_id (INT) <sup>[j]</sup> |
 | order_date (DATETIME) |
 
-_[i] Främmande nyckel till users-tabellen_
+_[j] Främmande nyckel till users-tabellen_
 
-| order_details <sup>[j]</sup> |
+| order_details <sup>[k]</sup> |
 | ----- |
-| order_id (INT) <sup>[k]</sup> | 
-| product_id (INT) <sup>[l]</sup> | 
+| order_id (INT) <sup>[l]</sup> | 
+| product_id (INT) <sup>[m]</sup> | 
 | quantity (INT) |
 
-_[j] "Mellantabell" för att hantera flera produkter i en order._
+_[k] "Mellantabell" för att hantera flera produkter i en order._
 
-_[k] Främmande nyckel till orders-tabellen_
+_[l] Främmande nyckel till orders-tabellen_
 
-_[l] Främmande nyckel till products-tabellen_
+_[m] Främmande nyckel till products-tabellen_
+
+| categories |
+| ----- |
+| category_id (INT AUTO_INCREMENT PRIMARY KEY) | 
+| category (VARCHAR(100)) |
+
+_[c] Tanken är att lista statiska roller som 'varieties', 'machines', 'set', 'fittings', 'cleaning', hellre än enbart nummer_
 
 [Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
 
