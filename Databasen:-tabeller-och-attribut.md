@@ -16,7 +16,7 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 För kursmålen: nej. I skrivande stund (240105) finns det inget som för Webbserverprogrammering 1 säger att du behöver kunna allt om databaser. Det fungerar att använda PHP i kombination med SQL för att hämta ut all slags data ur en eller flera tabeller. Du bör dock ge varje tabell ett unikt id som räknas upp automatiskt.
 
-I det läget är det kanske viktigast att följa det minsta kravet för en databas: se till att ha ett enda och enkelt värde i varje cell. Alltså inte till exempel två mobilnummer i en cell, även om personen har två nummer. Detta kallas på databas-språk för 1NF, eller den första normalformen. <sup>[1]</sup>
+I det läget är det kanske viktigast att följa det minsta kravet för en databas: se till att ha ett enda och enkelt värde i varje cell. Alltså inte till exempel två mobilnummer i en cell, även om du vill att personen ska kunna ange två nummer. Detta kallas på databas-språk för 1NF, eller den första normalformen. <sup>[1]</sup>
 
 Så här kan PHP-koden då se ut för att sätta in en ny artikel (om du följer samma struktur som i exemplet Café PHP):
 
