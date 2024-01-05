@@ -175,6 +175,19 @@ _[c] Tanken är att lista statiska roller som 'varieties', 'machines', 'set', 'f
 
 [Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
 
+### Lägga till en främmande nyckel (koppla två tabeller)
+Kikar du i tabellerna ovan ser du flera s.k. _främmande nycklar_. Med det avses att man lägger till en koppling till en (i detta fall) annans tabells id. I tabellen **users** hittar du till exempel ett attribut som heter _role_id_. Den finns i tabellen **roles**. Men det räcker inte att enbart skriva så, vi måste också aktivt s.a.s. koppla ihop dem. Så här gör man:
+
+1. Gå till phpMyAdmin och öppna tabellen där du vill lägga till en främmande nyckel (t.ex. **users**).
+
+2. Klicka på "Struktur"-fliken. Du ska då se dina attribut. Om du skapat alla attribut som ska vara i tabellen, kan du markera det attribut som avses, alltså role_id. Under tabellen man man klicka på ordet "Index" för att skapa ett index för den relevanta kolumnen. Se bild nedan.
+
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/db_index_role.jpg)
+
+3. Efter att indexet är skapat, ska de två tabellerna kopplas ihop. Gå till "Relationsvy" alternativt eller "Designer" (Designer syns som flik om du klickar på namnet på databasen, alltså cafe_php) för att skapa relationen mellan tabellerna. Nedan visas hur det kan se ut under "Relationsvy". Det kan vara bra att ge kopplingen ett talande namn, för att hålla reda på alla kopplingar: fk_role_id där fk står för främmande nyckel.
+
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/db_index_role_connect.jpg)
+
 ## Kommunikation med Databasen
 
 Efter att ha upprättat en solid databasstruktur är nästa steg att etablera kommunikation mellan din applikation och databasen. Eftersom detta projekt implementerar MVC-mönstret _måste det vara skapat först_. Annars finns ju ingen $blogPost = new BlogPostModel(); eller en funktion som  $blogPost->insertPost($postData); i kodexemplet längst ner.
