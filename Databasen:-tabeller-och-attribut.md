@@ -100,7 +100,7 @@ _[b] främmande nyckel till tabellen roles_
 | role_id (INT AUTO_INCREMENT PRIMARY KEY) |
 | role_name (VARCHAR(50)) <sup>[c]</sup> |
 
-_[c] Tanken är att lista statiska roller som 'guest (default)', 'staff', 'barista', 'management', 'admin', hellre än enbart nummer_
+_[c] Tanken är att lista statiska roller som 'guest (standardvärdet)', 'staff', 'barista', 'management', 'admin', hellre än enbart nummer. Detta görs genom att standardvärdet för role_name sätts till guest_
 
 
 | articles |
@@ -165,7 +165,7 @@ _[m] Främmande nyckel till products-tabellen_
 | category_id (INT AUTO_INCREMENT PRIMARY KEY) | 
 | category_name (VARCHAR(100)) |
 
-_[c] Tanken är att lista statiska roller som 'products (default)', 'varieties', 'machines', 'sets', 'fittings', 'cleaning', hellre än enbart nummer_
+_[c] Tanken är att lista statiska categorier som 'varieties' (standardvärdet), 'machines', 'sets', 'fittings', 'cleaning', hellre än enbart nummer._
 
 [Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
 
