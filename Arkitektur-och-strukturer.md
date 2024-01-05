@@ -1,3 +1,5 @@
+[Aktuell branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/architecture)
+
 ## Meny för arkitektur och strukturer
 
 1. [Varför planera arkitektur, ramverk och strukturer?](#varför-planera-arkitektur-ramverk-och-strukturer)
