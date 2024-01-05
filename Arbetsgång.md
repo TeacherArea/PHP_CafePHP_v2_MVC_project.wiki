@@ -100,7 +100,7 @@ Att säkerställa att hemsidan kan kommunicera med databasen är kärnan i detta
 ## Steg 6: Inkludera olika former av säkerhet.
 Dessa består av att införa olika funktioner för att kontrollera användarbeteenden och användarinputs, samt styra databaskopplingar och skydda mot injektioner.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Databasen: tabeller och attribut](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Databasen:-tabeller-och-attribut) | [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 6: Inkludera olika former av säkerhet
 
