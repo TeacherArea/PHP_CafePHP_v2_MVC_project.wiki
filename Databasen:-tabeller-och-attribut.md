@@ -194,4 +194,4 @@ function addPost($postData) {
 
 ```
 
-[Aktuell database: frontend](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/database) | [Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
+[Aktuell branch: database](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/database) | [Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
