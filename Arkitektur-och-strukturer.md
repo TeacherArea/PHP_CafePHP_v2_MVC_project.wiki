@@ -12,10 +12,26 @@ Och några fel skäl kan vara
 - gör det enklare att anpassa applikationen till nya krav eller tekniker.
 - främjar konstnadseffektivitet.
 
-Se relevanta kursmaterial i Google Classroom för mer information.
+Se relevant kursmaterial i kursens Google Classroom för mer information om och skillnaderna mellan vad som avses med arkitektur, ramverk och strukturer
+
+## "Enkel struktur" eller någon annan som MVC?
+
+En grundläggande orsak med en struktur är att dels separera olika delar av koden (till exempel skilja mellan användargränssnittet och kodlogiken), och att samla kod som hör ihop på samma ställe.
+
+En struktur som här kallas enkel är ofta byggt intuitivt och efter viss erfarenhet. Det finns inga regler eller rekommendationer att följa, så resultatet kan skifta rätt rejält. Den har använts och används fortfarande, och inte bara av amatörer och nybörjare. Av naturliga skäl medför den lätt stora problem. Den stora styrkan är att man snabbt kommer igång (vilket alltså kan bli mycket kostsamt i längden).
+
+Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte vill bli hackad inom de första minuterna av lanseringen):
+
+- lägg filer som rör gränssnittet i egen mapp, och ge access till besökare
+- lägg logik i separata filer, med ibland viss kontrollerad access för besökare
+- lägg all känslig data, som till exempel databasens inloggningsuppgifter, i en mapp/fil besökare inte ges tillgång till 
+
+Så här kan en sådan lite mer genomtänkt mapp- och filstruktur se ut.
+
+
 
 ## Arbetsgång för momentet:
-Café PHP använder ramverket MVC (Model View Controller)
+Café PHP använder ramverket MVC (Model View Controller). Du kan, om du vill, använda 
 
 1. **Models:** Skapa modeller som representerar och hanterar data från dina databastabeller. Modellerna ska inkludera funktioner för att hämta, infoga, uppdatera och ta bort data.
 
