@@ -91,8 +91,8 @@ Dags att sätt igång!
 
 Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen mapp _Http_ inuti mappen _app_ eller i mappen _config_. För små projekt fungerar root-mappen (alltså projektmappen) fint. MVC i sig har ingen specifik pacering av routes.php, så det handlar om personliga preferenser, och de konventioner eller krav som projektet har. Det är dock viktigt att vara konsekvent och att dokumentationen tydligt förklarar projektets struktur (i MVC-ramverket Laravel ligger motsvarande i en egen mapp som heter routes och i Symfoni ligger routingen vanligen i config/routes.yaml).
 
-### Gör så att ditt gränssnitt fungerar med den nya strukturen
-
+4. Gör så att ditt gränssnitt fungerar med den nya strukturen
+   1. 
 
 
 ## Glöm inte
