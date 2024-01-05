@@ -118,7 +118,7 @@ I detta steg ska vi fokusera på att implementera säkerhetsåtgärder för att 
 
 6. Undvik att exponera detaljerade systemfelmeddelanden
 
-Se kurslitteratur för mer information, och för implementering av än högre säkerhet
+Se kurslitteratur för mer information, och för implementering av än högre säkerhet.
 
 [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
@@ -138,7 +138,7 @@ Utveckla kärnfunktioner som behövs för en bloggplattform (eller likande beroe
 
 6. Glöm inte implementera säkerhetsåtgärder
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 8: Bygg en mindre webshop
 
@@ -154,11 +154,7 @@ I det här steget ska du skapa en grundläggande webshop som integrerar med ett 
 
 5. Glöm inte säkerheten.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
-
-## Steg 9: Kontaktformuläret
-Implementera mail.php för kontaktformuläret, samt nödvändig säkerhet. Se till att kontaktformuläret fungerar som tänkt.
-Du kan använda en egen smtp-klient, eller Google-mail (för mer instruktioner/information: se kursens Google Classroom).
+[Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
 
 ## Steg 9: Kontaktformuläret
 
@@ -169,7 +165,7 @@ Följ dessa steg för att implementera ett säkert och fungerande kontaktformul�
 
 3. Glöm inte att använda säkerhetsfunktioner i PHP för att sanera och validera inmatningen.
 
-4. Använd PHP:s mail()-funktion för att skapa och skicka e-postmeddelandet. För att använda Gmail eller liknande tjänster, ställ in korrekta konfigurationer i både mail.php och e-posttjänstens inställningar för att säkerställa att de fungerar korrekt tillsammans.
+4. Använd PHP:s mail()-funktion för att skapa och skicka e-postmeddelandet. För att använda Gmail eller liknande tjänster, ställ in korrekta konfigurationer i både mail.php och e-posttjänstens inställningar för att säkerställa att de fungerar korrekt tillsammans. För mer instruktioner/information, se kursens Google Classroom.
 
 5. Efter att e-postmeddelandet har skickats, visa en bekräftelse till användaren att deras meddelande har mottagits. Detta kan vara en enkel meddelandetext på skärmen eller, ännu bättre, en omdirigering till en tack-sida.
 
