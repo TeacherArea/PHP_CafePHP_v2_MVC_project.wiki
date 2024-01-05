@@ -150,11 +150,11 @@ _[l] Främmande nyckel till products-tabellen_
 
 Efter att ha upprättat en solid databasstruktur är nästa steg att etablera kommunikation mellan din applikation och databasen. Eftersom detta projekt implementerar MVC-mönstret _måste det vara skapat först_. Annars finns ju ingen $blogPost = new BlogPostModel(); eller en funktion som  $blogPost->insertPost($postData); i kodexemplet längst ner.
 
-Gå alltså till [Arkitektur och struktur]() för att göra detta steg först. Därefter blir kodexemplet nedan relevant.
+Gå alltså till [Arkitektur och strukturer](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arkitektur-och-strukturer) för att göra detta steg först. Därefter blir nedstående kodexempel relevant.
 
 ### Kodexempel på kommunikation med databasen
 
-Exempel på en enkel kontroller för att lägga till ett blogginlägg kan se ut så här i pseudokod:
+Exempel på en enkel kontroller för att lägga till ett blogginlägg kan se ut så här:
 
 ```php
 // BlogController.php
