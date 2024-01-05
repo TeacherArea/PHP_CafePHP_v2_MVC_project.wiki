@@ -8,75 +8,149 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 3. **Skapa Relationer:** Bestäm relationerna mellan dina tabeller. Är de one-to-one, one-to-many, eller many-to-many? Skapa nödvändiga främmande nycklar (foreign keys) och index för att effektivisera sökningar och upprätthålla integritet.
 
-4. **Normalisering:** Normalisera dina databastabeller för att minimera redundans och beroenden. Detta förbättrar databasens effektivitet och förenklar framtida underhåll. Detta steg nämns för sakens skull här, men för WSP1 som i praktiken handlar om mycket små tabeller och inte speciellt komplexa databaser så är detta steg inte nödvändigt. Se bara till att du har ett unikt ID för varje tabell, bra namn och endast ett värde i varje cell så räcker det.
+4. **Normalisering:** <sup>[1]</sup> Normalisera dina databastabeller för att minimera redundans och beroenden. Detta förbättrar databasens effektivitet och förenklar framtida underhåll. Detta steg nämns för sakens skull här, men för WSP1 som i praktiken handlar om mycket små tabeller och inte speciellt komplexa databaser så är detta steg inte nödvändigt. Se bara till att du har ett unikt ID för varje tabell, bra namn och endast ett värde i varje cell så räcker det.
+
+## Måste man skapa en så komplicerad databas, med till exempel relationer och olika nycklar?
+
+### Nja ... eller?
+
+För kursmålen: nej. I skrivande stund (240105) finns det inget som för Webbserverprogrammering 1 säger att du behöver kunna allt om databaser. Det fungerar att använda PHP i kombination med SQL för att hämta ut all slags data ur en eller flera tabeller. Du bör dock ge varje tabell ett unikt id som räknas upp automatiskt.
+
+I det läget är det kanske viktigast att följa det minsta kravet för en databas: se till att ha ett enda och enkelt värde i varje cell. Alltså inte till exempel två mobilnummer i en cell, även om personen har två nummer. Detta kallas på databas-språk för 1NF, eller den första normalformen. <sup>[1]</sup>
+
+Så här kan PHP-koden då se ut för att sätta in en ny artikel (om du följer samma struktur som i exemplet Café PHP):
+
+```
+// Antag att $pdo är en PDO-databasanslutning och att användarens ID och artikelinformation redan har erhållits.
+$userId = 1; // Den faktiska användarens ID
+$title = 'Min första artikel';
+$text = 'Det här är texten i artikeln.';
+$category = 'Nyheter';
+
+$stmt = $pdo->prepare("INSERT INTO articles (user_id, title, text, category) VALUES (?, ?, ?, ?)");
+$stmt->execute([$userId, $title, $text, $category]);
+```
+
+Och för att hämta en artikel tillsammans med användarinformationen:
+
+```
+$articleId = 1; // ID för artikeln som ska hämtas
+$stmt = $pdo->prepare("SELECT articles.*, users.username FROM articles JOIN users ON articles.user_id = users.user_id WHERE articles.article_id = ?");
+$stmt->execute([$articleId]);
+$article = $stmt->fetch();
+
+```
+
+> [1] _Normalisering är en process för att organisera databaser på. Det finns sex normalformer, 1NF-6NF (eller sju om man räkna 0NF som betyder att databasen inte uppfyller ens 1NF). 1NF säger i sin helhet att databasen måste uppfylla följande krav_:
+> - _Varje kolumn i tabellen ska innehålla atomära värden, vilket betyder att värdena ska vara odelbara. En kolumn ska inte innehålla listor eller uppsättningar av värden_.
+> - _Varje kolumn ska ha en unik kolumnrubrik_.
+> - _Varje rad i tabellen ska innehålla data som logiskt hör ihop, det vill säga en datarad ska representera en och endast en entitet eller ett förhållande_.
+> - _Varje rad ska vara unik, det vill säga det ska inte finnas några dubbletter av rader_.
+> - _Ordningen på de lagrade dataraderna ska inte påverka databasens integritet._
+
+### Ja! Och några bra skäl är:
+
+- Dataintegritet: Genom att definiera främmande nycklar i databasen, kan du garantera referentiell integritet. Detta innebär att databasen automatiskt ser till att det inte finns några hänvisningar till icke-existerande data. Till exempel, om du har en tabell för blogginlägg och en annan för kommentarer, säkerställer en främmande nyckel att varje kommentar är kopplad till ett existerande inlägg.
+- Underhåll och skalbarhet: När affärslogik och relationer hanteras av databasen blir det lättare att underhålla och skala systemet. Om du någonsin behöver ändra strukturen eller logiken, kan du göra detta centralt i databasen utan att behöva söka igenom och ändra i PHP-kod som är utspridd över flera filer.
+- Prestanda: Databaser är optimerade för att hantera data och relationer. Att använda inbyggda relationer och index gör frågor snabbare och mer effektiva än att skriva komplex PHP-kod för att hantera samma uppgifter.
+- Konsistens: Att hantera relationer i databasen bidrar till en konsistent hantering av dataåtkomst och -manipulation. Detta hjälper till att undvika problem som kan uppstå när flera instanser av din applikation försöker modifiera data samtidigt.
+- Säkerhet: Databasrelationer och -regler kan hjälpa till att skydda mot vissa säkerhetsrisker genom att begränsa hur data kan ändras eller raderas.
+- Simplicity i Koden: Genom att lita på databasen för att hantera relationer kan din PHP-kod bli enklare och mer fokuserad på att presentera data och hantera användarinteraktioner snarare än att hantera komplexa datarelationer.
 
 ## Diagram över Café PHP:s databas
 
 Databasen består av sju tabeller, med följande attribut (typ inom parantes). Lägg märke till att tabellerna har pluralis i namnet, medan cellerna singularis (som med klasser vs objekt).
 
-- users
-  - user_id (INT AUTO_INCREMENT PRIMARY KEY)
-  - user_username (VARCHAR(20))
-  - user_firstname (VARCHAR(50))
-  - user_lastname (VARCHAR(50))
-  - user_password (VARCHAR(255)) // För hashade lösenord
-  - user_email (VARCHAR(50))
-  - user_website (VARCHAR(200))
-  - user_presentation (VARCHAR(2000))
-  - role_id (INT) // Främmande nyckel till roles-tabellen
-  - user_image (VARCHAR(150))
-  - user_active_since (DATETIME)
+| users |
+| ----- |
+| user_id (INT AUTO_INCREMENT PRIMARY KEY) |
+| user_username (VARCHAR(20)) |
+| user_firstname (VARCHAR(50)) |
+| user_lastname (VARCHAR(50)) |
+| user_password (VARCHAR(255)) <sup>[a]</sup> |
+| user_email (VARCHAR(50)) |
+| user_website (VARCHAR(200)) |
+| user_presentation (VARCHAR(2000)) |
+| role_id (INT) <sup>[b]</sup> |
+| user_image (VARCHAR(150)) |
+| user_active_since (DATETIME) |
 
-- roles
-  - role_id (INT AUTO_INCREMENT PRIMARY KEY)
-  - role_name (VARCHAR(50)) // 'guest', 'staff', 'barista', 'management', 'admin'
+_[a] 255 för att få plats med hashade (krypterade) lösenord_
 
-- articles
-  - article_id (INT AUTO_INCREMENT PRIMARY KEY)
-  - user_id (INT) // Främmande nyckel till users-tabellen
-  - article_title (VARCHAR(100))
-  - article_text (VARCHAR(3000))
-  - category_id (INT) // Främmande nyckel till categories-tabellen
+_[b] främmande nyckel till tabellen roles_
 
-- comments
-  - comment_id (INT AUTO_INCREMENT PRIMARY KEY)
-  - article_id (INT) // Främmande nyckel till articles-tabellen
-  - user_id (INT) // Främmande nyckel till users-tabellen
-  - comment_text (VARCHAR(3000))
-  - comment_date (DATETIME)
 
-- products
-  - product_id (INT AUTO_INCREMENT PRIMARY KEY)
-  - product_name (VARCHAR(100))
-  - // Andra produktattribut beroende på API
+| roles |
+| ----- |
+| role_id (INT AUTO_INCREMENT PRIMARY KEY) |
+| role_name (VARCHAR(50)) <sup>[c]</sup> |
 
-- orders
-  - order_id (INT AUTO_INCREMENT PRIMARY KEY)
-  - user_id (INT) // Främmande nyckel till users-tabellen
-  - order_date (DATETIME)
+_[c] Tanken är att lista statiska roller som 'guest', 'staff', 'barista', 'management', 'admin', hellre än enbart nummer_
 
-- order_details // Mellantabell för att hantera flera produkter i en order
-  - order_id (INT) // Främmande nyckel till orders-tabellen
-  - product_id (INT) // Främmande nyckel till products-tabellen
-  - quantity (INT)
+
+| articles |
+| ----- |
+| article_id (INT AUTO_INCREMENT PRIMARY KEY) |
+| user_id (INT) <sup>[d]</sup> |
+| article_title (VARCHAR(100)) |
+| article_text (VARCHAR(3000)) |
+| category_id (INT) <sup>[e]</sup> | 
+
+_[d] Främmande nyckel till users-tabellen_
+
+_[e] Främmande nyckel till categories-tabellen_
+
+
+| comments |
+| ----- |
+| comment_id (INT AUTO_INCREMENT PRIMARY KEY) |
+| article_id (INT) <sup>[f]</sup> |
+| user_id (INT) <sup>[g]</sup> |
+| comment_text (VARCHAR(3000)) |
+| comment_date (DATETIME) |
+
+_[f] Främmande nyckel till articles-tabellen_
+
+_[g] Främmande nyckel till users-tabellen_
+
+| products |
+| ----- |
+| product_id (INT AUTO_INCREMENT PRIMARY KEY) |
+| product_name (VARCHAR(100)) |
+| etc. <sup>[h]</sup> |
+
+_[h] resterande produktattribut beroende på valt webb-API_
+
+
+| orders |
+| ----- |
+| order_id (INT AUTO_INCREMENT PRIMARY KEY) |
+| user_id (INT) <sup>[i]</sup> |
+| order_date (DATETIME) |
+
+_[i] Främmande nyckel till users-tabellen_
+
+| order_details <sup>[j]</sup> |
+| ----- |
+| order_id (INT) <sup>[k]</sup> | 
+| product_id (INT) <sup>[l]</sup> | 
+| quantity (INT) |
+
+_[j] "Mellantabell" för att hantera flera produkter i en order._
+
+_[k] Främmande nyckel till orders-tabellen_
+
+_[l] Främmande nyckel till products-tabellen_
+
+### Bild på hur tabellen users ser ut i phpMyAdmin
+
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/assets/142203738/5755d116-ac0b-4e0d-bcfb-7d430843c8bc)
 
 ## Kommunikation med Databasen
 
 Efter att ha upprättat en solid databasstruktur är nästa steg att etablera kommunikation mellan din applikation och databasen. Eftersom detta projekt implementerar MVC-mönstret _måste det vara skapat först_. Annars finns ju ingen $blogPost = new BlogPostModel(); eller en funktion som  $blogPost->insertPost($postData); i kodexemplet längst ner.
 
-Här en arbetsgång för momentet:
-
-1. **Models:** Skapa modeller som representerar och hanterar data från dina databastabeller. Modellerna ska inkludera funktioner för att hämta, infoga, uppdatera och ta bort data.
-
-2. **Views:** Designa vyer som visar data till användaren. De bör endast hantera presentation och inte innehålla affärslogik eller direkt databasinteraktion.
-
-3. **Controllers:** Utveckla kontroller som tar emot användarens input och begäran, använder modeller för att hämta eller ändra data, och sedan väljer en vy för att presentera den data.
-
-4. **Databasabstraktion:** Använd en databasabstraktionslager som PDO (PHP Data Objects) eller ORM (Object-Relational Mapping) för att kommunicera med databasen. Detta minimerar riskerna med SQL-injektioner och gör koden mer portabel.
-
-5. **CRUD-Operationer:** Implementera CRUD (Create, Read, Update, Delete) operationer inom dina modeller. Starta med enkel funktionalitet, som att lägga till en användare eller ett blogginlägg, och bygg vidare därifrån.
-
-6. **Säkerhet:** Säkerställ att alla databasförfrågningar är skyddade mot SQL-injektioner genom att använda förberedda uttalanden och parameteriserade frågor.
+Gå alltså till [Arkitektur och struktur]() för att göra detta steg först. Därefter blir kodexemplet nedan relevant.
 
 ### Kodexempel på kommunikation med databasen
 
