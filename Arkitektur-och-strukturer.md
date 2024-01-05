@@ -14,13 +14,12 @@ Och några fel skäl kan vara
 
 Se relevant kursmaterial i kursens Google Classroom för mer information om och skillnaderna mellan vad som avses med arkitektur, ramverk och strukturer
 
-## "Enkel struktur" eller någon annan som MVC?
+## "Enkel struktur" eller någon annan (som MVC)?
+Du har vid det här laget insett att ett serverprojekt innebär att det blir ganska mycket kod, och att man placerar och hänvisar till den på många olika ställen. En grundläggande orsak med att ha en genomtänkt struktur är behovet av att dels separera olika delar av koden (till exempel skilja mellan användargränssnitt och logik), och dels att samla kod som hör ihop på samma ställe.
 
-En grundläggande orsak med en struktur är att dels separera olika delar av koden (till exempel skilja mellan användargränssnittet och kodlogiken), och att samla kod som hör ihop på samma ställe.
+En struktur som här kallas "enkel" (det finns inget officiellt namn) är ofta byggd intuitivt och kanske efter viss erfarenhet. Det finns inga regler eller rekommendationer att följa, så resultatet kan skifta rätt rejält. Sådana lösningar har använts och används fortfarande, inte bara av amatörer och nybörjare. Av naturliga skäl medför den lätt stora problem. Den stora styrkan är att man snabbt kommer igång.
 
-En struktur som här kallas enkel är ofta byggt intuitivt och efter viss erfarenhet. Det finns inga regler eller rekommendationer att följa, så resultatet kan skifta rätt rejält. Den har använts och används fortfarande, och inte bara av amatörer och nybörjare. Av naturliga skäl medför den lätt stora problem. Den stora styrkan är att man snabbt kommer igång (vilket alltså kan bli mycket kostsamt i längden).
-
-Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte vill bli hackad inom de första minuterna av lanseringen):
+Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte vill bli hackad inom de första minuterna efter lanseringen):
 
 - lägg filer som rör gränssnittet i egen mapp, och ge access till besökare
 - lägg logik i separata filer, med ibland viss kontrollerad access för besökare
@@ -31,7 +30,9 @@ Så här kan en sådan lite mer genomtänkt mapp- och filstruktur se ut.
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
 
 ## Arbetsgång för momentet:
-Café PHP använder ramverket MVC (Model View Controller). Du kan, om du vill, använda 
+Café PHP använder ramverket MVC (Model View Controller). För ett sådant ramverk/struktur används främst tre huvudsakliga mappar (models, views och controllers), men växer snabbt i syfte att ta hand om projektets många olika behov. Så här kan en sådan struktur se ut:
+
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
 
 1. **Models:** Skapa modeller som representerar och hanterar data från dina databastabeller. Modellerna ska inkludera funktioner för att hämta, infoga, uppdatera och ta bort data.
 
