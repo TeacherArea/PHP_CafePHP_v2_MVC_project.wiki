@@ -48,15 +48,22 @@ Men, var bör till exempel hemsidans html, css, javascript placeras? Inte rätt 
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
 ### Steg-för-steg
-Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan se svårt ut i början, men det handlar om (_tro´t om du vill_) om att det ska vara lättare att skapa hemsidor för dig i framtiden. Dags att sätt igång.
+Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan se svårt och avskräckande ut i början, men det handlar om (_tro´t om du vill_) om att det faktiskt ska vara lättare att skapa och underhålla hemsidor för dig i framtiden. Har du dessutom gjort en bra dokumentation med lite diagram och annat, så kommer du har full kontroll.
+
+Dags att sätt igång!
+
 1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_.
+
 2. Lägga nu hela din tidigare struktur med html-filer, templates, css, img-mappar, javascript-mappstruktur, etc i en egen mapp du kallar _public_.
+
 3. börja med att skapa följande tomma filer i mapparna
-   1. models
+
+   1. **models**
       1. User.php (en klass som representerar användare och dess olika interaktioner med databasen)
       2. Article.php (en klass för att hantera artiklar)
       3. Comment.php (en klass för att hantera kommentarer)
-   2. views
+
+   2. **views**
       1. header.php
       2. footer.php
       3. home.php
@@ -66,7 +73,7 @@ Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan 
       7. article_list.php (vy för att lista alla artiklar/blogginlägg)
       8. article_view.php (vy som visar en hel artikel med ev. kommentarer)
       
-   3. controllers
+   3. **controllers**
        1. HomeController.php (hanterar startsidan och andra sidor)
        2. UserController.php (hanterar händelser som inloggning och registrering
        3. ArticleController.php (för händelser relaterade till artiklar; som att skapa, visa, redigera och ta bort)
