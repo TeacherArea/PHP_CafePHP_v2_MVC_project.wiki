@@ -162,7 +162,7 @@ Text
 
 [Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
-## Steg 10: Kontaktformuläret
+### Steg 10: Kontaktformulär
 
 Följ dessa steg för att implementera ett säkert och fungerande kontaktformulär:
 1. Använd det formulär för "kontakta oss" som finns i din frontend. Se till att varje inmatningsfält (som 'name', 'email', 'message' etc.) och 'submit'-knappen har unika och beskrivande `name`-attribut.
