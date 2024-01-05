@@ -150,9 +150,9 @@ _[j] Främmande nyckel till users-tabellen_
 
 | order_details <sup>[k]</sup> |
 | ----- |
-| order_id (INT) <sup>[l]</sup> | 
+| order_details_id (INT) <sup>[l]</sup> | 
 | product_id (INT) <sup>[m]</sup> | 
-| quantity (INT) |
+| order_details_quantity (INT) |
 
 _[k] "Mellantabell" för att hantera flera produkter i en order._
 
