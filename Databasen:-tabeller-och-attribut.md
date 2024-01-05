@@ -55,7 +55,7 @@ $article = $stmt->fetch();
 - Prestanda: Databaser är optimerade för att hantera data och relationer. Att använda inbyggda relationer och index gör frågor snabbare och mer effektiva än att skriva komplex PHP-kod för att hantera samma uppgifter.
 - Konsistens: Att hantera relationer i databasen bidrar till en konsistent hantering av dataåtkomst och -manipulation. Detta hjälper till att undvika problem som kan uppstå när flera instanser av din applikation försöker modifiera data samtidigt.
 - Säkerhet: Databasrelationer och -regler kan hjälpa till att skydda mot vissa säkerhetsrisker genom att begränsa hur data kan ändras eller raderas.
-- Simplicity i Koden: Genom att lita på databasen för att hantera relationer kan din PHP-kod bli enklare och mer fokuserad på att presentera data och hantera användarinteraktioner snarare än att hantera komplexa datarelationer.
+- Enkelhet: Genom att lita på databasen för att hantera relationer kan din PHP-kod bli enklare och mer fokuserad på att presentera data och hantera användarinteraktioner snarare än att hantera komplexa datarelationer.
 
 ## Diagram över Café PHP:s databas
 
