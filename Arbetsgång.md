@@ -14,7 +14,7 @@ Denna sida beskriver den övergripande arbetsflödet som eleverna _kan_ följa u
     4. [Kontaktformulär](#steg-10-kontaktformulär)
 8. [Testning](#steg-11-testning)
 9. [Utvärdering](#steg-12-utvärdering)
-10. [Lansering](#steg-13-lansering)
+10. [Lansering](#steg-13-lansering-ingår-inte-i-kursen)
 
 
 ## Steg 1: Starta med Frontend-Layout
