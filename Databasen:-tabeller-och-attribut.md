@@ -87,7 +87,7 @@ Databasen består av sju tabeller, med följande attribut (typ inom parantes). L
 | user_website (VARCHAR(200)) |
 | user_presentation (VARCHAR(2000)) |
 | role_id (INT) <sup>[b]</sup> |
-| user_image (VARCHAR(150)) |
+| user_image (VARCHAR(255)) |
 | user_active_since (DATETIME) |
 
 _[a] 255 för att få plats med hashade (krypterade) lösenord_
