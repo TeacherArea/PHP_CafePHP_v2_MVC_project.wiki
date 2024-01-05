@@ -56,12 +56,12 @@ Dags att sätt igång!
 
 2. Lägga nu hela din tidigare struktur med html-filer, templates, css, img-mappar, javascript-mappstruktur, etc i en egen mapp du kallar _public_.
 
-3. börja med att skapa följande tomma filer i mapparna
+3. börja med att skapa följande tomma filer i mapparna (lägg märke till att de filer som är ska bli klasser (OOP) har stor bokstav)
 
    1. **models**
-      1. User.php (en klass som representerar användare och dess olika interaktioner med databasen)
-      2. Article.php (en klass för att hantera artiklar)
-      3. Comment.php (en klass för att hantera kommentarer)
+      1. User.php (representerar användare och dess olika interaktioner med databasen)
+      2. Article.php (hanterar artiklar)
+      3. Comment.php (hanterar kommentarer)
 
    2. **views**
       1. header.php
@@ -74,10 +74,22 @@ Dags att sätt igång!
       8. article_view.php (vy som visar en hel artikel med ev. kommentarer)
       
    3. **controllers**
-       1. HomeController.php (hanterar startsidan och andra sidor)
-       2. UserController.php (hanterar händelser som inloggning och registrering
-       3. ArticleController.php (för händelser relaterade till artiklar; som att skapa, visa, redigera och ta bort)
-       4. CommentController.php (för att hantera kommentarsåtgärder)
+      1. HomeController.php (hanterar startsidan och andra sidor)
+      2. UserController.php (hanterar händelser som inloggning och registrering
+      3. ArticleController.php (för händelser relaterade till artiklar; som att skapa, visa, redigera och ta bort)
+      4. CommentController.php (för att hantera kommentarsåtgärder)
+
+   4. **public**
+      1. index.php (denna ska hantera routing, alltså)
+
+   5. **config**
+      1. config.php (för att hantera databas- och ev. andra inställningar)
+      2. Database.php (hanterar databasanslutningar och används av _models_)
+
+   6. I själva **projektmappen** (som du namngett till något relevant)
+      1. routes.php
+
+Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen mapp _Http_ inuti mappen _app_ eller i mappen _config_. För små projekt fungerar root-mappen (alltså projektmappen) fint. Pacering av routes.php handlar om personliga preferenser, och de konventioner eller krav som projektet eller ramverket har.
 
 ## Glöm inte
 Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
