@@ -17,7 +17,7 @@ Se relevant kursmaterial i kursens Google Classroom för mer information om och 
 ## "Enkel struktur" eller någon annan (som MVC)?
 Du har vid det här laget insett att ett serverprojekt innebär att det blir ganska mycket kod, och att man placerar och hänvisar till den på många olika ställen. En grundläggande orsak med att ha en genomtänkt struktur är behovet av att dels separera olika delar av koden (till exempel skilja mellan användargränssnitt och logik), och dels att samla kod som hör ihop på samma ställe.
 
-En struktur som här kallas "enkel" (det finns inget officiellt namn) är ofta byggd intuitivt och kanske efter viss erfarenhet. Det finns inga regler eller rekommendationer att följa, så resultatet kan skifta rätt rejält. Sådana lösningar har använts och används fortfarande, inte bara av amatörer och nybörjare. Av naturliga skäl medför den lätt stora problem. Den stora styrkan är att man snabbt kommer igång.
+En struktur som här kallas "enkel" (det finns inget officiellt namn) är ofta byggd intuitivt och kanske efter viss erfarenhet. Det finns inga regler eller rekommendationer att följa, så resultatet kan skifta rätt rejält. Sådana lösningar har använts och används fortfarande, inte bara av amatörer och nybörjare. Av naturliga skäl medför den lätt stora problem. Den stora styrkan är att man snabbt kommer igång. Och det är ju något sådant vi använt just för att komma igång i kursen.
 
 Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte vill bli hackad inom de första minuterna efter lanseringen):
 
@@ -44,23 +44,33 @@ Café PHP använder ramverket MVC (Model View Controller). En grundläggande arb
 
 6. **Säkerhet:** Säkerställ att alla databasförfrågningar är skyddade mot SQL-injektioner genom att använda förberedda uttalanden och parameteriserade frågor.
 
-Men, var bör till exempel hemsidans html, css, javascript placeras? Inte i mappen _Views_, även om det är lätt att tro det. Den publika delen av en hemsida ges, precis som med "Enkel struktur" ovan, en egen mapp i projektmappen; nedan kallad _public_. Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så kan en sådan struktur komma att se ut så här:
+Men, var bör till exempel hemsidans html, css, javascript placeras? Inte rätt av i mappen _Views_, även om det är lätt att tro det. Där ska visserligen filer som header.php, footer.php, och home.php placeras. Dessa filer anses vara "vyer" eftersom de är ansvariga för att visa innehållet till användaren. Men resterande publika del av en hemsida ges, precis som med "Enkel struktur" ovan, en egen mapp i projektmappen; nedan kallad _public_. Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så kan en sådan struktur komma att se ut så här:
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
 ### Steg-för-steg
-Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Dags att sätt igång.
+Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan se svårt ut i början, men det handlar om (_tro´t om du vill_) om att det ska vara lättare att skapa hemsidor för dig i framtiden. Dags att sätt igång.
 1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_.
 2. Lägga nu hela din tidigare struktur med html-filer, templates, css, img-mappar, javascript-mappstruktur, etc i en egen mapp du kallar _public_.
-3. Börja med att skapa följande tomma filer i mapparna
+3. börja med att skapa följande tomma filer i mapparna
    1. models
       1. User.php (en klass som representerar användare och dess olika interaktioner med databasen)
       2. Article.php (en klass för att hantera artiklar)
       3. Comment.php (en klass för att hantera kommentarer)
    2. views
-      1. 
-      2. 
+      1. header.php
+      2. footer.php
+      3. home.php
+      4. login.php (vy för inloggningsformuläret)
+      5. register.php (vy för registreringsformuläret)
+      6. userprofile.php
+      7. article_list.php (vy för att lista alla artiklar/blogginlägg)
+      8. article_view.php (vy som visar en hel artikel med ev. kommentarer)
       
-   3. controllers: 
+   3. controllers
+       1. HomeController.php (hanterar startsidan och andra sidor)
+       2. UserController.php (hanterar händelser som inloggning och registrering
+       3. ArticleController.php (för händelser relaterade till artiklar; som att skapa, visa, redigera och ta bort)
+       4. CommentController.php (för att hantera kommentarsåtgärder)
 
-
+## Glöm inte
 Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
