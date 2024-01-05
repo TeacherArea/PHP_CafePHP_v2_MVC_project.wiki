@@ -155,15 +155,21 @@ _[k] Främmande nyckel till orders-tabellen_
 
 _[l] Främmande nyckel till products-tabellen_
 
+[Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
+
 ### Bild på hur tabellen users ser ut i phpMyAdmin
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/assets/142203738/5755d116-ac0b-4e0d-bcfb-7d430843c8bc)
+
+[Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
 
 ## Kommunikation med Databasen
 
 Efter att ha upprättat en solid databasstruktur är nästa steg att etablera kommunikation mellan din applikation och databasen. Eftersom detta projekt implementerar MVC-mönstret _måste det vara skapat först_. Annars finns ju ingen $blogPost = new BlogPostModel(); eller en funktion som  $blogPost->insertPost($postData); i kodexemplet längst ner.
 
 Gå alltså till [Arkitektur och strukturer](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arkitektur-och-strukturer) för att göra detta steg först. Därefter blir nedstående kodexempel relevant.
+
+[Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
 
 ### Kodexempel: kommunikation med databasen
 
@@ -188,4 +194,4 @@ function addPost($postData) {
 
 ```
 
-[Aktuell database: frontend](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/database) | [Tillbaka till menyn]()
+[Aktuell database: frontend](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/database) | [Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
