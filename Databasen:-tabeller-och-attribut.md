@@ -121,7 +121,7 @@ _[e] Främmande nyckel till categories-tabellen_
 | comment_id (INT AUTO_INCREMENT PRIMARY KEY) |
 | article_id (INT) <sup>[f]</sup> |
 | user_id (INT) <sup>[g]</sup> |
-| comment_text (VARCHAR(3000)) |
+| comment_text (VARCHAR(500)) |
 | comment_date (DATETIME) |
 
 _[f] Främmande nyckel till articles-tabellen_
