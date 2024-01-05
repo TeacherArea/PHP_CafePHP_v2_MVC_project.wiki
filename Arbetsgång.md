@@ -35,7 +35,7 @@ Här är en lista på vad som gjorts med mallen när detta arbete kan anses (åt
 
 _OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eget arbete som används_.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 2: Versionshantering och Dokumentation
 
@@ -45,7 +45,7 @@ Du kan göra samma sak, eller välja att för utvecklingen enbart ha projektet l
 
 Oavsett vad du väljer: momentet bör planeras och påbörjas redan från start. Som du noterar i denna wiki är det ganska många sidor att göra, och kikar du i mallen för kursens Google Classrom, är det även där ganska omfattande moment det handlar om. Gör inte misstaget att lägga för lite tid på denna del.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 3: Skapa arkitektur och struktur (helst MVC)
 
@@ -61,7 +61,7 @@ Efter att ha separerat HTML, CSS och JavaScript i egna filer och mappar, är det
 
 För en mer detaljer om MVC-strukturen, se avsnittet "Arkitektur och struktur" i wikin. Om du väljer att använda den "Enkla strukturen", så var medveten om att detta kan vara tillräckligt för mindre projekt, men det är inte optimalt för större, mer komplexa system.
 
-[Arkitektur och strukturer](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arkitektur-och-strukturer) | [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Arkitektur och strukturer](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arkitektur-och-strukturer) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 4: Databas och Tabeller
 
@@ -83,7 +83,7 @@ I detta steg ska strukturen för databasen defineras, inklusive tabeller och der
 
 För en detaljerad guide om hur du utformar och implementerar en databas för ditt projekt, besök wikisidan "Databasen: tabeller och attribut".
 
-[Databasen: tabeller och attribut](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Databasen:-tabeller-och-attribut) | [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Databasen: tabeller och attribut](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Databasen:-tabeller-och-attribut) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 5: Kommunikation med Databasen
 
@@ -100,7 +100,7 @@ Att säkerställa att hemsidan kan kommunicera med databasen är kärnan i detta
 ## Steg 6: Inkludera olika former av säkerhet.
 Dessa består av att införa olika funktioner för att kontrollera användarbeteenden och användarinputs, samt styra databaskopplingar och skydda mot injektioner.
 
-[Databasen: tabeller och attribut](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Databasen:-tabeller-och-attribut) | [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Databasen: tabeller och attribut](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Databasen:-tabeller-och-attribut) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 6: Inkludera olika former av säkerhet
 
@@ -120,7 +120,7 @@ I detta steg ska vi fokusera på att implementera säkerhetsåtgärder för att 
 
 Se kurslitteratur för mer information, och för implementering av än högre säkerhet.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 7: Blog
 
@@ -138,7 +138,7 @@ Utveckla kärnfunktioner som behövs för en bloggplattform (eller likande beroe
 
 6. Glöm inte implementera säkerhetsåtgärder
 
-[Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 8: Bygg en mindre webshop
 
@@ -154,7 +154,7 @@ I det här steget ska du skapa en grundläggande webshop som integrerar med ett 
 
 5. Glöm inte säkerheten.
 
-[Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Moduler](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Moduler) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 9: Kontaktformuläret
 
@@ -169,7 +169,7 @@ Följ dessa steg för att implementera ett säkert och fungerande kontaktformul�
 
 5. Efter att e-postmeddelandet har skickats, visa en bekräftelse till användaren att deras meddelande har mottagits. Detta kan vara en enkel meddelandetext på skärmen eller, ännu bättre, en omdirigering till en tack-sida.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 10: Testning
 Testning är ett ganska omfattande steg, och kan vid ett professionellt projekt inkludera enhetstestning, integrationstestning, olika funktionella testers, säkerhetstestning, prestandatestning, etc., med verkyg som PHPUnit, Selenium, Apache JMeter, etc.
@@ -193,7 +193,7 @@ Här är ett exempel på hur du kan genomföra ett manuellt funktionstest:
 
 Kom ihåg att dokumentera dina tester och eventuella problem du stöter på.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 11: Utvärdering
 Skolverket vill ju även att en viss utvärdering ska sker. Den kan du göra antingen i ditt dokumentaionsdokument, om du valt att arbeta där, eller på ett GitHub Wiki. Beroende på vilken nivå du siktar på (E till A), varierar djup och detaljrikedom.
@@ -216,7 +216,7 @@ Oavsett betygsnivå, inkludera följande i din dokumentation och utvärdering:
 
 Denna utvärderingsprocess ger dig möjlighet att reflektera över dina färdigheter och förståelse inom webbutveckling, samt att identifiera områden för framtida lärande och utveckling.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 12: Lansering (ingår inte i kursen)
 Nu när din webbapplikation är klar och testad är det dags att lansera den. Detta innebär:
@@ -227,4 +227,4 @@ Nu när din webbapplikation är klar och testad är det dags att lansera den. De
 
 3. Publicering. Ladda upp din applikation till servern och genomför slutliga tester för att säkerställa att allt fungerar som det ska på den miljön.
 
-[Tillbaka till menyn för arbetsgång](#meny-för-arbetsgång)
+[Tillbaka till menyn](#meny-för-arbetsgång)
