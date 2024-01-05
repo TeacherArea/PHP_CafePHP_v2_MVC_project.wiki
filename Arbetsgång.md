@@ -97,14 +97,10 @@ Att säkerställa att hemsidan kan kommunicera med databasen är kärnan i detta
 
 4. **Datahämtning:** Implementera en grundläggande funktion för att hämta data från databasen. Du kan börja med att hämta alla poster från en specifik tabell. Välj var på din hemsida du visar upp vad som finns i tabellen.
 
-## Steg 6: Inkludera olika former av säkerhet.
-Dessa består av att införa olika funktioner för att kontrollera användarbeteenden och användarinputs, samt styra databaskopplingar och skydda mot injektioner.
-
 [Databasen: tabeller och attribut](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Databasen:-tabeller-och-attribut) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
 ## Steg 6: Inkludera olika former av säkerhet
-
-I detta steg ska vi fokusera på att implementera säkerhetsåtgärder för att skydda både applikationen och användarna. Här är några grundläggande säkerhetsaspekterna som bör adresseras:
+Dessa består av att införa olika funktioner för att kontrollera användarbeteenden och användarinputs, samt styra databaskopplingar och skydda mot injektioner. Här är några grundläggande säkerhetsaspekterna som bör adresseras:
 
 1. Validera användarinput.
 
