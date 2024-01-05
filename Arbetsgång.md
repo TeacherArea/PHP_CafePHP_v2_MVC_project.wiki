@@ -13,8 +13,8 @@ Denna sida beskriver den övergripande arbetsflödet som eleverna _kan_ följa u
     3. [Bordsreservationer](#steg-9-bordsreservationer)
     4. [Kontaktformulär](#steg-10-kontaktformulär)
 8. [Testning](#steg-11-testning)
-9. [Utvärdering](#steg-11-utvärdering)
-10. [Lansering](#steg-12-lansering)
+9. [Utvärdering](#steg-12-utvärdering)
+10. [Lansering](#steg-13-lansering)
 
 
 ## Steg 1: Starta med Frontend-Layout
@@ -177,7 +177,7 @@ Följ dessa steg för att implementera ett säkert och fungerande kontaktformul�
 
 [Aktuell branch: mail](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/mail) | [Tillbaka till menyn](#meny-för-arbetsgång)
 
-## Steg 10: Testning
+## Steg 11: Testning
 Testning är ett ganska omfattande steg, och kan vid ett professionellt projekt inkludera enhetstestning, integrationstestning, olika funktionella testers, säkerhetstestning, prestandatestning, etc., med verkyg som PHPUnit, Selenium, Apache JMeter, etc.
 
 För denna kurs räcker det med mer grundläggande tester:
@@ -201,7 +201,7 @@ Kom ihåg att dokumentera dina tester och eventuella problem du stöter på.
 
 [Tillbaka till menyn](#meny-för-arbetsgång)
 
-## Steg 11: Utvärdering
+## Steg 12: Utvärdering
 Skolverket vill ju även att en viss utvärdering ska sker. Den kan du göra antingen i ditt dokumentaionsdokument, om du valt att arbeta där, eller på ett GitHub Wiki. Beroende på vilken nivå du siktar på (E till A), varierar djup och detaljrikedom.
 
 ### För Betyg E:
@@ -224,7 +224,7 @@ Denna utvärderingsprocess ger dig möjlighet att reflektera över dina färdigh
 
 [Tillbaka till menyn](#meny-för-arbetsgång)
 
-## Steg 12: Lansering (ingår inte i kursen)
+## Steg 13: Lansering (ingår inte i kursen)
 Nu när din webbapplikation är klar och testad är det dags att lansera den. Detta innebär:
 
 1. Val av webbhotellstjänst. Det finns många alternativ som Amazon Web Services, Google Cloud, eller en mer traditionell webbhotellstjänst.
