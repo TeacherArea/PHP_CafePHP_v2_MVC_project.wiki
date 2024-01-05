@@ -13,6 +13,7 @@ Text
 
 ## Blogg
 Text
+
 [Aktuell branch: blog](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/blog) | [Tillbaka till menyn](#meny-för-moduler)
 
 ## Bordsbeställning
