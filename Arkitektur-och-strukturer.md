@@ -28,7 +28,7 @@ Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte
 
 Så här kan en sådan lite mer genomtänkt mapp- och filstruktur se ut.
 
-![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/assets/142203738/5755d116-ac0b-4e0d-bcfb-7d430843c8bc)
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
 
 ## Arbetsgång för momentet:
 Café PHP använder ramverket MVC (Model View Controller). Du kan, om du vill, använda 
