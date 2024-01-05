@@ -61,6 +61,8 @@ Men, var bör till exempel hemsidans html, css, javascript placeras? Inte rätt 
 ### Inledande steg-för-steg
 Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan se svårt och avskräckande ut i början, men det handlar om (_tro´t om du vill_) om att det faktiskt ska vara lättare att skapa och underhålla hemsidor för dig i framtiden. Har du dessutom gjort en bra dokumentation med lite diagram och annat, så kommer du har full kontroll.
 
+[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
+
 ### Steg-för-steg: Skapa struktur, mappar och filer
 
 1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_.
@@ -102,6 +104,8 @@ Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan 
 
 Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen mapp _Http_ inuti mappen _app_ eller i mappen _config_. För små projekt fungerar root-mappen (alltså projektmappen) fint. MVC i sig har ingen specifik pacering av routes.php, så det handlar om personliga preferenser, och de konventioner eller krav som projektet har. Det är dock viktigt att vara konsekvent och att dokumentationen tydligt förklarar projektets struktur (i MVC-ramverket Laravel ligger motsvarande i en egen mapp som heter routes och i Symfoni ligger routingen vanligen i config/routes.yaml).
 
+[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
+
 ### Steg-för-steg: integrera ditt gränssnitt till den nya strukturen
 
 4. För att "koppla" ditt gränssnitt med struktur: Klipp ut den kod i din index.html som vanligtvis finns mellan &lt;head&gt; och &lt;/head&gt; taggarna, samt den övre delen av &lt;body&gt; inklusive navigeringsmenyn. Lägg den nu istället i den nya filen header.php.
@@ -123,5 +127,9 @@ Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen 
 
 ```
 
+[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
+
 ## Glöm inte
 Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
+
+[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
