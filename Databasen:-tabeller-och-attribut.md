@@ -19,6 +19,8 @@ En väldesignad databas är grundläggande för att stödja applikationens datah
 
 4. **Normalisering:** <sup>[1]</sup> Normalisera dina databastabeller för att minimera redundans och beroenden. Detta förbättrar databasens effektivitet och förenklar framtida underhåll. Detta steg nämns för sakens skull här, men för WSP1 som i praktiken handlar om mycket små tabeller och inte speciellt komplexa databaser så är detta steg inte nödvändigt. Se bara till att du har ett unikt ID för varje tabell, bra namn och endast ett värde i varje cell så räcker det.
 
+[Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
+
 ## Måste man skapa en så komplicerad databas?
 
 ### 1) Nja ... eller?
@@ -65,6 +67,8 @@ $article = $stmt->fetch();
 - Konsistens: Att hantera relationer i databasen bidrar till en konsistent hantering av dataåtkomst och -manipulation. Detta hjälper till att undvika problem som kan uppstå när flera instanser av din applikation försöker modifiera data samtidigt.
 - Säkerhet: Databasrelationer och -regler kan hjälpa till att skydda mot vissa säkerhetsrisker genom att begränsa hur data kan ändras eller raderas.
 - Enkelhet: Genom att lita på databasen för att hantera relationer kan din PHP-kod bli enklare och mer fokuserad på att presentera data och hantera användarinteraktioner snarare än att hantera komplexa datarelationer.
+
+[Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
 
 ## Diagram över Café PHP:s databas
 
