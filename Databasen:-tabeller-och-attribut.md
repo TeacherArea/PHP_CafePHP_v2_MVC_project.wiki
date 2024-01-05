@@ -2,7 +2,7 @@
 
 1. [Steg för att upprätta en databas](#steg-för-att-upprätta-en-databas)
 2. [Måste man skapa en så komplicerad databas?](#måste-man-skapa-en-så-komplicerad-databas)
-3. [Diagram över Café PHP:s databas](#diagram-över-cafe-php-s-databas)
+3. [Diagram över Café PHP:s databas](#diagram-över-cafe-phps-databas)
 4. [Bild på hur tabellen users ser ut i phpMyAdmin](#bild-på-hur-tabellen-users-ser-ut-i-phpMyAdmin)
 5. [Kommunikation med Databasen](#kommunikation-med-databasen)
 6. [Kodexempel: kommunikation med databasen](kodexempel-kommunikation-med-databasen)
