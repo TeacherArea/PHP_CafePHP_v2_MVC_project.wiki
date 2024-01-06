@@ -51,11 +51,11 @@ Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kommit att 
 ### Principer för MVC
 Café PHP använder ramverket MVC (Model View Controller). En grundläggande arbetsgång kan då vara att implementera följande:
 
-1. **Models:** (egen mapp) representerar och hanterar data från databastabeller, inkluderat funktioner för att hämta, infoga, uppdatera och ta bort data.
+1. **Model:** (egen mapp) representerar och hanterar data från databastabeller, inkluderat funktioner för att hämta, infoga, uppdatera och ta bort data.
 
-2. **Views:** (egen mapp) visar data till användaren och bör endast hantera presentation.
+2. **View:** (egen mapp) visar data till användaren och bör endast hantera presentation.
 
-3. **Controllers:** (egen mapp) tar emot användarens input och begäran, använder _Models_ för att hämta eller ändra data och _Views_ för att visa den.
+3. **Controller:** (egen mapp) tar emot användarens input och begäran, använder _Models_ för att hämta eller ändra data och _Views_ för att visa den.
 
 4. **Databasabstraktion:** Använd PDO (PHP Data Objects) eller ORM (Object-Relational Mapping) för att kommunicera med databasen.
 
@@ -147,7 +147,7 @@ Ett grafiskt sätt att beskriva processen kan vara:
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/navigation.jpg)
 
-Vi börjar i html-menyn, som inte behöver ändras så mycket. Det räcker med att varje länk pekar på index.php, och inkluderar en parameter (page) som sätts till värdet (ex: =home) av den sida som ska visas. Det innebär att man skickar parametern via GET, vilket även syns i webbläsarens adressfönster. Och då kan man "fånga upp" den via  $_GET['page'] i index.php. Så här kan den då se ut.
+Vi börjar i html-menyn, som inte behöver ändras så mycket. Det räcker med att varje länk pekar på index.php, och inkluderar en parameter (page) som sätts till värdet (ex: =home) av den sida som ska visas. Det innebär att man skickar parametern via GET, vilket även syns i webbläsarens adressfönster. Då kan man "fånga upp" parametern via  $_GET['page'] i index.php. Så här kan den då se ut.
 
 ```
 <nav>
