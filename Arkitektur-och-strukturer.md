@@ -136,7 +136,14 @@ Filen template.php ("template" ersätts av den sida som ska visas; som home.php,
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
 ### Menyhantering
-Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska ha själva menyn på ett ställe (i html) och sen skicka en parameter till en funktion som tar hand om den. Samtidigt kan **Controller** undersöka om databasen eventuellt har någon data som ska visas på efterfrågad sida. Finns det sådan data hamnar hanteringen i **Model** som hämtar hanterar databasen. Och sist får **View** uppdraget att visa resultatet som en hemsida. På det sättet behöver vi dels enbart uppdatera koden på ett ställe om menyn skulle ändras, och dels ha ett enda ställe som bestämmer hur själva innehållet på varje sida ska hanteras. Så här ser processen ut:
+Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska ha själva menyn på ett ställe (i html). Klickas det på en länk
+
+1. skickas en parameter till index.php med länkinformation. index.php har en funktion som tar hand om parametern och
+2. vidarebefodrar den till **Controller**, som har en funktion skickar parametern till 
+3. **Model**. Detta för att låta **Model** avgöra vilken sida det handlar om och om det i databasen finns relaterad data till den sidan. I så fall hämtas den ut och returneras till **Controller**. Oavsett om data finns eller inte anropas därmed
+4. **View** som nu tar emot två parametrar: dels med information om vilken sida som avses och dels en parameter som antingen är tom eller innehåller data från databasen. Därmed ges **Viev** ansvaret för att visa efterfrågad sida på ett bra sätt.
+
+Ett annat sätt att beskriva processen grafiskt kan vara:
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/navigation.jpg)
 
