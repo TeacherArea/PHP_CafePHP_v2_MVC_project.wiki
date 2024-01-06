@@ -164,6 +164,7 @@ if ($requestedUrl === '/about') {
     include 'pages/errorpage.php'; // för att skapa en snygg 404-page.
 }
 ```
+[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
 ## Steg-för-steg: Skapa struktur, mappar och filer
 Äntligen. Nu är det dags att implementera en MVC-struktur. Allt som inte ges förklaring till här (som hur navigering kan se ut) kan studeras i aktuell [branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/architecture).
