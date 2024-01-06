@@ -14,25 +14,23 @@
 6. [Steg-för-steg: integrera ditt gränssnitt till den nya strukturen](#steg-för-steg-integrera-ditt-gränssnitt-till-den-nya-strukturen)
 
 ## Varför planera arkitektur, ramverk och strukturer?
-Eftersom vi människor vanligen inte i huvudet kan hålla reda på tusentals aspekter, och definitivt inte efter några år komma ihåg dem.
+Eftersom vi människor vanligen inte kan hålla reda på tusentals aspekter i huvudet, och definitivt inte komma ihåg dem efter några år.
 
-Och några fel skäl kan vara
+Och några fler skäl till att använda arkitektur, ramverk och struktur kan vara 
 
-- säkerställer att systemet kan hantera tillväxt över tid, både i termer av användarantal och funktionalitet.
-- koden blir mer organiserad, lättare att förstå och underhålla.
-- främjar samarbete och förståelse.
-- uppmuntrar till säkerhet.
-- kan hjälpa till att optimera prestanda.
-- underlättar för att skriva tester.
-- gör det enklare att anpassa applikationen till nya krav eller tekniker.
-- främjar konstnadseffektivitet.
-
-Se relevant kursmaterial i kursens Google Classroom för mer information om och skillnaderna mellan vad som avses med arkitektur, ramverk och strukturer
+- att säkerställa att systemet kan hantera tillväxt över tid, både i termer av användarantal och funktionalitet.
+- att koden blir mer organiserad, lättare att förstå och underhålla
+- att främja samarbete och förståelse
+- att uppmuntra till säkerhet
+- att hjälpa till att optimera prestanda
+- att underlätta för att skriva tester
+- att göra det enklare att anpassa applikationen till nya krav eller tekniker
+- att främja kostnadseffektivitet
 
 ## "Enkel struktur"
-Du har vid det här laget insett att ett serverprojekt innebär att det blir ganska mycket kod, och att man placerar och hänvisar till den på många olika ställen. En grundläggande orsak med att ha en genomtänkt struktur är behovet av att dels separera olika delar av koden (till exempel skilja mellan användargränssnitt och logik), och dels att samla kod som hör ihop på samma ställe.
+Du har vid det här laget insett att ett serverprojekt innebär ganska mycket kod, och att man placerar och hänvisar till den på många olika ställen. En grundläggande orsak till att ha en genomtänkt struktur är behovet av att dels separera olika delar av koden (till exempel skilja mellan användargränssnitt och logik), dels att samla kod som hör ihop på samma ställe.
 
-En struktur som här kallas "enkel" (det finns inget officiellt namn) är ofta byggd intuitivt och kanske efter viss erfarenhet. Det finns inga regler eller rekommendationer att följa, så resultatet kan skifta rätt rejält. Sådana lösningar har använts och används fortfarande, inte bara av amatörer och nybörjare. Av naturliga skäl medför den lätt stora problem. Den stora styrkan är att man snabbt kommer igång. Och det är ju något sådant vi använt just för att komma igång i kursen.
+En struktur som här kallas "enkel" (det finns inget officiellt namn) är ofta byggd intuitivt och kanske efter viss erfarenhet. Det finns inga regler eller rekommendationer att följa, och resultatet kan därför skifta rätt rejält. Sådana egenanpassade strukturella lösningar har använts och används fortfarande, inte bara av amatörer och nybörjare. Av naturliga skäl medför ett sådant arbetssätt lätt stora problem. Den stora styrkan är att man snabbt kommer igång. Och det är ju något sådant vi använt just för att komma igång i kursen.
 
 Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte vill bli hackad inom de första minuterna efter lanseringen):
 
@@ -40,7 +38,7 @@ Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte
 - lägg logik i separata filer, med ibland viss kontrollerad access för besökare
 - lägg all känslig data, som till exempel databasens inloggningsuppgifter, i en mapp/fil besökare inte ges tillgång till 
 
-Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kommit att se ut (om en sådan använts för Café PHP):
+Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kunna se ut (om en sådan hade använts för Café PHP):
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
 
@@ -51,19 +49,19 @@ Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kommit att 
 ### Principer för MVC
 Det finns flera ramverk som använder sig av MVC i relation till PHP. Några av dessa är Symfony, Laravel och Codelgniter. Café PHP använder ramverket MVC (Model View Controller), men ur ett mer principiellt perspektiv. En grundläggande arbetsgång kan då vara att implementera följande:
 
-1. **Model:** (egen mapp) representerar och hanterar data från databastabeller, inkluderat funktioner för att hämta, infoga, uppdatera och ta bort data.
+1. **Model:** (egen mapp) representerar och hanterar data från databastabeller, inkluderat funktioner för att hämta, infoga, uppdatera och ta bort data
 
-2. **View:** (egen mapp) visar data till användaren och bör endast hantera presentation.
+2. **View:** (egen mapp) visar data till användaren och bör endast hantera presentation
 
-3. **Controller:** (egen mapp) tar emot användarens input och begäran, använder _Models_ för att hämta eller ändra data och _Views_ för att visa den.
+3. **Controller:** (egen mapp) tar emot användarens input och begäran, använder _Models_ för att hämta eller ändra data och _Views_ för att visa den
 
-4. **Databasabstraktion:** Använd PDO (PHP Data Objects) eller ORM (Object-Relational Mapping) för att kommunicera med databasen.
+4. **Databasabstraktion:** Använd PDO (PHP Data Objects) eller ORM (Object-Relational Mapping) för att kommunicera med databasen
 
-5. **CRUD:** Implementera CRUD (Create, Read, Update, Delete) i Models. Starta enkelt, som att lägga till en användare eller ett blogginlägg, och bygg vidare därifrån.
+5. **CRUD:** Implementera CRUD (Create, Read, Update, Delete) i Models. Starta enkelt, som att lägga till en användare eller ett blogginlägg, och bygg vidare därifrån
 
-6. **Säkerhet:** Säkerställ att alla databasförfrågningar är skyddade mot SQL-injektioner genom att använda förberedda uttalanden och parameteriserade frågor.
+6. **Säkerhet:** Säkerställ att alla databasförfrågningar är skyddade mot SQL-injektioner genom att använda förberedda uttalanden och parameteriserade frågor
 
-Men, var bör till exempel hemsidans html, css, javascript placeras? Helst inte rätt av i mappen _Views_, även om det är lätt att tro det, utan snarare med hjälp av till exempel _include_. Där kan filer som header.php, footer.php, och home.php inkluderas. Dessa filer anses "vyer" eftersom de är ansvariga för att visa innehållet till användaren. Men hela den publika delen av en hemsida ges, precis som med "Enkel struktur" ovan, mår väl av en helt egen mapp i projektmappen; nedan kallad _public_ (se [Principer för att implementera MVC med PHP](#principer-för-att-implementera-MVC-med-PHP) nedan). Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så _kan_ en sådan struktur komma att se ut så här (Café PHP behöver inte alla mappar):
+Men var bör till exempel hemsidans html, css, javascript placeras? Helst inte rätt av i mappen _Views_, även om det är lätt att tro det, utan snarare med hjälp av till exempel _include_. Där kan filer som header.php, footer.php, och home.php inkluderas. Dessa filer anses "vyer" eftersom de är ansvariga för att visa innehållet till användaren. Men hela den publika delen av en hemsida ges, precis som med "Enkel struktur" ovan, mår väl av en helt egen mapp i projektmappen; nedan kallad _public_ (se [Principer för att implementera MVC med PHP](#principer-för-att-implementera-MVC-med-PHP) nedan). Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så _kan_ en sådan struktur komma att se ut så här (Café PHP behöver inte alla mappar):
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
 
