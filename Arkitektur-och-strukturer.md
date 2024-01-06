@@ -139,7 +139,7 @@ Filen template.php ("template" ersätts av den sida som ska visas; som home.php,
 Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska ha själva menyn på ett ställe (i html). 
 
 1. Om en besökare klickar på en navigeringslänk skickas den som parameter till filen index.php, som som har en funktion som tar hand om parametern och vidarebefodrar den till
-2. **Controller**. Här finns en funktion som skickar parametern till 
+2. **Controller**, som har en funktion som skickar parametern till 
 3. **Model**, som avgör om det i databasen finns relaterad data till efterfrågad sida. I så fall hämtas data ut från databasen och returneras till **Controller**. Oavsett om data finns eller inte, anropar **Controller**
 4. **View**, som nu tar emot två parametrar: dels en med information om vilken sida som avses, dels en som antingen är tom eller innehåller data från databasen. Därmed ges **View** ansvaret för att visa efterfrågad sida på ett bra sätt.
 
