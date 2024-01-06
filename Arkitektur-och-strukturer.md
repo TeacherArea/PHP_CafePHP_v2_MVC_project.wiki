@@ -57,13 +57,107 @@ Café PHP använder ramverket MVC (Model View Controller). En grundläggande arb
 
 6. **Säkerhet:** Säkerställ att alla databasförfrågningar är skyddade mot SQL-injektioner genom att använda förberedda uttalanden och parameteriserade frågor.
 
-Men, var bör till exempel hemsidans html, css, javascript placeras? Inte rätt av i mappen _Views_, även om det är lätt att tro det. Där ska visserligen filer som header.php, footer.php, och home.php placeras. Dessa filer anses vara "vyer" eftersom de är ansvariga för att visa innehållet till användaren. Men resterande publika del av en hemsida ges, precis som med "Enkel struktur" ovan, en egen mapp i projektmappen; nedan kallad _public_. Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så kan en sådan struktur komma att se ut så här:
+Men, var bör till exempel hemsidans html, css, javascript placeras? Helst inte rätt av i mappen _Views_, även om det är lätt att tro det, utan snarare med hjälp av till exempel _include_. Där kan filer som header.php, footer.php, och home.php inkluderas. Dessa filer anses "vyer" eftersom de är ansvariga för att visa innehållet till användaren. Men hela den publika delen av en hemsida ges, precis som med "Enkel struktur" ovan, mår väl av en helt egen mapp i projektmappen; nedan kallad _public_ (se [Principer för att implementera MVC med PHP-kod](#principer-för_att_implementera_MVC-med-PHP) nedan). Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så _kan_ en sådan struktur komma att se ut så här (Café PHP behöver inte alla mappar):
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
 ### Inledande steg-för-steg
 Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan se svårt och avskräckande ut i början, men det handlar om (_tro´t om du vill_) om att det faktiskt ska vara lättare att skapa och underhålla hemsidor för dig i framtiden. Har du dessutom gjort en bra dokumentation med lite diagram och annat, så kommer du har full kontroll.
 
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
+### Principer för att implementera MVC med PHP
+
+Filen Model.php
+
+```
+class Model {
+    public function getData() {
+        // Logik för att hämta data från en databas
+    }
+}
+```
+
+Filen Controller.php
+
+```
+class Controller {
+    private $model;
+    private $view;
+
+    public function __construct($model, $view) {
+        $this->model = $model;
+        $this->view = $view;
+    }
+
+    public function displayData() {
+        $data = $this->model->getData();
+        $this->view->display($data);
+    }
+}
+```
+
+
+Filen View.php
+
+```
+class View {
+    public function display($data) {
+        include("template.php");
+    }
+}
+```
+
+
+Filen template.php ("template" ersätts av den sida som ska visas; som home.php, about.php, etc)
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Min Webbplats</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <h1>Hello world!</h1>
+    <div id="data-container">
+        <!-- Data från PHP renderas här -->
+        <?php echo $data; ?>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
+
+### Några sista exempel om routing
+Om man i mappen **public** skapar en fil som heter .htaccess och i den skriver
+
+```
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [L]
+```
+så betyder det att alla felskrivna och andra felaktiga förfrågningar från en användare som inte matchar befintliga filer eller kataloger, skickas av webbservern till index.php. Det är ju bra. Men ännu bättre är att i det läget ta än mer kontroll. Till exempel genom att i index.php (du har säkert vid det här laget klurat ut att det inte kommer finnas någon html/css/javascript i denna fil, utan att den istället fungerar som en ingång till reste av hemsidan. Nu ges ordet index i namnet en bättre förklaring, eller hur) skriva något åt detta hållet:
+
+```
+<?php
+
+// Hämta den begärda URL:en
+$requestedUrl = $_SERVER['REQUEST_URI'];
+
+// Implementera routing baserad på URL
+if ($requestedUrl === '/about') {
+    include 'pages/about.php';
+} elseif ($requestedUrl === '/contact') {
+    include 'pages/contact.php';
+} elseif {
+    include 'pages/home.php';
+}
+} else {
+    include 'pages/errorpage.php'; // för att skapa en snygg 404-page.
+}
+```
 
 ### Steg-för-steg: Skapa struktur, mappar och filer
 
