@@ -22,7 +22,7 @@ Information om säkerhetsåtgärder som är implementerade i projektet och hur m
 Steg-för-steg om hur databasen för projektet är uppbyggd
 
 ### [Arkitekturer och strukturer](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Arkitektur-och-strukturer) *
-Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller.
+Förklaring av kodseparereing, MVC, databasdesign, modeller och relationer mellan databastabeller. Men även steg-för-steg instruktioner om hur hantera och placera kod, menyhantering, routing, m.m.
 
 ### [Testning](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/wiki/Testning) *
 Riktlinjer och metoder för att testa applikationen.
