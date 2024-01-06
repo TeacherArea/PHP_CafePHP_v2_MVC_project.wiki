@@ -141,7 +141,7 @@ Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska 
 1. Om en besökare klickar på en navigeringslänk skickas den som parameter till index.php. index.php har en funktion som tar hand om parametern och
 2. vidarebefodrar den till **Controller**. Här finns en funktion som skickar parametern till 
 3. **Model**. Detta för att låta **Model** avgöra om det i databasen finns relaterad data till efterfrågad sida. I så fall hämtas data ut från databasen och returneras till **Controller**. Oavsett om data finns eller inte, anropas därmed
-4. **View**, som nu tar emot två parametrar: dels med information om vilken sida som avses, och dels en parameter som antingen är tom eller innehåller data från databasen. Därmed ges **Viev** ansvaret för att visa efterfrågad sida på ett bra sätt, vilket görs genom att anropa sidor med lämplig html/css/javscript.
+4. **View**, som nu tar emot två parametrar: dels med information om vilken sida som avses, och dels en parameter som antingen är tom eller innehåller data från databasen. Därmed ges **View** ansvaret för att visa efterfrågad sida på ett bra sätt, vilket görs genom att anropa sidor med lämplig html/css/javscript.
 
 Ett grafiskt sätt att beskriva processen kan vara:
 
