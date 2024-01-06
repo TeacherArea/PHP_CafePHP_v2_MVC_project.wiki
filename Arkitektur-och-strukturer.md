@@ -237,7 +237,7 @@ class Model {
     // och så vidare för andra sidor
 }
 ```
-I **Models** ska naturligtvis kod för att ansluta till en databas även finnas, eller _snarare_: ett anrop till en annan fil där detta sker.
+I **Models** ska naturligtvis kod för att ansluta till en databas även finnas. Eller snarare, för att vara petig, ett anrop till en annan fil där detta sker.
 
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
