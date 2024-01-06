@@ -8,7 +8,8 @@
 4. [MVC (Model View Controller)](#mvc-model-view-controller)
    1. [Principer för MVC](#principer-för-MVC)
    2. [MVC med PHP-kod](#MVC-med-PHP-kod)
-   3. [Några ord och kodexempel rörande routing](#några-ord-och-kodexempel-rörande-routing)
+   3. [Menyhantering](#menyhantering)
+   4. [Några ord och kodexempel rörande routing](#några-ord-och-kodexempel-rörande-routing)
 5. [Steg-för-steg: Skapa struktur, mappa och filer](#steg-för-steg-skapa-struktur-mappar-och-filer)
 6. [Steg-för-steg: integrera ditt gränssnitt till den nya strukturen](#steg-för-steg-integrera-ditt-gränssnitt-till-den-nya-strukturen)
 
@@ -112,7 +113,6 @@ class View {
 }
 ```
 
-
 Filen template.php ("template" ersätts av den sida som ska visas; som home.php, about.php, etc)
 
 ```
@@ -131,6 +131,82 @@ Filen template.php ("template" ersätts av den sida som ska visas; som home.php,
     <script src="script.js"></script>
 </body>
 </html>
+```
+
+[Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
+
+### Menyhantering
+Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska ha själva menyn på ett ställe (i html) och sen skicka en parameter till en funktion som tar hand om den. På det sättet behöver vi dels enbart uppdatera koden på ett ställe om menyn skulle ändras, och dels ha ett enda ställe som bestämmer hur själva innehållet på varje sida ska hanteras.
+
+Om vi har en View.php i mappen **View** kan vi där ha en funktion som, beroende på vad menyn skickar för parameter när någon klickar på den, öppnar rätt fil. Så här kan en sådan se ut, i detta fall ned hjälp av en switch/case:
+
+```
+class View {
+    // Funktionen display() anropas från Controller, se nedan. Med $data = null gör det den parametern valfri.
+    // Med andra ord: om databasen inte innehåller data för en viss anropad sida, gör det inget.
+    public function display($page, $data = null) { 
+        switch ($page) {
+            case 'home':
+                include("home.php");
+                break;
+            case 'about':
+                include("about.php");
+                break;
+            // Lägg till fler sidor här
+            default:
+                include("error.php");
+        }
+    }
+}
+```
+
+I detta exempel, när meny-klicket anropar $view->display('home'), kommer home.php att inkluderas.
+
+En bra sak i sammanhanget är att man i detta fall inte behöver ändra speciellt mycket i ens meny. Det räcker med att varje länk pekar på index.php, och inkluderar en parameter (page) som sätts till värdet (ex: =home) av den sida som ska visas. Det innebär att man skickar parametern via GET, vilket även syns i webbläsarens adressfönster. Och då kan man "fånga upp" den via  $_GET['page'] i index.php. Så här kan den då se ut.
+
+```
+<nav>
+    <ul>
+        <li><a href="index.php?page=home">Hem</a></li>
+        <li><a href="index.php?page=about">Om Oss</a></li>
+        <li><a href="index.php?page=contact">Kontakt</a></li>
+        <!-- Fler navigationslänkar här -->
+    </ul>
+</nav>
+```
+I index.php behövs en det några rader kod för att ta hand om den skickade parametern. Vi har [tidigare](#principer-för-MVC) lärt oss att det inte är **View** direkt som ska ta hand om användarens input och begäran, utan **Controller**: som alltså i sin tur sen använder **Models** och **Views**. Följande kod i index.php inluderar samtliga delar av MVC, och 
+
+```
+include_once("Controller.php");
+include_once("View.php");
+include_once("Model.php");
+
+$model = new Model();
+$view = new View();
+$controller = new Controller($model, $view);
+
+$page = 'home'; // sätt standardvärdet
+if (isset($_GET['page'])) {
+    $page = $_GET['page'];
+}
+
+// $controller måste alltså ha följande metod dit $page "skickas"
+$controller->loadPage($page);
+```
+När väl $page "hamnar" i **Controller**, kan **Controller** kontakta **Model** för att hämta eventuell data ur databasen. Och sen är det dags att anropa **View** med det som ska visas för användare. Så här kan det se ut i **Controller**:
+ 
+```
+class Controller {
+    // ...
+    public function loadPage($page) {
+        // Hämta data för sidan (om sådan finns)
+        $data = $this->model->getDataForPage($page);
+
+        // Här skickas två parametrar till View. 
+        // Jämför med koden i View ovan, funktionen som heter display och som tar två attribut finns.
+        $this->view->display($page, $data);
+    }
+}
 ```
 
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
