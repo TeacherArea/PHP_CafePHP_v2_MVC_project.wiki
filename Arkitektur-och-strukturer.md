@@ -136,7 +136,7 @@ Filen template.php ("template" ersätts av den sida som ska visas; som home.php,
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
 ### Menyhantering
-Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska ha själva menyn på ett ställe (i html) och sen skicka en parameter till en funktion som tar hand om den. Samtidigt kan **Controller** undersöka om databasen eventuellt har någon data som ska visas på efterfrågad sida. På det sättet behöver vi dels enbart uppdatera koden på ett ställe om menyn skulle ändras, och dels ha ett enda ställe som bestämmer hur själva innehållet på varje sida ska hanteras. Så här ser processen ut:
+Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska ha själva menyn på ett ställe (i html) och sen skicka en parameter till en funktion som tar hand om den. Samtidigt kan **Controller** undersöka om databasen eventuellt har någon data som ska visas på efterfrågad sida. Finns det sådan data hamnar hanteringen i **Model** som hämtar hanterar databasen. Och sist får **View** uppdraget att visa resultatet som en hemsida. På det sättet behöver vi dels enbart uppdatera koden på ett ställe om menyn skulle ändras, och dels ha ett enda ställe som bestämmer hur själva innehållet på varje sida ska hanteras. Så här ser processen ut:
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/navigation.jpg)
 
