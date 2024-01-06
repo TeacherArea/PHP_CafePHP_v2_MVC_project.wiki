@@ -147,31 +147,7 @@ Ett grafiskt sätt att beskriva processen kan vara:
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/navigation.jpg)
 
-Om vi har en View.php i mappen **View** och ger den en funktion som, beroende på vad menyn skickar för parameter när någon klickar på den, öppnar rätt fil. Så här kan en sådan se ut, i detta fall ned hjälp av en switch/case:
-
-```
-class View {
-    // Funktionen display() anropas från Controller, se nedan. Med $data = null gör det den parametern valfri.
-    // Med andra ord: om databasen inte innehåller data för en viss anropad sida, gör det inget.
-    public function display($page, $data = null) { 
-        switch ($page) {
-            case 'home':
-                include("home.php");
-                break;
-            case 'about':
-                include("about.php");
-                break;
-            // Lägg till fler sidor här
-            default:
-                include("error.php");
-        }
-    }
-}
-```
-
-I detta exempel, när meny-klicket anropar $view->display('home'), kommer home.php att inkluderas.
-
-En bra sak i sammanhanget är att man i detta fall inte behöver ändra speciellt mycket i ens meny. Det räcker med att varje länk pekar på index.php, och inkluderar en parameter (page) som sätts till värdet (ex: =home) av den sida som ska visas. Det innebär att man skickar parametern via GET, vilket även syns i webbläsarens adressfönster. Och då kan man "fånga upp" den via  $_GET['page'] i index.php. Så här kan den då se ut.
+1. Vi börjar i html-menyn, som inte behöver ändras så mycket. Det räcker med att varje länk pekar på index.php, och inkluderar en parameter (page) som sätts till värdet (ex: =home) av den sida som ska visas. Det innebär att man skickar parametern via GET, vilket även syns i webbläsarens adressfönster. Och då kan man "fånga upp" den via  $_GET['page'] i index.php. Så här kan den då se ut.
 
 ```
 <nav>
@@ -183,7 +159,7 @@ En bra sak i sammanhanget är att man i detta fall inte behöver ändra speciell
     </ul>
 </nav>
 ```
-I index.php behövs en det några rader kod för att ta hand om den skickade parametern. Vi har [tidigare](#principer-för-MVC) lärt oss att det inte är **View** direkt som ska ta hand om användarens input och begäran, utan **Controller**: som alltså i sin tur sen använder **Models** och **Views**. Följande kod i index.php inluderar samtliga delar av MVC, och 
+I index.php behövs en det några rader kod som tar hand om den nu skickade parametern. Vi har [tidigare](#principer-för-MVC) lärt att det inte är **View** direkt som ska ta hand om användarens input och begäran, utan **Controller**. Detta hanterar index.php, som kan se ut så här:
 
 ```
 include_once("Controller.php");
@@ -202,21 +178,47 @@ if (isset($_GET['page'])) {
 // $controller måste alltså ha följande metod dit $page "skickas"
 $controller->loadPage($page);
 ```
-När väl $page "hamnar" i **Controller**, kan **Controller** kontakta **Model** för att hämta eventuell data ur databasen. Och sen är det dags att anropa **View** med det som ska visas för användare. Så här kan det se ut i **Controller**:
- 
+Den sista raden i koden ovan anropar **Controller**, som tar emot parametern och i sin tur anropar **Model** med samma parameter.
+
 ```
 class Controller {
     // ...
     public function loadPage($page) {
-        // Hämta data för sidan (om sådan finns)
+        // anrop av Model för att hämta data för sidan (om sådan finns)
         $data = $this->model->getDataForPage($page);
 
-        // Här skickas två parametrar till View. 
-        // Jämför med koden i View ovan, funktionen som heter display och som tar två attribut finns.
+        // Först här anropas View.
         $this->view->display($page, $data);
     }
 }
 ```
+
+Om vi har en fil vid namn View.php i mappen **View**, så är det alltså den som nu har ansvaret för att visa data och html på ett bra sätt. Så här kan en sådan se ut:
+
+```
+class View {
+    // Funktionen display() anropas från Controller. Med $data = null gör att den parametern blir "valfri".
+    public function display($page, $data = null) { 
+        switch ($page) {
+            case 'home':
+                include("home.php");
+                break;
+            case 'about':
+                include("about.php");
+                break;
+            // Lägg till fler sidor här
+            default:
+                include("error.php");
+        }
+    }
+}
+```
+
+I detta exempel, när meny-klicket anropar $view->display('home'), kommer home.php att inkluderas.
+
+När väl $page "hamnar" i **Controller**, kan **Controller** kontakta **Model** för att hämta eventuell data ur databasen. Och sen är det dags att anropa **View** med det som ska visas för användare. Så här kan det se ut i **Controller**:
+ 
+
 
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
