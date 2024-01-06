@@ -209,7 +209,7 @@ class View {
     }
 }
 ```
-Okej. Då var det bara en sak kvar att beskriva, nämligen vad som sker i *Model**. Hur avgör den om det finns data i databasen i förhållande till en viss efterfrågad sida? Så här kan en sådan fil se ut:
+Okej. Då var det bara en sak kvar att beskriva, nämligen vad som sker i **Model**. Hur avgör den om det finns data i databasen i förhållande till en viss efterfrågad sida? Så här kan en sådan fil se ut:
 
 ```
 class Model {
@@ -236,8 +236,8 @@ class Model {
     }
     // och så vidare för andra sidor
 }
-
 ```
+I **Models** ska naturligtvis kod för att ansluta till en databas även finnas, eller _snarare_: ett anrop till en annan fil där detta sker.
 
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
