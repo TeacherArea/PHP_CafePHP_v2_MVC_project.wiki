@@ -181,14 +181,12 @@ if ($requestedUrl === '/about') {
       3. Comment.php (hanterar kommentarer)
 
    2. **views**
-      1. header.php
-      2. footer.php
-      3. home.php
-      4. login.php (vy för inloggningsformuläret)
-      5. register.php (vy för registreringsformuläret)
-      6. userprofile.php
-      7. article_list.php (vy för att lista alla artiklar/blogginlägg)
-      8. article_view.php (vy som visar en hel artikel med ev. kommentarer)
+      1. View.php
+      2. login.php (vy för inloggningsformuläret, kan även ingå i View.php)
+      3. register.php (vy för registreringsformuläret, kan även ingå i View.php)
+      4. userprofile.php
+      5. article_list.php
+      6. article_view.php
       
    3. **controllers**
       1. HomeController.php (hanterar startsidan och andra sidor)
