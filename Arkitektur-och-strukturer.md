@@ -147,7 +147,7 @@ Ett grafiskt sätt att beskriva processen kan vara:
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/navigation.jpg)
 
-1. Vi börjar i html-menyn, som inte behöver ändras så mycket. Det räcker med att varje länk pekar på index.php, och inkluderar en parameter (page) som sätts till värdet (ex: =home) av den sida som ska visas. Det innebär att man skickar parametern via GET, vilket även syns i webbläsarens adressfönster. Och då kan man "fånga upp" den via  $_GET['page'] i index.php. Så här kan den då se ut.
+Vi börjar i html-menyn, som inte behöver ändras så mycket. Det räcker med att varje länk pekar på index.php, och inkluderar en parameter (page) som sätts till värdet (ex: =home) av den sida som ska visas. Det innebär att man skickar parametern via GET, vilket även syns i webbläsarens adressfönster. Och då kan man "fånga upp" den via  $_GET['page'] i index.php. Så här kan den då se ut.
 
 ```
 <nav>
@@ -159,7 +159,7 @@ Ett grafiskt sätt att beskriva processen kan vara:
     </ul>
 </nav>
 ```
-I index.php behövs en det några rader kod som tar hand om den nu skickade parametern. Vi har [tidigare](#principer-för-MVC) lärt att det inte är **View** direkt som ska ta hand om användarens input och begäran, utan **Controller**. Detta hanterar index.php, som kan se ut så här:
+I index.php behövs det några rader kod som tar hand om den nu skickade parametern. Vi har [tidigare](#principer-för-MVC) lärt att det inte är **View** direkt som ska ta hand om användarens input och begäran, utan **Controller**. Detta hanterar index.php, som kan se ut så här:
 
 ```
 include_once("Controller.php");
@@ -170,34 +170,30 @@ $model = new Model();
 $view = new View();
 $controller = new Controller($model, $view);
 
-$page = 'home'; // sätt standardvärdet
+$page = 'home'; // home som standardvärde
 if (isset($_GET['page'])) {
     $page = $_GET['page'];
 }
 
-// $controller måste alltså ha följande metod dit $page "skickas"
 $controller->loadPage($page);
 ```
-Den sista raden i koden ovan anropar **Controller**, som tar emot parametern och i sin tur anropar **Model** med samma parameter.
+Den sista raden i koden ovan anropar **Controller**, som tar emot parametern och i sin tur anropar **Model** med samma parameter. Så här kan **Controller** se ut:
 
 ```
 class Controller {
     // ...
     public function loadPage($page) {
-        // anrop av Model för att hämta data för sidan (om sådan finns)
         $data = $this->model->getDataForPage($page);
-
-        // Först här anropas View.
         $this->view->display($page, $data);
     }
 }
 ```
-
-Om vi har en fil vid namn View.php i mappen **View**, så är det alltså den som nu har ansvaret för att visa data och html på ett bra sätt. Så här kan en sådan se ut:
+Sist i koden ovan anropas **View**. Om vi har en fil vid namn View.php i mappen **View**, så ges den nu ansvaret för att visa data och html på ett bra sätt. Så här kan en sådan se ut:
 
 ```
 class View {
-    // Funktionen display() anropas från Controller. Med $data = null gör att den parametern blir "valfri".
+    // Funktionen display() anropas från Controller.
+    // Med $data = null gör att den parametern blir "valfri".
     public function display($page, $data = null) { 
         switch ($page) {
             case 'home':
@@ -213,12 +209,35 @@ class View {
     }
 }
 ```
+Okej. Då var det bara en sak kvar att beskriva, nämligen vad som sker i *Model**. Hur avgör den om det finns data i databasen i förhållande till en viss efterfrågad sida? Så här kan en sådan fil se ut:
 
-I detta exempel, när meny-klicket anropar $view->display('home'), kommer home.php att inkluderas.
+```
+class Model {
+    public function getDataForPage($page) {
+        switch ($page) {
+            case 'home':
+                return $this->getHomeData();
+            case 'about':
+                return $this->getAboutData();
+            default:
+                // Hantering då ingen specifik data krävs
+                return null;
+        }
+    }
 
-När väl $page "hamnar" i **Controller**, kan **Controller** kontakta **Model** för att hämta eventuell data ur databasen. Och sen är det dags att anropa **View** med det som ska visas för användare. Så här kan det se ut i **Controller**:
- 
+    private function getHomeData() {
+        // Logik för att hämta data från databasen
+        // Returnerar data eller null om inget finns
+    }
 
+    private function getAboutData() {
+        // Logik för att hämta data från databasen
+        // Returnerar data eller null om inget finns
+    }
+    // och så vidare för andra sidor
+}
+
+```
 
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
