@@ -4,14 +4,13 @@
 
 1. [Varför planera arkitektur, ramverk och strukturer?](#varför-planera-arkitektur-ramverk-och-strukturer)
 2. ["Enkel struktur"](#enkel-struktur)
-3. [Grundläggande struktur på väg mot en MVC-struktur](#steg-3-grundläggande-struktur-på-väg-mot-en-mvc-struktur)
-4. [MVC (Model View Controller)](#mvc-model-view-controller)
+3. [MVC (Model View Controller)](#mvc-model-view-controller)
    1. [Principer för MVC](#principer-för-MVC)
    2. [MVC med PHP-kod](#MVC-med-PHP-kod)
    3. [Menyhantering](#menyhantering)
    4. [Några ord och kodexempel rörande routing](#några-ord-och-kodexempel-rörande-routing)
-5. [Steg-för-steg: Skapa struktur, mappa och filer](#steg-för-steg-skapa-struktur-mappar-och-filer)
-6. [Steg-för-steg: integrera ditt gränssnitt till den nya strukturen](#steg-för-steg-integrera-ditt-gränssnitt-till-den-nya-strukturen)
+4. [Steg-för-steg: Skapa struktur, mappa och filer](#steg-för-steg-skapa-struktur-mappar-och-filer)
+5. [Steg-för-steg: integrera ditt gränssnitt till den nya strukturen](#steg-för-steg-integrera-ditt-gränssnitt-till-den-nya-strukturen)
 
 ## Varför planera arkitektur, ramverk och strukturer?
 Eftersom vi människor vanligen inte kan hålla reda på tusentals aspekter i huvudet, och definitivt inte komma ihåg dem efter några år.
