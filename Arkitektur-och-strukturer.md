@@ -136,9 +136,11 @@ Filen template.php ("template" ersätts av den sida som ska visas; som home.php,
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
 ### Menyhantering
-Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska ha själva menyn på ett ställe (i html) och sen skicka en parameter till en funktion som tar hand om den. På det sättet behöver vi dels enbart uppdatera koden på ett ställe om menyn skulle ändras, och dels ha ett enda ställe som bestämmer hur själva innehållet på varje sida ska hanteras.
+Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska ha själva menyn på ett ställe (i html) och sen skicka en parameter till en funktion som tar hand om den. Samtidigt kan **Controller** undersöka om databasen eventuellt har någon data som ska visas på efterfrågad sida. På det sättet behöver vi dels enbart uppdatera koden på ett ställe om menyn skulle ändras, och dels ha ett enda ställe som bestämmer hur själva innehållet på varje sida ska hanteras. Så här ser processen ut:
 
-Om vi har en View.php i mappen **View** kan vi där ha en funktion som, beroende på vad menyn skickar för parameter när någon klickar på den, öppnar rätt fil. Så här kan en sådan se ut, i detta fall ned hjälp av en switch/case:
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/navigation.jpg)
+
+Om vi har en View.php i mappen **View** och ger den en funktion som, beroende på vad menyn skickar för parameter när någon klickar på den, öppnar rätt fil. Så här kan en sådan se ut, i detta fall ned hjälp av en switch/case:
 
 ```
 class View {
