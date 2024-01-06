@@ -49,7 +49,7 @@ Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kommit att 
 ## MVC (Model View Controller)
 
 ### Principer för MVC
-Café PHP använder ramverket MVC (Model View Controller). En grundläggande arbetsgång kan då vara att implementera följande:
+Det finns flera ramverk som använder sig av MVC i relation till PHP. Några av dessa är Symfony, Laravel och Codelgniter. Café PHP använder ramverket MVC (Model View Controller), men ur ett mer principiellt perspektiv. En grundläggande arbetsgång kan då vara att implementera följande:
 
 1. **Model:** (egen mapp) representerar och hanterar data från databastabeller, inkluderat funktioner för att hämta, infoga, uppdatera och ta bort data.
 
