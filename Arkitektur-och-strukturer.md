@@ -37,7 +37,7 @@ Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte
 - lägg logik i separata filer, med ibland viss kontrollerad access för besökare
 - lägg all känslig data, som till exempel databasens inloggningsuppgifter, i en mapp/fil besökare inte ges tillgång till 
 
-Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kunna se ut (om en sådan hade använts för Café PHP):
+Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kunna se ut (om en sådan _hade_ använts för Café PHP):
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
 
@@ -62,7 +62,7 @@ Café PHP använder arkitekturen MVC (Model View Controller), men ur ett mer pri
 
 6. **Säkerhet:** Säkerställ att alla databasförfrågningar är skyddade mot SQL-injektioner genom att använda förberedda uttalanden och parameteriserade frågor
 
-Men var bör till exempel hemsidans html, css, javascript placeras? Helst inte rätt av i mappen _Views_, även om det är lätt att tro det, utan snarare med hjälp av till exempel _include_. Där kan filer som header.php, footer.php, och home.php inkluderas. Dessa filer anses "vyer" eftersom de är ansvariga för att visa innehållet till användaren. Men hela den publika delen av en hemsida ges, precis som med "Enkel struktur" ovan, mår väl av en helt egen mapp i projektmappen; nedan kallad _public_ (se [Principer för att implementera MVC med PHP](#principer-för-att-implementera-MVC-med-PHP) nedan). Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så _kan_ en sådan struktur komma att se ut så här (Café PHP behöver inte alla mappar):
+Men var bör till exempel hemsidans html, css, javascript placeras? Helst inte rätt av i mappen _Views_, även om det är lätt att tro det, utan snarare med hjälp av till exempel _include_. Där kan filer som header.php, footer.php, och home.php inkluderas. Dessa filer anses "vyer" eftersom de är ansvariga för att visa innehållet till användaren. Men hela den publika delen av en hemsida ges, precis som med "Enkel struktur" ovan, mår väl av en helt egen mapp i projektmappen; nedan kallad _public_ (se [Principer för att implementera MVC med PHP](#principer-för-att-implementera-MVC-med-PHP) nedan). Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så _kan_ en sådan struktur komma att se ut så här (Café PHP behöver inte alla dessa mappar, men de tre centrala i app och public kommer användas):
 
 ![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
 
