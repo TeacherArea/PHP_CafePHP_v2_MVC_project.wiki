@@ -274,9 +274,14 @@ if ($requestedUrl === '/about') {
 ## Steg-för-steg: Skapa struktur, mappar och filer
 Äntligen. Nu är det dags att implementera en MVC-struktur. Allt som inte ges förklaring till här (som hur navigering kan se ut) kan studeras i aktuell [branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/architecture).
 
-1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_.
+1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_. 
 
-2. Lägga nu hela din tidigare struktur med html-filer, templates, css, img-mappar, javascript-mappstruktur, etc i en egen mapp du kallar _public_.
+2. Lägga nu hela din tidigare struktur med html-filer, templates, css, img-mappar, javascript-mappstruktur, etc i en egen mapp du kallar _public_. I den är det lämpligt att ha minst följande mappar
+   - css
+   - script
+   - img
+   - pages
+   I mappen _pages_ läggs alla offentliga html-filerna, nu med filändelsen *.php istället för *.html. Vid behov måste css, javascript och annat länkas om.
 
 3. börja med att skapa följande tomma filer i mapparna (lägg märke till att de filer som är ska bli klasser (OOP) har stor bokstav)
 
