@@ -276,14 +276,9 @@ if ($requestedUrl === '/about') {
 
 1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_. 
 
-2. Lägga nu hela din tidigare struktur med html-filer, templates, css, img-mappar, javascript-mappstruktur, etc i en egen mapp du kallar _public_. I den är det lämpligt att ha minst följande mappar
-   - css
-   - script
-   - img
-   - pages
-   I mappen _pages_ läggs alla offentliga html-filerna, nu med filändelsen *.php istället för *.html. Vid behov måste css, javascript och annat länkas om.
+2. Lägga nu hela din tidigare struktur med html-filer, templates, css, img-mappar, javascript-mappstruktur, etc i en egen mapp du kallar _public_. I den är det lämpligt att ha minst fäljande mappar: css, script, img, pages.  I mappen _pages_ läggs alla offentliga html-filerna, nu med filändelsen *.php istället för *.html. Vid behov måste css, javascript och annat länkas om. Det är även här den viktiga index.html ska skapas.
 
-3. börja med att skapa följande tomma filer i mapparna (lägg märke till att de filer som är ska bli klasser (OOP) har stor bokstav)
+3. Skapa tomma, eller med exempelkoden tidgare i denna artikel, filer i de olika mapparna (lägg märke till att de filer som är ska bli klasser (OOP) har stor bokstav)
 
    1. **models**
       1. User.php (representerar användare och dess olika interaktioner med databasen)
@@ -305,13 +300,13 @@ if ($requestedUrl === '/about') {
       4. CommentController.php (för att hantera kommentarsåtgärder)
 
    4. **public**
-      1. index.php (denna ska hantera routing, alltså)
+      1. index.php (och mapparna css, img, pages, script)
 
    5. **config**
       1. config.php (för att hantera databas- och ev. andra inställningar)
       2. Database.php (hanterar databasanslutningar och används av _models_)
 
-   6. **projektmappen** (som du namngett till något relevant)
+   6. **projektmappen** eller annan lämplig mapp (som du namngett till något relevant)
       1. routes.php
 
 Den sista filen, routes.php kan till exempel placeras i mappen _app_, i en egen mapp _Http_ inuti mappen _app_ eller i mappen _config_. För små projekt fungerar root-mappen (alltså projektmappen) fint. MVC i sig har ingen specifik pacering av routes.php, så det handlar om personliga preferenser, och de konventioner eller krav som projektet har. Det är dock viktigt att vara konsekvent och att dokumentationen tydligt förklarar projektets struktur (i MVC-ramverket Laravel ligger motsvarande i en egen mapp som heter routes och i Symfoni ligger routingen vanligen i config/routes.yaml).
