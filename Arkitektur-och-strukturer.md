@@ -39,7 +39,7 @@ Oavsett val av struktur, så **måste** några minimala krav uppnås (om du inte
 
 Så här skulle en sådan lite mer genomtänkt mapp- och filstruktur kunna se ut (om en sådan _hade_ använts för Café PHP):
 
-![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/enkel-struktur.jpg)
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/public_html/img/enkel-struktur.jpg)
 
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
@@ -64,7 +64,7 @@ Café PHP använder arkitekturen MVC (Model View Controller), men ur ett mer pri
 
 Men var bör till exempel hemsidans html, css, javascript placeras? Helst inte rätt av i mappen _Views_, även om det är lätt att tro det, utan snarare med hjälp av till exempel _include_. Där kan filer som header.php, footer.php, och home.php inkluderas. Dessa filer anses "vyer" eftersom de är ansvariga för att visa innehållet till användaren. Men hela den publika delen av en hemsida ges, precis som med "Enkel struktur" ovan, mår väl av en helt egen mapp i projektmappen; nedan kallad _public_ (se [Principer för att implementera MVC med PHP](#principer-för-att-implementera-MVC-med-PHP) nedan). Och då MVC-strukturen snabbt växer i syfte att ta hand om projektets många olika behov, så _kan_ en sådan struktur komma att se ut så här (Café PHP behöver inte alla dessa mappar, men de tre centrala i app och public kommer användas):
 
-![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/mvc-struktur.jpg)
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/public_html/img/mvc-struktur.jpg)
 
 Skolverkets ord _kodseparereing_ blir troligen nu lite mer transparent. Det kan se svårt och avskräckande ut i början, men det handlar om (_tro´t om du vill_) om att det faktiskt ska vara lättare att skapa och underhålla hemsidor för dig i framtiden. Har du dessutom gjort en bra dokumentation med lite diagram och annat, så kommer du har full kontroll.
 
@@ -144,7 +144,7 @@ Utan en väl fungerande navigering har vi ingen hemsida. Tanken är att man ska 
 
 Ett grafiskt sätt att beskriva processen kan vara:
 
-![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/img/navigation.jpg)
+![image](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/blob/main/public_html/img/navigation.jpg)
 
 Vi börjar i html-menyn, som inte behöver ändras så mycket. Det räcker med att varje länk pekar på index.php, och inkluderar en parameter (page) som sätts till värdet (ex: =home) av den sida som ska visas. Det innebär att man skickar parametern via GET, vilket även syns i webbläsarens adressfönster. Då kan man "fånga upp" parametern via  $_GET['page'] i index.php. Så här kan den då se ut.
 
