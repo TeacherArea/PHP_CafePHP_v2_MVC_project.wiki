@@ -33,7 +33,8 @@ Här är en lista på vad som gjorts med mallen när detta arbete kan anses (åt
 - kodseparereing (separerade filer för css, script)
 - nerladdade bilder (för att göra dem lokala) och lägga till alt=""
 - ändrad menyhantering (för fler sidor, och förbättrade funktioner)
--  vissa tillägg av Bootstrap
+- vissa tillägg av Bootstrap
+- tillägg av två sidor: blog och webshop, samt innehåll som platshållare för olika formulär, webshopskort, knappar, en WSIWYG (tinyMCE), etc.
 
 _OBS: sådan revidering ska genomföras av samtliga elever oavsett mall eller eget arbete som används_.
 
