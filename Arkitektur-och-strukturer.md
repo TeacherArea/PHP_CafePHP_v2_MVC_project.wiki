@@ -309,7 +309,7 @@ if ($requestedUrl === '/about') {
    6. **routes**
       1. routes.php
 
-Den sista filen, routes.php kan placeras i mappen _app_, i en egen mapp _Http_ inuti mappen _app_ eller i mappen _config_. För små projekt fungerar root-mappen (alltså projektmappen) fint. MVC i sig har ingen specifik pacering av routes.php, så det handlar om personliga preferenser, och de konventioner eller krav som projektet har. I projektet Café PHP hanteras routingen av index.php, vilket skulle behöva ändras den dag projektet skulle växa. Det är dock viktigt att vara konsekvent och att dokumentationen tydligt förklarar projektets struktur (i MVC-ramverket Laravel ligger motsvarande i en egen mapp som heter routes och i Symfoni ligger routingen vanligen i config/routes.yaml).
+Den sista filen, routes.php hittas placerad i mappen **app**, i en egen mapp **Http** inuti mappen **app** eller i mappen **config**. För små projekt fungerar även root-mappen (alltså projektmappen) fint. MVC i sig har ingen specifik placering av routes.php, så det handlar om personliga preferenser, och de konventioner eller krav som projektet har. I projektet Café PHP hanteras routingen av index.php, vilket skulle behöva ändras den dag projektet skulle växa. Det är dock viktigt att vara konsekvent och att dokumentationen tydligt förklarar projektets struktur (i MVC-ramverket Laravel ligger motsvarande i en egen mapp som heter routes och i Symfoni ligger routingen vanligen i config/routes.yaml).
 
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
