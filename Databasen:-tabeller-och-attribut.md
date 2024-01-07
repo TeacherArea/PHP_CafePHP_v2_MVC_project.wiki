@@ -167,6 +167,8 @@ _[m] Främmande nyckel till products-tabellen_
 
 _[c] Tanken är att lista statiska categorier som 'varieties' (standardvärdet), 'machines', 'sets', 'fittings', 'cleaning', hellre än enbart nummer._
 
+Som synes kommer databasen att uppdateras i detaljerna. Om inte någon annanstans så syns det i tabellen products, eftersom vi inte ännu vet vad eller vilket webb-api som kommer användas. Men det räcker så här långt.
+
 [Tillbaka till menyn](#meny-för-databasen-tabeller-och-attribut)
 
 ### Bild på hur tabellen users ser ut i phpMyAdmin
