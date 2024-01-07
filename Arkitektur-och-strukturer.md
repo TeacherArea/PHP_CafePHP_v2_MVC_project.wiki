@@ -272,7 +272,9 @@ if ($requestedUrl === '/about') {
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
 ## Steg-för-steg: Skapa struktur, mappar och filer
-Äntligen. Nu är det dags att implementera en MVC-struktur. Glöm inte att samtidigt studera aktuell [branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/architecture), då avvikelser från förekommer. Ett sådant exempel är att Café PHP ju har mer än en controller-fil i mappen **Controller**. Det behöver lite mer dynamisk routing för att ta hand om fler filer. Och samtidigt passar jag på att även göra en egen "page 404"-sida, alltså en sida som besökaren hamnar på om länk eller url inte finns på servern. Hur som helst ...
+Äntligen. Nu är det dags att implementera en MVC-struktur. Men glöm inte att göra ett backup på ditt projekt först.
+
+Glöm heller inte att samtidigt studera aktuell [branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/architecture), då avvikelser förekommer. Ett sådant exempel är att Café PHP ju har mer än en controller-fil i mappen **Controller**. Det behöver lite mer dynamisk routing för att ta hand om fler filer. Och samtidigt passar jag på att även göra en egen "page 404"-sida, alltså en sida som besökaren hamnar på om länk eller url inte finns på servern. Hur som helst ...
 
 1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_. 
 
@@ -334,6 +336,6 @@ Den sista filen, routes.php hittas placerad i mappen **app**, i en egen mapp **H
 
 ```
 
-7. Testa sidorna. Inget ska se ut att ha hänt. Än.
+7. Testa sidorna. Om du har gjort allt som du ska skall inget ska se ut att ha hänt. Än. Om inte, dags att börja felsöka.
 
 [Aktuell branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/architecture) | [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
