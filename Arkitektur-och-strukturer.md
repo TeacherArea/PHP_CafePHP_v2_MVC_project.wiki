@@ -158,7 +158,7 @@ Vi börjar i html-menyn, som inte behöver ändras så mycket. Det räcker med a
     </ul>
 </nav>
 ```
-I index.php behövs det några rader kod som tar hand om den nu skickade parametern. Vi har [tidigare](#principer-för-MVC) lärt att det inte är **View** direkt som ska ta hand om användarens input och begäran, utan **Controller**. Detta hanterar index.php, som kan se ut så här:
+I index.php behövs det några rader kod som tar hand om den nu skickade parametern. Vi har [tidigare](#principer-för-MVC) lärt att det inte är **View** direkt som ska ta hand om användarens input och begäran, utan **Controller**. Detta hanterar index.php, som _kan_ se ut så här (men då lite större projekt har fler än enbart en fil i mappen **Controllers** så måste man hantera routing mer dynamiskt, se [branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/architecture)) och framför allt i index.php:
 
 ```
 include_once("Controller.php");
@@ -272,7 +272,7 @@ if ($requestedUrl === '/about') {
 [Tillbaka till menyn](#meny-för-arkitektur-och-strukturer)
 
 ## Steg-för-steg: Skapa struktur, mappar och filer
-Äntligen. Nu är det dags att implementera en MVC-struktur. Allt som inte ges förklaring till här (som hur navigering kan se ut) kan studeras i aktuell [branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/architecture).
+Äntligen. Nu är det dags att implementera en MVC-struktur. Glöm inte att samtidigt studera aktuell [branch: architecture](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/architecture), då avvikelser från vad som sägs här förekommer. Ett sådant exempel är att 
 
 1. Skapa den struktur som i någon av ovanstående beskrivna (samtliga mappar är det inte säkert att du behöver). Notera att mapparna Models, Controllers och Views befinner sig i en egen mapp; _app_. 
 
