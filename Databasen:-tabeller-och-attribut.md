@@ -1,6 +1,6 @@
 [Aktuell branch: database](https://github.com/TeacherArea/PHP_CafePHP_v2_MVC_project/tree/database)
 
-## Meny för databasen: tabeller och attribut
+## Meny för databasen - tabeller och attribut
 
 1. [Steg för att upprätta en databas](#steg-för-att-upprätta-en-databas)
 2. [Måste man skapa en så komplicerad databas?](#måste-man-skapa-en-så-komplicerad-databas)
